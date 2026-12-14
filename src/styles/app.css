@@ -374,16 +374,20 @@ input {
 
 /* T1-S10 cabeça do resultado */
 .resultado-cabeca {
-  padding-bottom: 20px;
+  padding-bottom: 21px;
   border-bottom: 1px solid #e8e8e8;
 }
 
 .destaque {
   margin-top: 23px;
-  font-size: 42px;
+  /* T1-S10-L6: numeral e maiúscula de 30 px (y 400 a 429); L8: x 851 a 1195, y 397 a 439. */
+  font-size: 44.5px;
   line-height: 48px;
-  font-weight: 500;
+  letter-spacing: -0.25px;
+  /* L7: o número (600) mais pesado que 'galões de 3,6 L'. */
+  font-weight: 300;
   color: #000000;
+  text-rendering: geometricPrecision;
 }
 
 .destaque-numero {
@@ -392,7 +396,7 @@ input {
 }
 
 .linha-demaos {
-  margin-top: 7px;
+  margin-top: 6px;
   font-size: 14px;
   line-height: 20px;
   font-weight: 500;
