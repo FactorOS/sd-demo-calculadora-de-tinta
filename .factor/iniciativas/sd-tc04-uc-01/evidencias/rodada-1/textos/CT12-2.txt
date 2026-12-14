@@ -1,0 +1,166 @@
+Máquina e navegador:
+$ uname -a
+Linux 4e6a1142-1b5f-48db-907b-f7963ae614aa 6.8.0-151-generic #151-Ubuntu SMP PREEMPT_DYNAMIC Wed Nov 11 01:28:36 UTC 2026 x86_64 Linux
+$ nproc
+48
+$ grep -m1 'model name' /proc/cpuinfo
+model name	: AMD EPYC 9254 24-Core Processor
+$ grep PRETTY_NAME /etc/os-release
+PRETTY_NAME="Alpine Linux v3.21"
+$ /usr/lib/chromium/chromium --version
+Chromium 136.0.7103.113 
+$ npx playwright --version
+Version 1.66.0
+$ cat ~/.cache/ms-playwright/chromium_headless_shell-1259/chrome-headless-shell-linux64/chrome-headless-shell
+#!/bin/sh
+exec /usr/lib/chromium/chromium --no-sandbox "$@"
+
+$ node /tmp/evid/ct12b.cjs   # capturas e estilos computados, executado em 2026-12-14T15:28:41Z, Chromium 136.0.7103.113
+$ python3 /tmp/evid/medir2.py; python3 /tmp/evid/estilo2.py; python3 /tmp/evid/recortes2.py
+
+Materiais extraídos:
+$ git show 51c73629191d4892eaa68f496a696feb28500ea3:.factor/iniciativas/sd-tc04-uc-01/prototipo/tela-calculadora-vazia.png > M2.png  (1440 × 1160, RGB)
+$ git show 51c73629191d4892eaa68f496a696feb28500ea3:.factor/iniciativas/sd-tc04-uc-01/prototipo/tela-calculadora-preenchida.png > M1.png  (1440 × 1160, RGB)
+
+Capturas 1440 × 1160 (deviceScaleFactor 1): prints/CT12-captura-vazia-2.png e prints/CT12-captura-preenchida-2.png (14,00 e 2,70 digitados; resto como abre).
+
+Estilo computado: 115 conferências contra valores escritos, 0 diferentes (textos/CT12-estilo-2.json). Regra de peso: Pesos conferidos só pelas relações escritas nas linhas (como_medir: getComputedStyle font-weight comparado). As duas Especificações de tela (2bd2565a e b47d2ba2) registram em faltas: Família tipográfica e pesos numéricos: sem fonte escrita; pesos cobrados por relação. Por isso "negrito" nas linhas T1-S01-L7, T1-S06-L3, T1-S11-L11 e T1-S13-L6 não é cobrado como 700: o computado fica registrado, sem valor escrito para comparar.
+Relações de peso conferidas (linha | computado | resultado):
+T1-S01-L7 | Suvinil 800; Medidas 600; maior dos outros 700 (relação escrita conferida; "negrito" sem valor absoluto escrito: Especificações 2bd2565a e b47d2ba2, faltas: "Família tipográfica e pesos numéricos: sem fonte escrita; pesos cobrados por relação.") | ok
+T1-S01-L12 | Fale 500; Produtos 500 | ok
+T1-S02-L9 | atual 600; outros [500, 500, 500] | ok
+T1-S03-L3 | caminho 500; Fale 500 | ok
+T1-S03-L8 | título 300; Medidas 600; Paredes 700 | ok
+T1-S03-L12 | introdução 500; caminho 500 | ok
+T1-S05-L4 | Medidas 600; Resultado 600; Linha de tinta 500; título 300 | ok
+T1-S05-L14 | selecionada [600]; não selecionadas [500, 500] | ok
+T1-S05-L17 | 2: [600]; 1 e 3: [500, 500] | ok
+T1-S06-L3 | Paredes 700; rótulo 500 (relação escrita conferida; "negrito" sem valor absoluto escrito: Especificações 2bd2565a e b47d2ba2, faltas: "Família tipográfica e pesos numéricos: sem fonte escrita; pesos cobrados por relação.") | ok
+T1-S07-L1 | Porta 15px/700; Paredes 15px/700 | ok
+T1-S08-L1 | Janela 15px/700; Paredes 15px/700 | ok
+T1-S07-L3/T1-S08-L3 | ['13px/500/#666666'] | ok
+T1-S08-L11 | LIMPAR 600; Largura da janela 500 | ok
+T1-S09-L3 | Resultado 20px/600; Medidas 20px/600 | ok
+T1-S09-L7 | orientação 500; introdução 500 | ok
+T1-S10-L7 | número 600; texto 300 | ok
+T1-S10-L11 | linha e demãos 500; secundários [500, 500, 500] | ok
+T1-S11-L10 | rótulos [500, 500, 500, 500]; secundários [500, 500, 500] | ok
+T1-S11-L11 | valores [600, 600, 600, 600]; rótulos [500, 500, 500, 500] (relação escrita conferida; "negrito" sem valor absoluto escrito: Especificações 2bd2565a e b47d2ba2, faltas: "Família tipográfica e pesos numéricos: sem fonte escrita; pesos cobrados por relação.") | ok
+T1-S13-L4 | Custo estimado 600; Área das paredes 500 | ok
+T1-S13-L6 | valor 700; Custo estimado 600 (relação escrita conferida; "negrito" sem valor absoluto escrito: Especificações 2bd2565a e b47d2ba2, faltas: "Família tipográfica e pesos numéricos: sem fonte escrita; pesos cobrados por relação.") | ok
+T1-S13-L10 | rodapé 500; linha e demãos 500 | ok
+
+Caixas de tinta (x0, y0, x1, y1) por linha, captura × material, delta em px:
+T1-S01-L4    símbolo laranja                vazio      cap [136, 21, 157, 42] mat [135, 20, 158, 43] delta [1, 1, -1, -1]
+T1-S01-L6    S de Suvinil                   vazio      cap [166, 22, 179, 41] mat [166, 22, 179, 41] delta [0, 0, 0, 0]
+T1-S01-L9    palavra Suvinil                vazio      cap [166, 20, 256, 41] mat [166, 20, 256, 41] delta [0, 0, 0, 0]
+T1-S01-L12   F de Fale                      vazio      cap [1187, 28, 1194, 36] mat [1187, 27, 1194, 35] delta [0, 1, 0, 1]
+T1-S01-L13   Fale com a gente               vazio      cap [1187, 27, 1303, 39] mat [1187, 26, 1303, 38] delta [0, 1, 0, 1]
+T1-S02-L5a   Produtos                       vazio      cap [472, 82, 531, 91] mat [471, 82, 530, 91] delta [1, 0, 1, 0]
+T1-S02-L5b   Cores                          vazio      cap [581, 83, 618, 91] mat [580, 83, 617, 91] delta [1, 0, 1, 0]
+T1-S02-L5c   Ideias de pintura              vazio      cap [669, 82, 783, 94] mat [668, 82, 781, 94] delta [1, 0, 2, 0]
+T1-S02-L5d   Calculadora de tinta           vazio      cap [830, 82, 968, 91] mat [830, 81, 969, 90] delta [0, 1, -1, 1]
+T1-S02-L8    P de Produtos                  vazio      cap [472, 83, 478, 91] mat [471, 83, 477, 91] delta [1, 0, 1, 0]
+T1-S02-L10   sublinhado laranja             vazio      cap [829, 110, 968, 111] mat [830, 110, 969, 111] delta [-1, 0, -1, 0]
+T1-S03-L3    I de Início                    vazio      cap [137, 157, 138, 165] mat [137, 157, 138, 165] delta [0, 0, 0, 0]
+T1-S03-L4    caminho                        vazio      cap [137, 155, 313, 166] mat [137, 156, 312, 166] delta [0, -1, 1, 0]
+T1-S03-L9    título                         vazio      cap [138, 191, 706, 221] mat [137, 191, 706, 221] delta [1, 0, 0, 0]
+T1-S03-L12   I da introdução                vazio      cap [137, 239, 139, 248] mat [137, 238, 138, 248] delta [0, 1, 1, 0]
+T1-S03-L13a  introdução linha 1             vazio      cap [137, 237, 758, 251] mat [137, 236, 758, 252] delta [0, 1, 0, -1]
+T1-S03-L13b  introdução linha 2             vazio      cap [136, 262, 363, 275] mat [137, 261, 363, 276] delta [-1, 1, 0, -1]
+T1-S05-L3    M de Medidas                   vazio      cap [166, 350, 180, 362] mat [166, 349, 180, 362] delta [0, 1, 0, 0]
+T1-S05-L5    Medidas do cômodo              vazio      cap [166, 349, 361, 362] mat [166, 348, 361, 363] delta [0, 1, 0, -1]
+T1-S05-L6a   Linha de tinta                 vazio      cap [166, 395, 252, 404] mat [166, 395, 253, 404] delta [0, 0, -1, 0]
+T1-S05-L6b   Demãos                         vazio      cap [166, 486, 215, 495] mat [166, 486, 215, 495] delta [0, 0, 0, 0]
+T1-S05-L11a  opção 1 (cápsula)              vazio      cap [165, 418, 351, 457] mat [165, 418, 351, 457] delta [0, 0, 0, 0]
+T1-S05-L11b  opção 2 (cápsula)              vazio      cap [362, 418, 547, 457] mat [362, 418, 547, 457] delta [0, 0, 0, 0]
+T1-S05-L11c  opção 3 (cápsula)              vazio      cap [558, 418, 756, 457] mat [558, 418, 756, 457] delta [0, 0, 0, 0]
+T1-S05-L16a  demão 1                        vazio      cap [165, 510, 220, 549] mat [165, 510, 220, 549] delta [0, 0, 0, 0]
+T1-S05-L16b  demão 2                        vazio      cap [231, 510, 286, 549] mat [231, 510, 286, 549] delta [0, 0, 0, 0]
+T1-S05-L16c  demão 3                        vazio      cap [297, 510, 352, 549] mat [297, 510, 352, 549] delta [0, 0, 0, 0]
+T1-S06-L3    P de Paredes                   vazio      cap [166, 601, 172, 610] mat [166, 601, 172, 610] delta [0, 0, 0, 0]
+T1-S06-L4    Paredes                        vazio      cap [166, 600, 224, 610] mat [166, 600, 223, 611] delta [0, 0, 1, -1]
+T1-S06-L6a   rótulo comprimento             vazio      cap [165, 633, 367, 645] mat [165, 633, 366, 645] delta [0, 0, 1, 0]
+T1-S06-L6b   rótulo altura                  vazio      cap [470, 633, 589, 645] mat [470, 633, 589, 645] delta [0, 0, 0, 0]
+T1-S06-L11a  placeholder 0,00 comprimento   vazio      cap [179, 671, 208, 682] mat [179, 670, 208, 682] delta [0, 1, 0, 0]
+T1-S06-L11b  placeholder 0,00 altura        vazio      cap [484, 671, 513, 682] mat [484, 670, 513, 682] delta [0, 1, 0, 0]
+T1-S06-L12a  m comprimento                  vazio      cap [429, 675, 439, 681] mat [429, 674, 440, 680] delta [0, 1, -1, 1]
+T1-S06-L12b  m altura                       vazio      cap [735, 675, 745, 681] mat [734, 674, 745, 680] delta [1, 1, 0, 1]
+T1-S07-L2    Porta                          vazio      cap [166, 745, 205, 755] mat [166, 746, 204, 756] delta [0, -1, 1, -1]
+T1-S07-L3a   Largura da porta               vazio      cap [166, 778, 269, 790] mat [166, 778, 269, 790] delta [0, 0, 0, 0]
+T1-S07-L3b   Altura da porta                vazio      cap [470, 778, 565, 790] mat [470, 778, 565, 790] delta [0, 0, 0, 0]
+T1-S07-L7a   0,80                           vazio      cap [179, 816, 208, 828] mat [179, 815, 208, 827] delta [0, 1, 0, 1]
+T1-S07-L7b   2,10                           vazio      cap [483, 816, 508, 828] mat [484, 815, 508, 827] delta [-1, 1, 0, 1]
+T1-S08-L2    Janela                         vazio      cap [165, 890, 214, 900] mat [165, 890, 213, 901] delta [0, 0, 1, -1]
+T1-S08-L3a   Largura da janela              vazio      cap [166, 923, 274, 935] mat [166, 923, 273, 935] delta [0, 0, 1, 0]
+T1-S08-L3b   Altura da janela               vazio      cap [470, 923, 569, 935] mat [470, 923, 569, 935] delta [0, 0, 0, 0]
+T1-S08-L5a   1,20                           vazio      cap [178, 961, 205, 973] mat [178, 960, 204, 972] delta [0, 1, 1, 1]
+T1-S08-L5b   1,00                           vazio      cap [483, 961, 510, 973] mat [483, 960, 510, 972] delta [0, 1, 0, 1]
+T1-S08-L8    borda laranja de LIMPAR        vazio      cap [646, 1017, 759, 1060] mat [646, 1017, 759, 1060] delta [0, 0, 0, 0]
+T1-S08-L11   texto LIMPAR                   vazio      cap [675, 1035, 730, 1043] mat [676, 1035, 729, 1043] delta [-1, 0, 1, 0]
+T1-S09-L3    R de Resultado                 vazio      cap [851, 350, 861, 362] mat [851, 349, 861, 362] delta [0, 1, 0, 0]
+T1-S09-L4    Resultado                      vazio      cap [851, 349, 947, 362] mat [851, 348, 946, 363] delta [0, 1, 1, -1]
+T1-S09-L7    I da orientação                vazio      cap [851, 405, 856, 414] mat [851, 405, 856, 414] delta [0, 0, 0, 0]
+T1-S09-L8a   orientação linha 1             vazio      cap [851, 404, 1270, 417] mat [851, 403, 1269, 418] delta [0, 1, 1, -1]
+T1-S09-L8b   orientação linha 2             vazio      cap [850, 426, 963, 436] mat [849, 426, 962, 436] delta [1, 0, 1, 0]
+T1-S10-L2    Resultado (preenchido)         preenchido cap [851, 349, 947, 362] mat [851, 348, 946, 363] delta [0, 1, 1, -1]
+T1-S10-L6    2 do destaque                  preenchido cap [852, 400, 873, 429] mat [851, 400, 873, 429] delta [1, 0, 0, 0]
+T1-S10-L8    destaque                       preenchido cap [852, 397, 1195, 439] mat [851, 397, 1195, 439] delta [1, 0, 0, 0]
+T1-S10-L11   linha e demãos                 preenchido cap [851, 450, 1072, 462] mat [851, 450, 1072, 462] delta [0, 0, 0, 0]
+T1-S10-L11F  F de Fosco                     preenchido cap [851, 451, 857, 459] mat [851, 451, 857, 459] delta [0, 0, 0, 0]
+T1-S11-L14a  linha 1                        preenchido cap [850, 511, 1275, 546] mat [849, 511, 1274, 546] delta [1, 0, 1, 0]
+T1-S11-L14b  linha 2                        preenchido cap [850, 584, 1275, 615] mat [850, 584, 1274, 615] delta [0, 0, 1, 0]
+T1-S11-L14c  linha 3                        preenchido cap [850, 653, 1275, 670] mat [850, 653, 1274, 670] delta [0, 0, 1, 0]
+T1-S11-L14d  linha 4                        preenchido cap [850, 706, 1275, 741] mat [849, 706, 1274, 741] delta [1, 0, 1, 0]
+T1-S11-L12a  valor 37,80 m²                 preenchido cap [1210, 513, 1275, 528] mat [1212, 513, 1274, 527] delta [-2, 0, 1, 1]
+T1-S11-L12b  valor 2,88 m²                  preenchido cap [1217, 584, 1275, 599] mat [1219, 584, 1274, 598] delta [-2, 0, 1, 1]
+T1-S11-L12c  valor 34,92 m²                 preenchido cap [1208, 655, 1275, 670] mat [1210, 655, 1274, 669] delta [-2, 0, 1, 1]
+T1-S11-L12d  valor 6,984 L                  preenchido cap [1219, 707, 1275, 721] mat [1220, 707, 1274, 720] delta [-1, 0, 1, 1]
+T1-S11-L10   P de Porta e janela            preenchido cap [851, 586, 857, 595] mat [851, 586, 857, 595] delta [0, 0, 0, 0]
+T1-S12-L3a   14,00                          preenchido cap [178, 671, 214, 682] mat [178, 670, 214, 682] delta [0, 1, 0, 0]
+T1-S12-L3b   2,70                           preenchido cap [483, 671, 511, 683] mat [484, 670, 511, 682] delta [-1, 1, 0, 1]
+T1-S13-L4    C de Custo                     preenchido cap [850, 810, 859, 819] mat [850, 810, 860, 820] delta [0, 0, -1, -1]
+T1-S13-L7a   Custo estimado                 preenchido cap [850, 809, 965, 819] mat [850, 810, 964, 821] delta [0, -1, 1, -2]
+T1-S13-L7b   R$ 379,80                      preenchido cap [1138, 799, 1273, 823] mat [1139, 799, 1273, 825] delta [-1, 0, 0, -2]
+T1-S13-L10   2 do rodapé                    preenchido cap [850, 852, 856, 860] mat [850, 852, 856, 860] delta [0, 0, 0, 0]
+T1-S13-L11   rodapé                         preenchido cap [850, 850, 1096, 863] mat [850, 850, 1095, 863] delta [0, 0, 1, 0]
+
+Palavras/caracteres (faixas de x com tinta):
+T1-S10-L8_palavras: {"captura": [[852, 873], [891, 935], [940, 971], [976, 1018], [1036, 1057], [1063, 1083], [1101, 1121], [1126, 1130], [1135, 1155], [1176, 1195]], "material": [[851, 873], [890, 1018], [1036, 1056], [1063, 1083], [1100, 1155], [1175, 1195]]}
+T1-S11-L11_valor1: {"captura": [[1210, 1249], [1255, 1275]], "material": [[1212, 1249], [1256, 1274]]}
+T1-S13-L6_valor: {"captura": [[1138, 1172], [1182, 1273]], "material": [[1139, 1172], [1183, 1273]]}
+T1-S08-L11_letras: {"captura": [[675, 730]], "material": [[676, 729]]}
+T1-S11-L11_digito3: {"captura": [1210, 514, 1217, 525], "material": [1212, 514, 1219, 525]}
+T1-S13-L6_R: {"captura": [1138, 802, 1150, 819], "material": [1139, 802, 1151, 820]}
+
+Pixels de bordas e fundos (captura / material):
+S01-L2 borda cabeçalho (5,63): #e8e8e8 / #e8e8e8
+S01-L1 fundo cabeçalho (5,30): #ffffff / #ffffff
+S02-L2 borda navegação (5,111): #e8e8e8 / #e8e8e8
+S02-L1 fundo navegação (5,90): #ffffff / #ffffff
+S05-L18 separador (400,574): #e8e8e8 / #e8e8e8
+S06-L13 separador (400,719): #e8e8e8 / #e8e8e8
+S07-L9 separador (400,864): #e8e8e8 / #e8e8e8
+S04-L7 fundo medidas (700,330): #ffffff / #ffffff
+S04-L8 fundo resultado (1250,330): #f7f7f7 / #f7f7f7
+S04-L12 fundo página (700,1140): #ffffff / #ffffff
+S10-L12 separador (1000,486): #e8e8e8 / #e8e8e8
+S11-L13 sep 565 (1000,565): #e8e8e8 / #e8e8e8
+S11-L13 sep 636 (1000,636): #e8e8e8 / #e8e8e8
+S11-L13 sep 687 (1000,687): #e8e8e8 / #e8e8e8
+S11-L13 sep 758 (1000,758): #e8e8e8 / #e8e8e8
+S13-L1 divisor 771 (1000,771): #000000 / #000000
+S13-L1 divisor 772 (1000,772): #000000 / #000000
+S10-L1 fundo cartão (1250,880): #f7f7f7 / #f7f7f7
+
+T1-S12-L4 (diferença de pixels captura vazia × preenchida fora das caixas do resultado e dos campos de paredes): {"pixels_diferentes_fora_das_caixas": 0, "caixa_das_diferencas": null, "material_M2xM1_pixels_diferentes": 0}
+
+Apoio:
+$ cd repos/sd-demo-calculadora-de-tinta && E2E_WORKERS=1 npm run test:e2e   # commit ddc2e4cf7bc4d093246b9e878babd453223c4ec1, executado em 2026-12-14T15:27:54Z, saída completa uma vez para todos os casos desta volta
+Trecho literal da saída com os testes de prototipo.spec.ts (CA12:):
+  ✓  16 [chromium] › tests/e2e/prototipo.spec.ts:35:3 › CA12: a tela segue os protótipos vazio e preenchido (Chromium, 1440 px) › as imagens do protótipo existem na pasta da iniciativa (1ms)
+  ✓  17 [chromium] › tests/e2e/prototipo.spec.ts:40:3 › CA12: a tela segue os protótipos vazio e preenchido (Chromium, 1440 px) › sem as medidas das paredes, a tela segue o protótipo vazio (M2) (449ms)
+  ✓  18 [chromium] › tests/e2e/prototipo.spec.ts:79:3 › CA12: a tela segue os protótipos vazio e preenchido (Chromium, 1440 px) › com as medidas preenchidas, a tela segue o protótipo preenchido (M1) e os números seguem as regras (432ms)
+Totais da execução:
+Running 33 tests using 1 worker
+  33 passed (17.9s)

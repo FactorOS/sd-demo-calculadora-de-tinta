@@ -1,0 +1,72 @@
+Máquina e navegador:
+$ uname -a
+Linux 4e6a1142-1b5f-48db-907b-f7963ae614aa 6.8.0-151-generic #151-Ubuntu SMP PREEMPT_DYNAMIC Wed Nov 11 01:28:36 UTC 2026 x86_64 Linux
+$ nproc
+48
+$ grep -m1 'model name' /proc/cpuinfo
+model name	: AMD EPYC 9254 24-Core Processor
+$ grep PRETTY_NAME /etc/os-release
+PRETTY_NAME="Alpine Linux v3.21"
+$ /usr/lib/chromium/chromium --version
+Chromium 136.0.7103.113 
+$ npx playwright --version
+Version 1.66.0
+$ cat ~/.cache/ms-playwright/chromium_headless_shell-1259/chrome-headless-shell-linux64/chrome-headless-shell
+#!/bin/sh
+exec /usr/lib/chromium/chromium --no-sandbox "$@"
+
+$ cd repos/sd-demo-calculadora-de-tinta && E2E_WORKERS=1 npm run test:e2e   # commit ddc2e4cf7bc4d093246b9e878babd453223c4ec1, executado em 2026-12-14T15:27:54Z, saída completa uma vez para todos os casos desta volta
+Trecho literal da saída com os testes de desempenho.spec.ts (CA7:):
+  ✓   1 [chromium] › tests/e2e/desempenho.spec.ts:13:3 › CA7: atualização automática em menos de 1 segundo, sem botão de calcular › não há botão de calcular (570ms)
+  ✓   2 [chromium] › tests/e2e/desempenho.spec.ts:29:3 › CA7: atualização automática em menos de 1 segundo, sem botão de calcular › cada campo de medida atualiza o resultado em menos de 1 s (528ms)
+  ✓   3 [chromium] › tests/e2e/desempenho.spec.ts:48:3 › CA7: atualização automática em menos de 1 segundo, sem botão de calcular › trocar a linha e as demãos atualiza em menos de 1 s (inclui Toque Fosco Completo e 3 demãos) (561ms)
+Totais da execução:
+Running 33 tests using 1 worker
+  33 passed (17.9s)
+
+Observação: o teste não imprime os tempos medidos; ele afirma expect(ms).toBeLessThan(1000) em cada ação.
+
+Passos no navegador (Chromium 136.0.7103.113, /usr/lib/chromium/chromium, viewport 1440×1160, deviceScaleFactor 1; prints da janela 1440×720), executado em 2026-12-14T15:28:54Z:
+$ node /tmp/evid/casos2.cjs CT7
+Leituras literais:
+{
+ "p1": "Resultado | 2 galões de 3,6 L | Fosco Sempre Limpo · 2 demãos | Área das paredes | 14,00 m × 2,70 m | 37,80 m² | Porta e janela | descontadas da área | 2,88 m² | Área a pintar | 34,92 m² | Tinta necessária | 10 m² por litro, por demão | 6,984 L | Custo estimado | R$ 379,80 | 2 galões de R$ 189,90. Sobram 0,216 L.",
+ "botoes": [
+  {
+   "texto": "Rende & Cobre Muito",
+   "papel": "radio"
+  },
+  {
+   "texto": "Fosco Sempre Limpo",
+   "papel": "radio"
+  },
+  {
+   "texto": "Toque Fosco Completo",
+   "papel": "radio"
+  },
+  {
+   "texto": "1 demão",
+   "papel": "radio"
+  },
+  {
+   "texto": "2 demãos",
+   "papel": "radio"
+  },
+  {
+   "texto": "3 demãos",
+   "papel": "radio"
+  },
+  {
+   "texto": "LIMPAR",
+   "papel": "button"
+  }
+ ],
+ "p2": "Resultado | 3 galões de 3,6 L | Fosco Sempre Limpo · 2 demãos | Área das paredes | 14,00 m × 3,00 m | 42,00 m² | Porta e janela | descontadas da área | 2,88 m² | Área a pintar | 39,12 m² | Tinta necessária | 10 m² por litro, por demão | 7,824 L | Custo estimado | R$ 569,70 | 3 galões de R$ 189,90. Sobram 2,976 L.",
+ "p3": "Resultado | 4 galões de 3,6 L | Toque Fosco Completo · 3 demãos | Área das paredes | 14,00 m × 3,00 m | 42,00 m² | Porta e janela | descontadas da área | 2,88 m² | Área a pintar | 39,12 m² | Tinta necessária | 9 m² por litro, por demão | 13,040 L | Custo estimado | R$ 879,60 | 4 galões de R$ 219,90. Sobram 1,360 L."
+}
+
+Peso computado no momento de cada print (getComputedStyle; document.fonts carregadas: Work Sans 300, Work Sans 500, Work Sans 600, Work Sans 700, Work Sans 800):
+prints/CT7-2.png: valores do detalhamento 37,80 m² font-weight 600, 17px, "Work Sans", sans-serif; 2,88 m² font-weight 600, 17px, "Work Sans", sans-serif; 34,92 m² font-weight 600, 17px, "Work Sans", sans-serif; 6,984 L font-weight 600, 17px, "Work Sans", sans-serif; rótulos Área das paredes 500; Porta e janela 500; Área a pintar 500; Tinta necessária 500; valor do custo R$ 379,80 700; Custo estimado Custo estimado 600.
+prints/CT7-p2-2.png: valores do detalhamento 42,00 m² font-weight 600, 17px, "Work Sans", sans-serif; 2,88 m² font-weight 600, 17px, "Work Sans", sans-serif; 39,12 m² font-weight 600, 17px, "Work Sans", sans-serif; 7,824 L font-weight 600, 17px, "Work Sans", sans-serif; rótulos Área das paredes 500; Porta e janela 500; Área a pintar 500; Tinta necessária 500; valor do custo R$ 569,70 700; Custo estimado Custo estimado 600.
+prints/CT7-p3-2.png: valores do detalhamento 42,00 m² font-weight 600, 17px, "Work Sans", sans-serif; 2,88 m² font-weight 600, 17px, "Work Sans", sans-serif; 39,12 m² font-weight 600, 17px, "Work Sans", sans-serif; 13,040 L font-weight 600, 17px, "Work Sans", sans-serif; rótulos Área das paredes 500; Porta e janela 500; Área a pintar 500; Tinta necessária 500; valor do custo R$ 879,60 700; Custo estimado Custo estimado 600.
+T1-S11-L11 pede os valores "negrito, mais pesados que os rótulos" (como_medir: getComputedStyle font-weight comparado) e as Especificações de tela 2bd2565a e b47d2ba2 registram em faltas "Família tipográfica e pesos numéricos: sem fonte escrita; pesos cobrados por relação.": a relação escrita (valores mais pesados que os rótulos) se cumpre em cada print acima; não há valor absoluto escrito para comparar com o computado.

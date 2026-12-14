@@ -1,0 +1,25 @@
+$ cd repos/sd-demo-calculadora-de-tinta && E2E_WORKERS=1 npm run test:e2e   # commit ddc2e4cf7bc4d093246b9e878babd453223c4ec1, executado em 2026-12-14T15:27:54Z, saída completa uma vez para todos os casos desta volta
+Trecho literal da saída com os testes de resultado.spec.ts (CA4:):
+  ✓  19 [chromium] › tests/e2e/resultado.spec.ts:5:3 › História: ver áreas, litros, galões e custo › CA4: áreas das paredes, da porta e janela e área a pintar (343ms)
+Totais da execução:
+Running 33 tests using 1 worker
+  33 passed (17.9s)
+
+$ cd repos/sd-demo-calculadora-de-tinta && npm test -- --run   # executado em 2026-12-14T15:27:53Z
+Trecho literal da saída:
+ ✓ tests/unit/calculo.test.ts (25 tests) 16ms
+ Test Files  5 passed (5)
+      Tests  52 passed (52)
+
+Passos no navegador (Chromium 136.0.7103.113, /usr/lib/chromium/chromium, viewport 1440×1160, deviceScaleFactor 1; prints da janela 1440×720), executado em 2026-12-14T15:28:46Z:
+$ node /tmp/evid/casos2.cjs CT4
+Leituras literais:
+{
+ "paredes": "Área das paredes\n14,00 m × 2,70 m\n37,80 m²",
+ "aberturas": "Porta e janela\ndescontadas da área\n2,88 m²",
+ "pintar": "Área a pintar\n34,92 m²"
+}
+
+Peso computado no momento de cada print (getComputedStyle; document.fonts carregadas: Work Sans 300, Work Sans 500, Work Sans 600, Work Sans 700, Work Sans 800):
+prints/CT4-2.png: valores do detalhamento 37,80 m² font-weight 600, 17px, "Work Sans", sans-serif; 2,88 m² font-weight 600, 17px, "Work Sans", sans-serif; 34,92 m² font-weight 600, 17px, "Work Sans", sans-serif; 6,984 L font-weight 600, 17px, "Work Sans", sans-serif; rótulos Área das paredes 500; Porta e janela 500; Área a pintar 500; Tinta necessária 500; valor do custo R$ 379,80 700; Custo estimado Custo estimado 600.
+T1-S11-L11 pede os valores "negrito, mais pesados que os rótulos" (como_medir: getComputedStyle font-weight comparado) e as Especificações de tela 2bd2565a e b47d2ba2 registram em faltas "Família tipográfica e pesos numéricos: sem fonte escrita; pesos cobrados por relação.": a relação escrita (valores mais pesados que os rótulos) se cumpre em cada print acima; não há valor absoluto escrito para comparar com o computado.

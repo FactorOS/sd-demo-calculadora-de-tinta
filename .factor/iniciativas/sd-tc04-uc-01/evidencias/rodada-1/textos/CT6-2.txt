@@ -1,0 +1,41 @@
+$ cd repos/sd-demo-calculadora-de-tinta && E2E_WORKERS=1 npm run test:e2e   # commit ddc2e4cf7bc4d093246b9e878babd453223c4ec1, executado em 2026-12-14T15:27:54Z, saída completa uma vez para todos os casos desta volta
+Trecho literal da saída com os testes de resultado.spec.ts (CA6:):
+  ✓  22 [chromium] › tests/e2e/resultado.spec.ts:34:3 › História: ver áreas, litros, galões e custo › CA6: litros, galões, custo e sobra com Fosco Sempre Limpo e 2 demãos (461ms)
+  ✓  23 [chromium] › tests/e2e/resultado.spec.ts:53:5 › História: ver áreas, litros, galões e custo › CA6: catálogo da linha Rende & Cobre Muito (463ms)
+  ✓  24 [chromium] › tests/e2e/resultado.spec.ts:53:5 › História: ver áreas, litros, galões e custo › CA6: catálogo da linha Toque Fosco Completo (427ms)
+Totais da execução:
+Running 33 tests using 1 worker
+  33 passed (17.9s)
+
+$ cd repos/sd-demo-calculadora-de-tinta && npm test -- --run   # executado em 2026-12-14T15:27:53Z
+Trecho literal da saída:
+ ✓ tests/unit/calculo.test.ts (25 tests) 16ms
+ ✓ tests/unit/catalogo.test.ts (5 tests) 8ms
+ Test Files  5 passed (5)
+      Tests  52 passed (52)
+
+Passos no navegador (Chromium 136.0.7103.113, /usr/lib/chromium/chromium, viewport 1440×1160, deviceScaleFactor 1; prints da janela 1440×720), executado em 2026-12-14T15:28:51Z:
+$ node /tmp/evid/casos2.cjs CT6
+Leituras literais:
+{
+ "linhas": [
+  {
+   "linha": "Fosco Sempre Limpo",
+   "cartao": "Resultado | 2 galões de 3,6 L | Fosco Sempre Limpo · 2 demãos | Área das paredes | 14,00 m × 2,70 m | 37,80 m² | Porta e janela | descontadas da área | 2,88 m² | Área a pintar | 34,92 m² | Tinta necessária | 10 m² por litro, por demão | 6,984 L | Custo estimado | R$ 379,80 | 2 galões de R$ 189,90. Sobram 0,216 L."
+  },
+  {
+   "linha": "Rende & Cobre Muito",
+   "cartao": "Resultado | 2 galões de 3,6 L | Rende & Cobre Muito · 2 demãos | Área das paredes | 14,00 m × 2,70 m | 37,80 m² | Porta e janela | descontadas da área | 2,88 m² | Área a pintar | 34,92 m² | Tinta necessária | 12 m² por litro, por demão | 5,820 L | Custo estimado | R$ 319,80 | 2 galões de R$ 159,90. Sobram 1,380 L."
+  },
+  {
+   "linha": "Toque Fosco Completo",
+   "cartao": "Resultado | 3 galões de 3,6 L | Toque Fosco Completo · 2 demãos | Área das paredes | 14,00 m × 2,70 m | 37,80 m² | Porta e janela | descontadas da área | 2,88 m² | Área a pintar | 34,92 m² | Tinta necessária | 9 m² por litro, por demão | 7,760 L | Custo estimado | R$ 659,70 | 3 galões de R$ 219,90. Sobram 3,040 L."
+  }
+ ]
+}
+
+Peso computado no momento de cada print (getComputedStyle; document.fonts carregadas: Work Sans 300, Work Sans 500, Work Sans 600, Work Sans 700, Work Sans 800):
+prints/CT6-2.png: valores do detalhamento 37,80 m² font-weight 600, 17px, "Work Sans", sans-serif; 2,88 m² font-weight 600, 17px, "Work Sans", sans-serif; 34,92 m² font-weight 600, 17px, "Work Sans", sans-serif; 6,984 L font-weight 600, 17px, "Work Sans", sans-serif; rótulos Área das paredes 500; Porta e janela 500; Área a pintar 500; Tinta necessária 500; valor do custo R$ 379,80 700; Custo estimado Custo estimado 600.
+prints/CT6-p2-2.png: valores do detalhamento 37,80 m² font-weight 600, 17px, "Work Sans", sans-serif; 2,88 m² font-weight 600, 17px, "Work Sans", sans-serif; 34,92 m² font-weight 600, 17px, "Work Sans", sans-serif; 5,820 L font-weight 600, 17px, "Work Sans", sans-serif; rótulos Área das paredes 500; Porta e janela 500; Área a pintar 500; Tinta necessária 500; valor do custo R$ 319,80 700; Custo estimado Custo estimado 600.
+prints/CT6-p3-2.png: valores do detalhamento 37,80 m² font-weight 600, 17px, "Work Sans", sans-serif; 2,88 m² font-weight 600, 17px, "Work Sans", sans-serif; 34,92 m² font-weight 600, 17px, "Work Sans", sans-serif; 7,760 L font-weight 600, 17px, "Work Sans", sans-serif; rótulos Área das paredes 500; Porta e janela 500; Área a pintar 500; Tinta necessária 500; valor do custo R$ 659,70 700; Custo estimado Custo estimado 600.
+T1-S11-L11 pede os valores "negrito, mais pesados que os rótulos" (como_medir: getComputedStyle font-weight comparado) e as Especificações de tela 2bd2565a e b47d2ba2 registram em faltas "Família tipográfica e pesos numéricos: sem fonte escrita; pesos cobrados por relação.": a relação escrita (valores mais pesados que os rótulos) se cumpre em cada print acima; não há valor absoluto escrito para comparar com o computado.

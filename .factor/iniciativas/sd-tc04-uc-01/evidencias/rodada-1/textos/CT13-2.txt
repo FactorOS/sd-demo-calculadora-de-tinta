@@ -1,0 +1,116 @@
+$ cd repos/sd-demo-calculadora-de-tinta && E2E_WORKERS=1 npm run test:e2e   # commit ddc2e4cf7bc4d093246b9e878babd453223c4ec1, executado em 2026-12-14T15:27:54Z, saída completa uma vez para todos os casos desta volta
+Trecho literal da saída com os testes de privacidade.spec.ts (CA13:):
+  ✓  13 [chromium] › tests/e2e/privacidade.spec.ts:29:3 › CA13: nada da sessão permanece após recarregar ou fechar a página › recarregar volta ao estado de abertura sem dado guardado (573ms)
+  ✓  14 [chromium] › tests/e2e/privacidade.spec.ts:38:3 › CA13: nada da sessão permanece após recarregar ou fechar a página › fechar e reabrir a página volta ao estado de abertura sem dado guardado (1.1s)
+Totais da execução:
+Running 33 tests using 1 worker
+  33 passed (17.9s)
+
+Passos no navegador (Chromium 136.0.7103.113, /usr/lib/chromium/chromium, viewport 1440×1160, deviceScaleFactor 1; prints da janela 1440×720), executado em 2026-12-14T15:29:03Z:
+$ node /tmp/evid/casos2.cjs CT13
+Leituras literais:
+{
+ "preenchido": {
+  "valores": {
+   "Comprimento total das paredes": "14,00",
+   "Altura das paredes": "2,70",
+   "Largura da porta": "0,80",
+   "Altura da porta": "2,10",
+   "Largura da janela": "1,20",
+   "Altura da janela": "1,00"
+  },
+  "cartao": "Resultado | 4 galões de 3,6 L | Toque Fosco Completo · 3 demãos | Área das paredes | 14,00 m × 2,70 m | 37,80 m² | Porta e janela | descontadas da área | 2,88 m² | Área a pintar | 34,92 m² | Tinta necessária | 9 m² por litro, por demão | 11,640 L | Custo estimado | R$ 879,60 | 4 galões de R$ 219,90. Sobram 2,760 L."
+ },
+ "apos_recarregar": {
+  "valores": {
+   "Comprimento total das paredes": "",
+   "Altura das paredes": "",
+   "Largura da porta": "0,80",
+   "Altura da porta": "2,10",
+   "Largura da janela": "1,20",
+   "Altura da janela": "1,00"
+  },
+  "escolhas": [
+   {
+    "nome": "Rende & Cobre Muito",
+    "checked": "false"
+   },
+   {
+    "nome": "Fosco Sempre Limpo",
+    "checked": "true"
+   },
+   {
+    "nome": "Toque Fosco Completo",
+    "checked": "false"
+   },
+   {
+    "nome": "1 demão",
+    "checked": "false"
+   },
+   {
+    "nome": "2 demãos",
+    "checked": "true"
+   },
+   {
+    "nome": "3 demãos",
+    "checked": "false"
+   }
+  ],
+  "cartao": "Resultado | Informe o comprimento total e a altura das paredes para ver o resultado.",
+  "armazenamento": {
+   "localStorage": 0,
+   "sessionStorage": 0,
+   "cookie": "",
+   "indexedDB": []
+  }
+ },
+ "apos_fechar_reabrir": {
+  "valores": {
+   "Comprimento total das paredes": "",
+   "Altura das paredes": "",
+   "Largura da porta": "0,80",
+   "Altura da porta": "2,10",
+   "Largura da janela": "1,20",
+   "Altura da janela": "1,00"
+  },
+  "escolhas": [
+   {
+    "nome": "Rende & Cobre Muito",
+    "checked": "false"
+   },
+   {
+    "nome": "Fosco Sempre Limpo",
+    "checked": "true"
+   },
+   {
+    "nome": "Toque Fosco Completo",
+    "checked": "false"
+   },
+   {
+    "nome": "1 demão",
+    "checked": "false"
+   },
+   {
+    "nome": "2 demãos",
+    "checked": "true"
+   },
+   {
+    "nome": "3 demãos",
+    "checked": "false"
+   }
+  ],
+  "cartao": "Resultado | Informe o comprimento total e a altura das paredes para ver o resultado.",
+  "armazenamento": {
+   "localStorage": 0,
+   "sessionStorage": 0,
+   "cookie": "",
+   "indexedDB": []
+  }
+ }
+}
+
+Peso computado no momento de cada print (getComputedStyle; document.fonts carregadas: Work Sans 300, Work Sans 500, Work Sans 600, Work Sans 700, Work Sans 800):
+prints/CT13-2.png: valores do detalhamento 37,80 m² font-weight 600, 17px, "Work Sans", sans-serif; 2,88 m² font-weight 600, 17px, "Work Sans", sans-serif; 34,92 m² font-weight 600, 17px, "Work Sans", sans-serif; 11,640 L font-weight 600, 17px, "Work Sans", sans-serif; rótulos Área das paredes 500; Porta e janela 500; Área a pintar 500; Tinta necessária 500; valor do custo R$ 879,60 700; Custo estimado Custo estimado 600.
+prints/CT13-p2-2.png: sem detalhamento na tela (nenhum .detalhe-valor).
+prints/CT13-p3-2.png: sem detalhamento na tela (nenhum .detalhe-valor).
+T1-S11-L11 pede os valores "negrito, mais pesados que os rótulos" (como_medir: getComputedStyle font-weight comparado) e as Especificações de tela 2bd2565a e b47d2ba2 registram em faltas "Família tipográfica e pesos numéricos: sem fonte escrita; pesos cobrados por relação.": a relação escrita (valores mais pesados que os rótulos) se cumpre em cada print acima; não há valor absoluto escrito para comparar com o computado.

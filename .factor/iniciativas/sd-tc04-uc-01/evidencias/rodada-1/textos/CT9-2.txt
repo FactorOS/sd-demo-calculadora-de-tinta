@@ -1,0 +1,37 @@
+
+Passos no navegador (Chromium 136.0.7103.113, /usr/lib/chromium/chromium, viewport 1440×1160, deviceScaleFactor 1; prints da janela 1440×720), executado em 2026-12-14T15:28:56Z:
+$ node /tmp/evid/casos2.cjs CT9
+Leituras literais:
+{
+ "situacoes": [
+  {
+   "situacao": "1,00 × 1,00",
+   "cartao": "Resultado | A porta e a janela somam mais que as paredes. Revise as medidas.",
+   "tem_resultado": false
+  },
+  {
+   "situacao": "2,88 × 1,00",
+   "cartao": "Resultado | A porta e a janela somam mais que as paredes. Revise as medidas.",
+   "tem_resultado": false
+  },
+  {
+   "situacao": "2,89 × 1,00",
+   "cartao": "Resultado | 1 galões de 3,6 L | Fosco Sempre Limpo · 2 demãos | Área das paredes | 2,89 m × 1,00 m | 2,89 m² | Porta e janela | descontadas da área | 2,88 m² | Área a pintar | 0,01 m² | Tinta necessária | 10 m² por litro, por demão | 0,002 L | Custo estimado | R$ 189,90 | 1 galões de R$ 189,90. Sobram 3,598 L.",
+   "tem_resultado": true
+  }
+ ]
+}
+
+Peso computado no momento de cada print (getComputedStyle; document.fonts carregadas: Work Sans 300, Work Sans 500, Work Sans 600, Work Sans 700, Work Sans 800):
+prints/CT9-2.png: sem detalhamento na tela (nenhum .detalhe-valor).
+prints/CT9-p2-2.png: sem detalhamento na tela (nenhum .detalhe-valor).
+prints/CT9-p3-2.png: valores do detalhamento 2,89 m² font-weight 600, 17px, "Work Sans", sans-serif; 2,88 m² font-weight 600, 17px, "Work Sans", sans-serif; 0,01 m² font-weight 600, 17px, "Work Sans", sans-serif; 0,002 L font-weight 600, 17px, "Work Sans", sans-serif; rótulos Área das paredes 500; Porta e janela 500; Área a pintar 500; Tinta necessária 500; valor do custo R$ 189,90 700; Custo estimado Custo estimado 600.
+T1-S11-L11 pede os valores "negrito, mais pesados que os rótulos" (como_medir: getComputedStyle font-weight comparado) e as Especificações de tela 2bd2565a e b47d2ba2 registram em faltas "Família tipográfica e pesos numéricos: sem fonte escrita; pesos cobrados por relação.": a relação escrita (valores mais pesados que os rótulos) se cumpre em cada print acima; não há valor absoluto escrito para comparar com o computado.
+
+Apoio:
+$ cd repos/sd-demo-calculadora-de-tinta && E2E_WORKERS=1 npm run test:e2e   # commit ddc2e4cf7bc4d093246b9e878babd453223c4ec1, executado em 2026-12-14T15:27:54Z, saída completa uma vez para todos os casos desta volta
+Trecho literal da saída com os testes de resultado.spec.ts (CA9:):
+  ✓  30 [chromium] › tests/e2e/resultado.spec.ts:83:3 › História: ver áreas, litros, galões e custo › CA9: mensagem quando porta e janela somam área igual ou maior que a das paredes (372ms)
+Totais da execução:
+Running 33 tests using 1 worker
+  33 passed (17.9s)

@@ -1,0 +1,97 @@
+Chamada:
+$ cd repos/sd-demo-calculadora-de-tinta && node /tmp/evid/casos2.cjs CT17   # executado em 2026-12-14T15:29:10Z, aplicação de pé em http://127.0.0.1:5173/ (npm run dev -- --host 127.0.0.1 --port 5173, commit ddc2e4cf7bc4d093246b9e878babd453223c4ec1)
+
+Navegador e contexto (Playwright do Repositório, node_modules/playwright):
+chromium.launch({ executablePath: "/usr/lib/chromium/chromium", args: ["--no-sandbox"] }); novaPagina = browser.newContext({ viewport: { width: 1440, height: 1160 }, deviceScaleFactor: 1 }).newPage(); abrir = page.goto("http://127.0.0.1:5173/") + waitForLoadState("networkidle") + document.fonts.ready + heading visível
+
+Sequência literal de chamadas Playwright do caso (função CT17 do script, como rodou):
+async CT17(b) {
+    const { ctx, p } = await novaPagina(b); const o = { executado_em: agora() };
+    const armaz = async (pg) => pg.evaluate(async () => ({ localStorage: localStorage.length, sessionStorage: sessionStorage.length, cookie: document.cookie, indexedDB: (await indexedDB.databases()).map((d) => d.name), caches: await caches.keys() }));
+    const ctxs = async () => ({ cookies: await ctx.cookies(), storageState: await ctx.storageState() });
+    const preencher = async (pg) => { const v = ['14,00', '2,70', '0,90', '2,00', '1,50', '1,20']; for (let i = 0; i < 6; i++) await digitar(pg, C[i], v[i]); await pg.getByRole('radio', { name: 'Toque Fosco Completo' }).click(); await pg.getByRole('radio', { name: '3 demãos' }).click(); };
+    await abrir(p); o.base = await armaz(p);
+    await preencher(p); o.preenchido = await valores(p);
+    await p.reload(); await pronto(p);
+    o.apos_recarregar = { valores: await valores(p), escolhas: (await escolhas(p)).filter((x) => x.checked === 'true').map((x) => x.nome), cartao: await cartao(p), armazenamento: await armaz(p), ...(await ctxs()) };
+    await preencher(p); await p.close();
+    const p2 = await ctx.newPage(); await abrir(p2);
+    o.apos_fechar_reabrir = { valores: await valores(p2), escolhas: (await escolhas(p2)).filter((x) => x.checked === 'true').map((x) => x.nome), cartao: await cartao(p2), armazenamento: await armaz(p2), ...(await ctxs()) };
+    await ctx.close(); return o;
+  }
+
+Saída literal (leituras gravadas pela função, JSON):
+{
+ "base": {
+  "localStorage": 0,
+  "sessionStorage": 0,
+  "cookie": "",
+  "indexedDB": [],
+  "caches": []
+ },
+ "preenchido": {
+  "Comprimento total das paredes": "14,00",
+  "Altura das paredes": "2,70",
+  "Largura da porta": "0,90",
+  "Altura da porta": "2,00",
+  "Largura da janela": "1,50",
+  "Altura da janela": "1,20"
+ },
+ "apos_recarregar": {
+  "valores": {
+   "Comprimento total das paredes": "",
+   "Altura das paredes": "",
+   "Largura da porta": "0,80",
+   "Altura da porta": "2,10",
+   "Largura da janela": "1,20",
+   "Altura da janela": "1,00"
+  },
+  "escolhas": [
+   "Fosco Sempre Limpo",
+   "2 demãos"
+  ],
+  "cartao": "Resultado | Informe o comprimento total e a altura das paredes para ver o resultado.",
+  "armazenamento": {
+   "localStorage": 0,
+   "sessionStorage": 0,
+   "cookie": "",
+   "indexedDB": [],
+   "caches": []
+  },
+  "cookies": [],
+  "storageState": {
+   "cookies": [],
+   "origins": []
+  }
+ },
+ "apos_fechar_reabrir": {
+  "valores": {
+   "Comprimento total das paredes": "",
+   "Altura das paredes": "",
+   "Largura da porta": "0,80",
+   "Altura da porta": "2,10",
+   "Largura da janela": "1,20",
+   "Altura da janela": "1,00"
+  },
+  "escolhas": [
+   "Fosco Sempre Limpo",
+   "2 demãos"
+  ],
+  "cartao": "Resultado | Informe o comprimento total e a altura das paredes para ver o resultado.",
+  "armazenamento": {
+   "localStorage": 0,
+   "sessionStorage": 0,
+   "cookie": "",
+   "indexedDB": [],
+   "caches": []
+  },
+  "cookies": [],
+  "storageState": {
+   "cookies": [],
+   "origins": []
+  }
+ }
+}
+
+Saída do script no terminal:
+CT17 ok 2026-12-14T15:29:10Z

@@ -1,0 +1,63 @@
+
+Passos no navegador (Chromium 136.0.7103.113, /usr/lib/chromium/chromium, viewport 1440×1160, deviceScaleFactor 1; prints da janela 1440×720), executado em 2026-12-14T15:28:48Z:
+$ node /tmp/evid/casos2.cjs CT5
+Leituras literais:
+{
+ "passos": [
+  {
+   "estado": "partida",
+   "aberturas": "Porta e janela\ndescontadas da área\n2,88 m²",
+   "pintar": "Área a pintar\n34,92 m²",
+   "resultado_completo": true,
+   "avisos": []
+  },
+  {
+   "estado": "largura da porta 0",
+   "aberturas": "Porta e janela\ndescontadas da área\n1,20 m²",
+   "pintar": "Área a pintar\n36,60 m²",
+   "resultado_completo": true,
+   "avisos": [],
+   "valor_campo": "0"
+  },
+  {
+   "estado": "altura da janela 0",
+   "aberturas": "Porta e janela\ndescontadas da área\n1,68 m²",
+   "pintar": "Área a pintar\n36,12 m²",
+   "resultado_completo": true,
+   "avisos": [],
+   "valor_campo": "0"
+  },
+  {
+   "estado": "largura da porta vazia",
+   "aberturas": "Porta e janela\ndescontadas da área\n1,20 m²",
+   "pintar": "Área a pintar\n36,60 m²",
+   "resultado_completo": true,
+   "avisos": [],
+   "valor_campo": ""
+  },
+  {
+   "estado": "altura da janela vazia",
+   "aberturas": "Porta e janela\ndescontadas da área\n1,68 m²",
+   "pintar": "Área a pintar\n36,12 m²",
+   "resultado_completo": true,
+   "avisos": [],
+   "valor_campo": ""
+  }
+ ]
+}
+
+Peso computado no momento de cada print (getComputedStyle; document.fonts carregadas: Work Sans 300, Work Sans 500, Work Sans 600, Work Sans 700, Work Sans 800):
+prints/CT5-2.png: valores do detalhamento 37,80 m² font-weight 600, 17px, "Work Sans", sans-serif; 1,20 m² font-weight 600, 17px, "Work Sans", sans-serif; 36,60 m² font-weight 600, 17px, "Work Sans", sans-serif; 7,320 L font-weight 600, 17px, "Work Sans", sans-serif; rótulos Área das paredes 500; Porta e janela 500; Área a pintar 500; Tinta necessária 500; valor do custo R$ 569,70 700; Custo estimado Custo estimado 600.
+prints/CT5-p2-2.png: valores do detalhamento 37,80 m² font-weight 600, 17px, "Work Sans", sans-serif; 1,68 m² font-weight 600, 17px, "Work Sans", sans-serif; 36,12 m² font-weight 600, 17px, "Work Sans", sans-serif; 7,224 L font-weight 600, 17px, "Work Sans", sans-serif; rótulos Área das paredes 500; Porta e janela 500; Área a pintar 500; Tinta necessária 500; valor do custo R$ 569,70 700; Custo estimado Custo estimado 600.
+prints/CT5-p3-2.png: valores do detalhamento 37,80 m² font-weight 600, 17px, "Work Sans", sans-serif; 1,20 m² font-weight 600, 17px, "Work Sans", sans-serif; 36,60 m² font-weight 600, 17px, "Work Sans", sans-serif; 7,320 L font-weight 600, 17px, "Work Sans", sans-serif; rótulos Área das paredes 500; Porta e janela 500; Área a pintar 500; Tinta necessária 500; valor do custo R$ 569,70 700; Custo estimado Custo estimado 600.
+prints/CT5-p4-2.png: valores do detalhamento 37,80 m² font-weight 600, 17px, "Work Sans", sans-serif; 1,68 m² font-weight 600, 17px, "Work Sans", sans-serif; 36,12 m² font-weight 600, 17px, "Work Sans", sans-serif; 7,224 L font-weight 600, 17px, "Work Sans", sans-serif; rótulos Área das paredes 500; Porta e janela 500; Área a pintar 500; Tinta necessária 500; valor do custo R$ 569,70 700; Custo estimado Custo estimado 600.
+T1-S11-L11 pede os valores "negrito, mais pesados que os rótulos" (como_medir: getComputedStyle font-weight comparado) e as Especificações de tela 2bd2565a e b47d2ba2 registram em faltas "Família tipográfica e pesos numéricos: sem fonte escrita; pesos cobrados por relação.": a relação escrita (valores mais pesados que os rótulos) se cumpre em cada print acima; não há valor absoluto escrito para comparar com o computado.
+
+Apoio:
+$ cd repos/sd-demo-calculadora-de-tinta && E2E_WORKERS=1 npm run test:e2e   # commit ddc2e4cf7bc4d093246b9e878babd453223c4ec1, executado em 2026-12-14T15:27:54Z, saída completa uma vez para todos os casos desta volta
+Trecho literal da saída com os testes de resultado.spec.ts (CA5:):
+  ✓  20 [chromium] › tests/e2e/resultado.spec.ts:16:3 › História: ver áreas, litros, galões e custo › CA5: porta com medida zerada tem área zero e não é descontada (388ms)
+  ✓  21 [chromium] › tests/e2e/resultado.spec.ts:25:3 › História: ver áreas, litros, galões e custo › CA5: janela com medida zerada tem área zero e não é descontada (407ms)
+Totais da execução:
+Running 33 tests using 1 worker
+  33 passed (17.9s)

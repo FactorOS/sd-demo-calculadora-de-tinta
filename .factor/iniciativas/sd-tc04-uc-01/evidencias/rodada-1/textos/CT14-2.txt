@@ -1,0 +1,236 @@
+$ cd repos/sd-demo-calculadora-de-tinta && E2E_WORKERS=1 npm run test:e2e   # commit ddc2e4cf7bc4d093246b9e878babd453223c4ec1, executado em 2026-12-14T15:27:54Z, saída completa uma vez para todos os casos desta volta
+Trecho literal da saída com os testes de privacidade.spec.ts (CA14:):
+  ✓  15 [chromium] › tests/e2e/privacidade.spec.ts:61:1 › CA14: uso sem login e sem dado pessoal (460ms)
+Totais da execução:
+Running 33 tests using 1 worker
+  33 passed (17.9s)
+
+Passos no navegador (Chromium 136.0.7103.113, /usr/lib/chromium/chromium, viewport 1440×1160, deviceScaleFactor 1; prints da janela 1440×720), executado em 2026-12-14T15:29:08Z:
+$ node /tmp/evid/casos2.cjs CT14
+Leituras literais:
+{
+ "requisicoes": [
+  {
+   "metodo": "GET",
+   "endereco": "http://127.0.0.1:5173/",
+   "corpo": null
+  },
+  {
+   "metodo": "GET",
+   "endereco": "http://127.0.0.1:5173/@vite/client",
+   "corpo": null
+  },
+  {
+   "metodo": "GET",
+   "endereco": "http://127.0.0.1:5173/src/main.tsx",
+   "corpo": null
+  },
+  {
+   "metodo": "GET",
+   "endereco": "http://127.0.0.1:5173/@react-refresh",
+   "corpo": null
+  },
+  {
+   "metodo": "GET",
+   "endereco": "http://127.0.0.1:5173/node_modules/.vite/deps/react.js?v=f69ee2d8",
+   "corpo": null
+  },
+  {
+   "metodo": "GET",
+   "endereco": "http://127.0.0.1:5173/node_modules/.vite/deps/react-dom_client.js?v=9501b556",
+   "corpo": null
+  },
+  {
+   "metodo": "GET",
+   "endereco": "http://127.0.0.1:5173/node_modules/@fontsource/work-sans/300.css",
+   "corpo": null
+  },
+  {
+   "metodo": "GET",
+   "endereco": "http://127.0.0.1:5173/node_modules/@fontsource/work-sans/400.css",
+   "corpo": null
+  },
+  {
+   "metodo": "GET",
+   "endereco": "http://127.0.0.1:5173/node_modules/@fontsource/work-sans/500.css",
+   "corpo": null
+  },
+  {
+   "metodo": "GET",
+   "endereco": "http://127.0.0.1:5173/node_modules/@fontsource/work-sans/600.css",
+   "corpo": null
+  },
+  {
+   "metodo": "GET",
+   "endereco": "http://127.0.0.1:5173/node_modules/@fontsource/work-sans/700.css",
+   "corpo": null
+  },
+  {
+   "metodo": "GET",
+   "endereco": "http://127.0.0.1:5173/node_modules/@fontsource/work-sans/800.css",
+   "corpo": null
+  },
+  {
+   "metodo": "GET",
+   "endereco": "http://127.0.0.1:5173/src/styles/app.css",
+   "corpo": null
+  },
+  {
+   "metodo": "GET",
+   "endereco": "http://127.0.0.1:5173/src/App.tsx",
+   "corpo": null
+  },
+  {
+   "metodo": "GET",
+   "endereco": "http://127.0.0.1:5173/node_modules/.vite/deps/react_jsx-dev-runtime.js?v=f69ee2d8",
+   "corpo": null
+  },
+  {
+   "metodo": "GET",
+   "endereco": "http://127.0.0.1:5173/node_modules/vite/dist/client/env.mjs",
+   "corpo": null
+  },
+  {
+   "metodo": "GET",
+   "endereco": "http://127.0.0.1:5173/node_modules/.vite/deps/react-Bzcp1ajZ.js?v=ab44c2cd",
+   "corpo": null
+  },
+  {
+   "metodo": "GET",
+   "endereco": "http://127.0.0.1:5173/node_modules/.vite/deps/react-dom-C82kRs59.js?v=ab44c2cd",
+   "corpo": null
+  },
+  {
+   "metodo": "GET",
+   "endereco": "http://127.0.0.1:5173/src/components/ErrorBoundary.tsx",
+   "corpo": null
+  },
+  {
+   "metodo": "GET",
+   "endereco": "http://127.0.0.1:5173/src/components/Pagina.tsx",
+   "corpo": null
+  },
+  {
+   "metodo": "GET",
+   "endereco": "http://127.0.0.1:5173/src/components/Cabecalho.tsx",
+   "corpo": null
+  },
+  {
+   "metodo": "GET",
+   "endereco": "http://127.0.0.1:5173/src/components/Calculadora.tsx",
+   "corpo": null
+  },
+  {
+   "metodo": "GET",
+   "endereco": "http://127.0.0.1:5173/src/domain/catalogo.ts",
+   "corpo": null
+  },
+  {
+   "metodo": "GET",
+   "endereco": "http://127.0.0.1:5173/src/domain/calculo.ts",
+   "corpo": null
+  },
+  {
+   "metodo": "GET",
+   "endereco": "http://127.0.0.1:5173/src/domain/estado.ts",
+   "corpo": null
+  },
+  {
+   "metodo": "GET",
+   "endereco": "http://127.0.0.1:5173/src/components/CampoMedida.tsx",
+   "corpo": null
+  },
+  {
+   "metodo": "GET",
+   "endereco": "http://127.0.0.1:5173/src/components/Resultado.tsx",
+   "corpo": null
+  },
+  {
+   "metodo": "GET",
+   "endereco": "http://127.0.0.1:5173/src/domain/validacao.ts",
+   "corpo": null
+  },
+  {
+   "metodo": "GET",
+   "endereco": "http://127.0.0.1:5173/src/domain/formato.ts",
+   "corpo": null
+  },
+  {
+   "metodo": "GET",
+   "endereco": "http://127.0.0.1:5173/node_modules/@fontsource/work-sans/files/work-sans-latin-500-normal.woff2",
+   "corpo": null
+  },
+  {
+   "metodo": "GET",
+   "endereco": "http://127.0.0.1:5173/node_modules/@fontsource/work-sans/files/work-sans-latin-300-normal.woff2",
+   "corpo": null
+  },
+  {
+   "metodo": "GET",
+   "endereco": "http://127.0.0.1:5173/node_modules/@fontsource/work-sans/files/work-sans-latin-600-normal.woff2",
+   "corpo": null
+  },
+  {
+   "metodo": "GET",
+   "endereco": "http://127.0.0.1:5173/node_modules/@fontsource/work-sans/files/work-sans-latin-700-normal.woff2",
+   "corpo": null
+  },
+  {
+   "metodo": "GET",
+   "endereco": "http://127.0.0.1:5173/node_modules/@fontsource/work-sans/files/work-sans-latin-800-normal.woff2",
+   "corpo": null
+  }
+ ],
+ "campos": [
+  {
+   "tag": "input",
+   "tipo": "text",
+   "rotulo": "Comprimento total das paredes",
+   "autocomplete": "off",
+   "inputmode": "decimal"
+  },
+  {
+   "tag": "input",
+   "tipo": "text",
+   "rotulo": "Altura das paredes",
+   "autocomplete": "off",
+   "inputmode": "decimal"
+  },
+  {
+   "tag": "input",
+   "tipo": "text",
+   "rotulo": "Largura da porta",
+   "autocomplete": "off",
+   "inputmode": "decimal"
+  },
+  {
+   "tag": "input",
+   "tipo": "text",
+   "rotulo": "Altura da porta",
+   "autocomplete": "off",
+   "inputmode": "decimal"
+  },
+  {
+   "tag": "input",
+   "tipo": "text",
+   "rotulo": "Largura da janela",
+   "autocomplete": "off",
+   "inputmode": "decimal"
+  },
+  {
+   "tag": "input",
+   "tipo": "text",
+   "rotulo": "Altura da janela",
+   "autocomplete": "off",
+   "inputmode": "decimal"
+  }
+ ],
+ "formularios": 0,
+ "login_ou_dado_pessoal": [],
+ "cartao": "Resultado | 2 galões de 3,6 L | Rende & Cobre Muito · 2 demãos | Área das paredes | 14,00 m × 2,70 m | 37,80 m² | Porta e janela | descontadas da área | 2,88 m² | Área a pintar | 34,92 m² | Tinta necessária | 12 m² por litro, por demão | 5,820 L | Custo estimado | R$ 319,80 | 2 galões de R$ 159,90. Sobram 1,380 L."
+}
+
+Peso computado no momento de cada print (getComputedStyle; document.fonts carregadas: Work Sans 300, Work Sans 500, Work Sans 600, Work Sans 700, Work Sans 800):
+prints/CT14-2.png: sem detalhamento na tela (nenhum .detalhe-valor).
+prints/CT14-p2-2.png: valores do detalhamento 37,80 m² font-weight 600, 17px, "Work Sans", sans-serif; 2,88 m² font-weight 600, 17px, "Work Sans", sans-serif; 34,92 m² font-weight 600, 17px, "Work Sans", sans-serif; 5,820 L font-weight 600, 17px, "Work Sans", sans-serif; rótulos Área das paredes 500; Porta e janela 500; Área a pintar 500; Tinta necessária 500; valor do custo R$ 319,80 700; Custo estimado Custo estimado 600.
+T1-S11-L11 pede os valores "negrito, mais pesados que os rótulos" (como_medir: getComputedStyle font-weight comparado) e as Especificações de tela 2bd2565a e b47d2ba2 registram em faltas "Família tipográfica e pesos numéricos: sem fonte escrita; pesos cobrados por relação.": a relação escrita (valores mais pesados que os rótulos) se cumpre em cada print acima; não há valor absoluto escrito para comparar com o computado.
