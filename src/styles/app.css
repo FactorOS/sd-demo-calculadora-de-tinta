@@ -1,0 +1,485 @@
+/* Tela T1 a 1440 px (Especificações de tela 86562116 e 7e8b46de). */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  background: #ffffff;
+}
+
+body {
+  font-family: 'Work Sans', Arial, sans-serif;
+  color: #000000;
+  -webkit-font-smoothing: antialiased;
+  min-height: 1160px;
+}
+
+p,
+h1,
+h2,
+dl,
+dd,
+ul {
+  margin: 0;
+  padding: 0;
+}
+
+button,
+input {
+  font-family: inherit;
+}
+
+.conteudo {
+  width: 1168px;
+  margin: 0 auto;
+}
+
+/* T1-S01 Cabeçalho */
+.cabecalho {
+  height: 64px;
+  background: #ffffff;
+  border-bottom: 1px solid #e8e8e8;
+}
+
+.cabecalho__faixa {
+  height: 63px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.marca {
+  display: flex;
+  align-items: center;
+}
+
+.marca__simbolo {
+  display: block;
+  width: 22px;
+  height: 22px;
+  background: #f66602;
+  border-radius: 3px;
+  transform: rotate(-8deg);
+}
+
+.marca__nome {
+  margin-left: 8px;
+  font-size: 30px;
+  font-weight: 800;
+  line-height: 36px;
+  color: #000000;
+  letter-spacing: -1.85px;
+  position: relative;
+  top: -1px;
+}
+
+.contato {
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 20px;
+  color: #666666;
+  position: relative;
+  top: -1px;
+}
+
+/* T1-S02 Navegação */
+.navegacao {
+  height: 48px;
+  background: #ffffff;
+  border-bottom: 1px solid #e8e8e8;
+}
+
+.navegacao__itens {
+  list-style: none;
+  height: 47px;
+  display: flex;
+  justify-content: center;
+  gap: 48px;
+}
+
+.navegacao__item {
+  position: relative;
+  display: flex;
+  align-items: center;
+  height: 47px;
+  padding-bottom: 2px;
+  font-size: 14px;
+  font-weight: 400;
+  color: #333333;
+}
+
+.navegacao__item--ativo {
+  color: #f66602;
+  font-weight: 600;
+  padding-bottom: 4px;
+}
+
+.navegacao__item--ativo::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: -1px;
+  height: 2px;
+  background: #f66602;
+}
+
+/* T1-S03 Caminho, título e introdução */
+.pagina {
+  padding-top: 42px;
+  padding-bottom: 70px;
+}
+
+.caminho {
+  font-size: 13px;
+  font-weight: 400;
+  line-height: 16px;
+  color: #999999;
+}
+
+.titulo {
+  margin-top: 14px;
+  font-size: 32px;
+  font-weight: 300;
+  line-height: 40px;
+  color: #000000;
+}
+
+.introducao {
+  margin-top: 9px;
+  max-width: 640px;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 24px;
+  color: #666666;
+}
+
+/* T1-S04 Duas colunas */
+.colunas {
+  margin-top: 31px;
+  display: grid;
+  grid-template-columns: 653px 483px;
+  column-gap: 32px;
+  align-items: start;
+}
+
+.cartao {
+  border: 1px solid #e8e8e8;
+  border-radius: 4px;
+  box-shadow: none;
+}
+
+.cartao--medidas {
+  background: #ffffff;
+  padding: 28px 28px 28px;
+}
+
+.cartao--resultado {
+  background: #f7f7f7;
+  padding: 28px 28px 29px;
+}
+
+.cartao--resultado .cartao__titulo {
+  margin-left: -1px;
+}
+
+.cartao__titulo {
+  font-size: 20px;
+  font-weight: 500;
+  line-height: 28px;
+  color: #000000;
+}
+
+/* T1-S05 Linha de tinta e demãos */
+.escolha__rotulo {
+  font-size: 13px;
+  font-weight: 400;
+  line-height: 16px;
+  color: #666666;
+}
+
+.escolha--linha {
+  margin-top: 24px;
+}
+
+.escolha--demaos {
+  margin-top: 26px;
+}
+
+.escolha--demaos .escolha__opcoes {
+  margin-top: 10px;
+}
+
+.escolha__opcoes {
+  margin-top: 9px;
+  display: flex;
+  gap: 10px;
+}
+
+.opcao {
+  height: 40px;
+  border-radius: 20px;
+  border: 1px solid #999999;
+  background: #ffffff;
+  color: #333333;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 16px;
+  padding: 0;
+  text-align: center;
+  cursor: pointer;
+}
+
+.opcao--selecionada {
+  border: 2px solid #f66602;
+  color: #f66602;
+  font-weight: 600;
+}
+
+.opcao--linha-1 {
+  width: 187px;
+}
+
+.opcao--linha-2 {
+  width: 186px;
+}
+
+.opcao--linha-3 {
+  width: 199px;
+}
+
+.opcao--demaos {
+  width: 56px;
+  padding-bottom: 2px;
+}
+
+/* T1-S06 a T1-S08 Paredes, Porta e Janela */
+.grupo {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  min-width: 0;
+}
+
+.escolha--demaos {
+  padding-bottom: 24px;
+  border-bottom: 1px solid #e8e8e8;
+}
+
+.grupo {
+  border-bottom: 1px solid #e8e8e8;
+  padding-top: 24px;
+  padding-bottom: 20px;
+}
+
+.grupo:last-of-type {
+  border-bottom: 0;
+  padding-bottom: 0;
+}
+
+.grupo__titulo {
+  float: left;
+  width: 100%;
+  padding: 0;
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 14px;
+  color: #000000;
+}
+
+.grupo__campos {
+  clear: both;
+  padding-top: 18px;
+  display: grid;
+  grid-template-columns: 289px 290px;
+  column-gap: 16px;
+}
+
+.campo__rotulo {
+  display: block;
+  font-size: 13px;
+  font-weight: 400;
+  line-height: 16px;
+  color: #666666;
+}
+
+.campo__caixa {
+  position: relative;
+  margin-top: 8px;
+  height: 44px;
+}
+
+.campo__entrada {
+  width: 100%;
+  height: 44px;
+  margin: 0;
+  border: 1px solid #999999;
+  border-radius: 2px;
+  background: #ffffff;
+  padding: 0 36px 2px 12px;
+  font-size: 15px;
+  font-weight: 400;
+  color: #000000;
+  outline: none;
+}
+
+.campo__entrada::placeholder {
+  color: #999999;
+  opacity: 1;
+}
+
+.campo__entrada:focus {
+  border-color: #f66602;
+}
+
+.campo__unidade {
+  position: absolute;
+  right: 13px;
+  top: -1px;
+  height: 44px;
+  display: flex;
+  align-items: center;
+  font-size: 14px;
+  color: #999999;
+  pointer-events: none;
+}
+
+.cartao__rodape {
+  margin-top: 28px;
+  display: flex;
+  justify-content: flex-end;
+}
+
+.botao-limpar {
+  width: 114px;
+  height: 44px;
+  border: 1px solid #f66602;
+  border-radius: 2px;
+  background: #ffffff;
+  color: #f66602;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 1.4px;
+  padding: 0;
+  cursor: pointer;
+}
+
+/* T1-S09 a T1-S13 Resultado */
+.resultado__orientacao {
+  margin-top: 30px;
+  margin-bottom: 4px;
+  margin-left: -1px;
+  font-size: 15px;
+  font-weight: 400;
+  line-height: 22px;
+  color: #666666;
+}
+
+.resultado__cabeca {
+  margin-top: 22px;
+  padding-bottom: 23px;
+  border-bottom: 1px solid #e8e8e8;
+}
+
+.resultado__galoes {
+  font-size: 45px;
+  font-weight: 300;
+  line-height: 48px;
+  letter-spacing: -0.5px;
+  color: #000000;
+  margin-left: -1px;
+}
+
+.resultado__galoes-numero {
+  color: #f66602;
+  font-weight: 600;
+}
+
+.resultado__linha {
+  margin-top: 8px;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 16px;
+  color: #666666;
+}
+
+.resultado__item {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  padding: 15px 0 16px;
+  border-bottom: 1px solid #e8e8e8;
+}
+
+.resultado__item:first-child {
+  padding-top: 23px;
+}
+
+.resultado__item--simples {
+  padding-bottom: 15px;
+}
+
+.resultado__item dt {
+  display: flex;
+  flex-direction: column;
+}
+
+.resultado__rotulo {
+  font-size: 15px;
+  font-weight: 400;
+  line-height: 20px;
+  color: #333333;
+}
+
+.resultado__secundario {
+  margin-top: 3px;
+  font-size: 13px;
+  font-weight: 400;
+  line-height: 16px;
+  color: #666666;
+}
+
+.resultado__valor {
+  font-size: 15px;
+  font-weight: 700;
+  line-height: 20px;
+  color: #000000;
+}
+
+.resultado__custo {
+  margin-top: 12px;
+  border-top: 2px solid #000000;
+  padding-top: 22px;
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+}
+
+.resultado__custo-rotulo {
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 20px;
+  color: #000000;
+  position: relative;
+  top: 1px;
+}
+
+.resultado__custo-valor {
+  font-size: 28px;
+  font-weight: 700;
+  line-height: 32px;
+  color: #000000;
+}
+
+.resultado__rodape {
+  margin-top: 23px;
+  font-size: 13px;
+  font-weight: 400;
+  line-height: 16px;
+  color: #666666;
+}
