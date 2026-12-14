@@ -1,0 +1,29 @@
+Máquina e navegador:
+$ uname -a
+Linux 4e6a1142-1b5f-48db-907b-f7963ae614aa 6.8.0-151-generic #151-Ubuntu SMP PREEMPT_DYNAMIC Wed Nov 11 01:28:36 UTC 2026 x86_64 Linux
+$ nproc
+48
+$ grep -m1 'model name' /proc/cpuinfo
+model name	: AMD EPYC 9254 24-Core Processor
+$ head -2 /etc/os-release
+NAME="Alpine Linux"
+ID=alpine
+$ /usr/lib/chromium/chromium --version
+Chromium 136.0.7103.113 
+$ npx playwright --version
+Version 1.66.0
+$ cat ~/.cache/ms-playwright/chromium_headless_shell-1259/chrome-headless-shell-linux64/chrome-headless-shell
+#!/bin/sh
+exec /usr/lib/chromium/chromium --no-sandbox "$@"
+
+Primeira execução (bloqueada): $ cd repos/sd-demo-calculadora-de-tinta && npm run test:e2e   # commit ddc2e4cf7bc4d093246b9e878babd453223c4ec1, executado em 2026-12-14T15:02:45Z, saída completa uma vez para todos os casos
+Trecho literal da saída com os testes de desempenho.spec.ts (CA7:):
+  ✓   2 [chromium] › tests/e2e/desempenho.spec.ts:13:3 › CA7: atualização automática em menos de 1 segundo, sem botão de calcular › não há botão de calcular (2.6s)
+  ✓   4 [chromium] › tests/e2e/desempenho.spec.ts:29:3 › CA7: atualização automática em menos de 1 segundo, sem botão de calcular › cada campo de medida atualiza o resultado em menos de 1 s (2.9s)
+  ✘   1 [chromium] › tests/e2e/desempenho.spec.ts:48:3 › CA7: atualização automática em menos de 1 segundo, sem botão de calcular › trocar a linha e as demãos atualiza em menos de 1 s (inclui Toque Fosco Completo e 3 demãos) (30.0s)
+Totais da execução:
+  1 failed
+  32 passed (33.4s)
+
+Trecho literal do erro do teste que não rodou:
+    Test timeout of 30000ms exceeded while setting up "page".

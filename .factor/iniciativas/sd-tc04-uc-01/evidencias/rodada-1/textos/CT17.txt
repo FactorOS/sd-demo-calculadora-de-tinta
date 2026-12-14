@@ -1,0 +1,72 @@
+Leituras (Playwright, contexto novo, Chromium 136.0.7103.113), executado em 2026-12-14T15:07:57Z:
+{
+ "base": {
+  "localStorage": 0,
+  "sessionStorage": 0,
+  "cookie": "",
+  "indexedDB": [],
+  "caches": []
+ },
+ "preenchido": {
+  "Comprimento total das paredes": "14,00",
+  "Altura das paredes": "2,70",
+  "Largura da porta": "0,90",
+  "Altura da porta": "2,00",
+  "Largura da janela": "1,50",
+  "Altura da janela": "1,20"
+ },
+ "apos_recarregar": {
+  "valores": {
+   "Comprimento total das paredes": "",
+   "Altura das paredes": "",
+   "Largura da porta": "0,80",
+   "Altura da porta": "2,10",
+   "Largura da janela": "1,20",
+   "Altura da janela": "1,00"
+  },
+  "escolhas": [
+   "Fosco Sempre Limpo",
+   "2 demãos"
+  ],
+  "cartao": "Resultado | Informe o comprimento total e a altura das paredes para ver o resultado.",
+  "armazenamento": {
+   "localStorage": 0,
+   "sessionStorage": 0,
+   "cookie": "",
+   "indexedDB": [],
+   "caches": []
+  },
+  "cookies": [],
+  "storageState": {
+   "cookies": [],
+   "origins": []
+  }
+ },
+ "apos_fechar_reabrir": {
+  "valores": {
+   "Comprimento total das paredes": "",
+   "Altura das paredes": "",
+   "Largura da porta": "0,80",
+   "Altura da porta": "2,10",
+   "Largura da janela": "1,20",
+   "Altura da janela": "1,00"
+  },
+  "escolhas": [
+   "Fosco Sempre Limpo",
+   "2 demãos"
+  ],
+  "cartao": "Resultado | Informe o comprimento total e a altura das paredes para ver o resultado.",
+  "armazenamento": {
+   "localStorage": 0,
+   "sessionStorage": 0,
+   "cookie": "",
+   "indexedDB": [],
+   "caches": []
+  },
+  "cookies": [],
+  "storageState": {
+   "cookies": [],
+   "origins": []
+  }
+ }
+}

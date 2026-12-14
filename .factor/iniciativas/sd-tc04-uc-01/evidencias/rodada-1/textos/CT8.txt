@@ -1,0 +1,41 @@
+$ cd repos/sd-demo-calculadora-de-tinta && npm run test:e2e   # commit ddc2e4cf7bc4d093246b9e878babd453223c4ec1, executado em 2026-12-14T15:02:45Z, saída completa uma vez para todos os casos
+Trecho literal da saída com os testes de resultado.spec.ts (CA8:):
+  ✓  25 [chromium] › tests/e2e/resultado.spec.ts:75:5 › História: ver áreas, litros, galões e custo › CA8: orientação quando ao abrir (1.6s)
+  ✓  26 [chromium] › tests/e2e/resultado.spec.ts:75:5 › História: ver áreas, litros, galões e custo › CA8: orientação quando comprimento vazio (1.6s)
+  ✓  27 [chromium] › tests/e2e/resultado.spec.ts:75:5 › História: ver áreas, litros, galões e custo › CA8: orientação quando altura vazia (1.5s)
+  ✓  28 [chromium] › tests/e2e/resultado.spec.ts:75:5 › História: ver áreas, litros, galões e custo › CA8: orientação quando comprimento 0 (1.8s)
+  ✓  29 [chromium] › tests/e2e/resultado.spec.ts:75:5 › História: ver áreas, litros, galões e custo › CA8: orientação quando altura 0 (1.7s)
+Totais da execução:
+  1 failed
+  32 passed (33.4s)
+
+Passos no navegador (Chromium 136.0.7103.113, /usr/lib/chromium/chromium, viewport 1440×1160, deviceScaleFactor 1; prints da janela 1440×720), executado em 2026-12-14T15:07:38Z. Leituras literais:
+{
+ "situacoes": [
+  {
+   "situacao": "ao abrir",
+   "cartao": "Resultado | Informe o comprimento total e a altura das paredes para ver o resultado.",
+   "tem_resultado": false
+  },
+  {
+   "situacao": "comprimento 14,00, altura vazia",
+   "cartao": "Resultado | Informe o comprimento total e a altura das paredes para ver o resultado.",
+   "tem_resultado": false
+  },
+  {
+   "situacao": "comprimento 14,00, altura 0",
+   "cartao": "Resultado | Informe o comprimento total e a altura das paredes para ver o resultado.",
+   "tem_resultado": false
+  },
+  {
+   "situacao": "comprimento 0, altura 2,70",
+   "cartao": "Resultado | Informe o comprimento total e a altura das paredes para ver o resultado.",
+   "tem_resultado": false
+  },
+  {
+   "situacao": "comprimento vazio, altura 2,70",
+   "cartao": "Resultado | Informe o comprimento total e a altura das paredes para ver o resultado.",
+   "tem_resultado": false
+  }
+ ]
+}

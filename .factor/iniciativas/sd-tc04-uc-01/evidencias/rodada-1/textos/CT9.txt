@@ -1,0 +1,29 @@
+
+Passos no navegador (Chromium 136.0.7103.113, /usr/lib/chromium/chromium, viewport 1440×1160, deviceScaleFactor 1; prints da janela 1440×720), executado em 2026-12-14T15:07:40Z. Leituras literais:
+{
+ "situacoes": [
+  {
+   "situacao": "1,00 × 1,00",
+   "cartao": "Resultado | A porta e a janela somam mais que as paredes. Revise as medidas.",
+   "tem_resultado": false
+  },
+  {
+   "situacao": "2,88 × 1,00",
+   "cartao": "Resultado | A porta e a janela somam mais que as paredes. Revise as medidas.",
+   "tem_resultado": false
+  },
+  {
+   "situacao": "2,89 × 1,00",
+   "cartao": "Resultado | 1 galões de 3,6 L | Fosco Sempre Limpo · 2 demãos | Área das paredes | 2,89 m × 1,00 m | 2,89 m² | Porta e janela | descontadas da área | 2,88 m² | Área a pintar | 0,01 m² | Tinta necessária | 10 m² por litro, por demão | 0,002 L | Custo estimado | R$ 189,90 | 1 galões de R$ 189,90. Sobram 3,598 L.",
+   "tem_resultado": true
+  }
+ ]
+}
+
+Apoio:
+$ cd repos/sd-demo-calculadora-de-tinta && npm run test:e2e   # commit ddc2e4cf7bc4d093246b9e878babd453223c4ec1, executado em 2026-12-14T15:02:45Z, saída completa uma vez para todos os casos
+Trecho literal da saída com os testes de resultado.spec.ts (CA9:):
+  ✓  30 [chromium] › tests/e2e/resultado.spec.ts:83:3 › História: ver áreas, litros, galões e custo › CA9: mensagem quando porta e janela somam área igual ou maior que a das paredes (1.7s)
+Totais da execução:
+  1 failed
+  32 passed (33.4s)

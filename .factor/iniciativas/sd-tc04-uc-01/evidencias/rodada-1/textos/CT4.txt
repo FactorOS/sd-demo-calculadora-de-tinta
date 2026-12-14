@@ -1,0 +1,19 @@
+$ cd repos/sd-demo-calculadora-de-tinta && npm run test:e2e   # commit ddc2e4cf7bc4d093246b9e878babd453223c4ec1, executado em 2026-12-14T15:02:45Z, saída completa uma vez para todos os casos
+Trecho literal da saída com os testes de resultado.spec.ts (CA4:):
+  ✓  19 [chromium] › tests/e2e/resultado.spec.ts:5:3 › História: ver áreas, litros, galões e custo › CA4: áreas das paredes, da porta e janela e área a pintar (1.8s)
+Totais da execução:
+  1 failed
+  32 passed (33.4s)
+
+$ cd repos/sd-demo-calculadora-de-tinta && npm test -- --run   # executado em 2026-12-14T15:01:43Z
+Trecho literal da saída:
+ ✓ tests/unit/calculo.test.ts (25 tests) 12ms
+ Test Files  5 passed (5)
+      Tests  52 passed (52)
+
+Passos no navegador (Chromium 136.0.7103.113, /usr/lib/chromium/chromium, viewport 1440×1160, deviceScaleFactor 1; prints da janela 1440×720), executado em 2026-12-14T15:07:27Z. Leituras literais:
+{
+ "paredes": "Área das paredes\n14,00 m × 2,70 m\n37,80 m²",
+ "aberturas": "Porta e janela\ndescontadas da área\n2,88 m²",
+ "pintar": "Área a pintar\n34,92 m²"
+}

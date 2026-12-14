@@ -1,0 +1,2081 @@
+{
+ "executado_em": "2026-12-14T15:09:58Z",
+ "navegador": "136.0.7103.113",
+ "executavel": "/usr/lib/chromium/chromium",
+ "innerWidth": 1440,
+ "devicePixelRatio": 1,
+ "fontes_carregadas": [
+  {
+   "family": "Work Sans",
+   "weight": "300",
+   "style": "normal",
+   "status": "loaded",
+   "unicodeRange": "U+0-FF, U+131, U+152-153, U+2B"
+  },
+  {
+   "family": "Work Sans",
+   "weight": "500",
+   "style": "normal",
+   "status": "loaded",
+   "unicodeRange": "U+0-FF, U+131, U+152-153, U+2B"
+  },
+  {
+   "family": "Work Sans",
+   "weight": "600",
+   "style": "normal",
+   "status": "loaded",
+   "unicodeRange": "U+0-FF, U+131, U+152-153, U+2B"
+  },
+  {
+   "family": "Work Sans",
+   "weight": "700",
+   "style": "normal",
+   "status": "loaded",
+   "unicodeRange": "U+0-FF, U+131, U+152-153, U+2B"
+  },
+  {
+   "family": "Work Sans",
+   "weight": "800",
+   "style": "normal",
+   "status": "loaded",
+   "unicodeRange": "U+0-FF, U+131, U+152-153, U+2B"
+  }
+ ],
+ "conferencias_valor_escrito": [
+  {
+   "linha": "T1-S01-L8",
+   "alvo": "Suvinil",
+   "propriedade": "color",
+   "esperado": "#000000",
+   "computado": "#000000",
+   "resultado": "ok"
+  },
+  {
+   "linha": "T1-S01-L11",
+   "alvo": "Fale com a gente",
+   "propriedade": "color",
+   "esperado": "#666666",
+   "computado": "#666666",
+   "resultado": "ok"
+  },
+  {
+   "linha": "T1-S02-L7",
+   "alvo": "Calculadora de tinta",
+   "propriedade": "color",
+   "esperado": "#f66602",
+   "computado": "#f66602",
+   "resultado": "ok"
+  },
+  {
+   "linha": "T1-S03-L2",
+   "alvo": "caminho",
+   "propriedade": "color",
+   "esperado": "#999999",
+   "computado": "#999999",
+   "resultado": "ok"
+  },
+  {
+   "linha": "T1-S03-L6",
+   "alvo": "título",
+   "propriedade": "color",
+   "esperado": "#000000",
+   "computado": "#000000",
+   "resultado": "ok"
+  },
+  {
+   "linha": "T1-S03-L11",
+   "alvo": "introdução",
+   "propriedade": "color",
+   "esperado": "#666666",
+   "computado": "#666666",
+   "resultado": "ok"
+  },
+  {
+   "linha": "T1-S05-L2",
+   "alvo": "Medidas do cômodo",
+   "propriedade": "color",
+   "esperado": "#000000",
+   "computado": "#000000",
+   "resultado": "ok"
+  },
+  {
+   "linha": "T1-S05-L7",
+   "alvo": "Linha de tinta",
+   "propriedade": "color",
+   "esperado": "#666666",
+   "computado": "#666666",
+   "resultado": "ok"
+  },
+  {
+   "linha": "T1-S05-L7",
+   "alvo": "Demãos",
+   "propriedade": "color",
+   "esperado": "#666666",
+   "computado": "#666666",
+   "resultado": "ok"
+  },
+  {
+   "linha": "T1-S06-L2",
+   "alvo": "Paredes",
+   "propriedade": "color",
+   "esperado": "#000000",
+   "computado": "#000000",
+   "resultado": "ok"
+  },
+  {
+   "linha": "T1-S07-L1",
+   "alvo": "Porta",
+   "propriedade": "color",
+   "esperado": "#000000",
+   "computado": "#000000",
+   "resultado": "ok"
+  },
+  {
+   "linha": "T1-S08-L1",
+   "alvo": "Janela",
+   "propriedade": "color",
+   "esperado": "#000000",
+   "computado": "#000000",
+   "resultado": "ok"
+  },
+  {
+   "linha": "T1-S08-L10",
+   "alvo": "texto LIMPAR",
+   "propriedade": "color",
+   "esperado": "#f66602",
+   "computado": "#f66602",
+   "resultado": "ok"
+  },
+  {
+   "linha": "T1-S09-L2",
+   "alvo": "Resultado",
+   "propriedade": "color",
+   "esperado": "#000000",
+   "computado": "#000000",
+   "resultado": "ok"
+  },
+  {
+   "linha": "T1-S09-L6",
+   "alvo": "orientação",
+   "propriedade": "color",
+   "esperado": "#666666",
+   "computado": "#666666",
+   "resultado": "ok"
+  },
+  {
+   "linha": "T1-S10-L4",
+   "alvo": "número de galões",
+   "propriedade": "color",
+   "esperado": "#f66602",
+   "computado": "#f66602",
+   "resultado": "ok"
+  },
+  {
+   "linha": "T1-S10-L5",
+   "alvo": "galões de 3,6 L",
+   "propriedade": "color",
+   "esperado": "#000000",
+   "computado": "#000000",
+   "resultado": "ok"
+  },
+  {
+   "linha": "T1-S10-L10",
+   "alvo": "linha e demãos",
+   "propriedade": "color",
+   "esperado": "#666666",
+   "computado": "#666666",
+   "resultado": "ok"
+  },
+  {
+   "linha": "T1-S13-L3",
+   "alvo": "Custo estimado",
+   "propriedade": "color",
+   "esperado": "#000000",
+   "computado": "#000000",
+   "resultado": "ok"
+  },
+  {
+   "linha": "T1-S13-L3",
+   "alvo": "valor do custo",
+   "propriedade": "color",
+   "esperado": "#000000",
+   "computado": "#000000",
+   "resultado": "ok"
+  },
+  {
+   "linha": "T1-S13-L9",
+   "alvo": "rodapé",
+   "propriedade": "color",
+   "esperado": "#666666",
+   "computado": "#666666",
+   "resultado": "ok"
+  },
+  {
+   "linha": "T1-S04-L7",
+   "alvo": "fundo do cartão de medidas",
+   "propriedade": "backgroundColor",
+   "esperado": "#ffffff",
+   "computado": "#ffffff",
+   "resultado": "ok"
+  },
+  {
+   "linha": "T1-S04-L8",
+   "alvo": "fundo do cartão Resultado",
+   "propriedade": "backgroundColor",
+   "esperado": "#f7f7f7",
+   "computado": "#f7f7f7",
+   "resultado": "ok"
+  },
+  {
+   "linha": "T1-S02-L6",
+   "alvo": "Produtos",
+   "propriedade": "color",
+   "esperado": "#333333",
+   "computado": "#333333",
+   "resultado": "ok"
+  },
+  {
+   "linha": "T1-S02-L6",
+   "alvo": "Cores",
+   "propriedade": "color",
+   "esperado": "#333333",
+   "computado": "#333333",
+   "resultado": "ok"
+  },
+  {
+   "linha": "T1-S02-L6",
+   "alvo": "Ideias de pintura",
+   "propriedade": "color",
+   "esperado": "#333333",
+   "computado": "#333333",
+   "resultado": "ok"
+  },
+  {
+   "linha": "T1-S06-L7",
+   "alvo": "Comprimento total das paredes",
+   "propriedade": "color",
+   "esperado": "#666666",
+   "computado": "#666666",
+   "resultado": "ok"
+  },
+  {
+   "linha": "T1-S06-L7",
+   "alvo": "Altura das paredes",
+   "propriedade": "color",
+   "esperado": "#666666",
+   "computado": "#666666",
+   "resultado": "ok"
+  },
+  {
+   "linha": "T1-S07-L3",
+   "alvo": "Largura da porta",
+   "propriedade": "color",
+   "esperado": "#666666",
+   "computado": "#666666",
+   "resultado": "ok"
+  },
+  {
+   "linha": "T1-S07-L3",
+   "alvo": "Altura da porta",
+   "propriedade": "color",
+   "esperado": "#666666",
+   "computado": "#666666",
+   "resultado": "ok"
+  },
+  {
+   "linha": "T1-S08-L3",
+   "alvo": "Largura da janela",
+   "propriedade": "color",
+   "esperado": "#666666",
+   "computado": "#666666",
+   "resultado": "ok"
+  },
+  {
+   "linha": "T1-S08-L3",
+   "alvo": "Altura da janela",
+   "propriedade": "color",
+   "esperado": "#666666",
+   "computado": "#666666",
+   "resultado": "ok"
+  },
+  {
+   "linha": "T1-S06-L12",
+   "alvo": "unidade m campo 1",
+   "propriedade": "color",
+   "esperado": "#999999",
+   "computado": "#999999",
+   "resultado": "ok"
+  },
+  {
+   "linha": "T1-S06-L12",
+   "alvo": "unidade m campo 2",
+   "propriedade": "color",
+   "esperado": "#999999",
+   "computado": "#999999",
+   "resultado": "ok"
+  },
+  {
+   "linha": "T1-S07-L8",
+   "alvo": "unidade m campo 3",
+   "propriedade": "color",
+   "esperado": "#999999",
+   "computado": "#999999",
+   "resultado": "ok"
+  },
+  {
+   "linha": "T1-S07-L8",
+   "alvo": "unidade m campo 4",
+   "propriedade": "color",
+   "esperado": "#999999",
+   "computado": "#999999",
+   "resultado": "ok"
+  },
+  {
+   "linha": "T1-S08-L6",
+   "alvo": "unidade m campo 5",
+   "propriedade": "color",
+   "esperado": "#999999",
+   "computado": "#999999",
+   "resultado": "ok"
+  },
+  {
+   "linha": "T1-S08-L6",
+   "alvo": "unidade m campo 6",
+   "propriedade": "color",
+   "esperado": "#999999",
+   "computado": "#999999",
+   "resultado": "ok"
+  },
+  {
+   "linha": "T1-S06-L11",
+   "alvo": "placeholder campo 1",
+   "propriedade": "::placeholder color",
+   "esperado": "#999999",
+   "computado": "#999999",
+   "resultado": "ok"
+  },
+  {
+   "linha": "T1-S06-L11",
+   "alvo": "placeholder campo 1",
+   "propriedade": "placeholder/value",
+   "esperado": "0,00 / vazio",
+   "computado": "0,00 / vazio",
+   "resultado": "ok"
+  },
+  {
+   "linha": "T1-S06-L11",
+   "alvo": "placeholder campo 2",
+   "propriedade": "::placeholder color",
+   "esperado": "#999999",
+   "computado": "#999999",
+   "resultado": "ok"
+  },
+  {
+   "linha": "T1-S06-L11",
+   "alvo": "placeholder campo 2",
+   "propriedade": "placeholder/value",
+   "esperado": "0,00 / vazio",
+   "computado": "0,00 / vazio",
+   "resultado": "ok"
+  },
+  {
+   "linha": "T1-S07-L6",
+   "alvo": "valor 0,80",
+   "propriedade": "color",
+   "esperado": "#000000",
+   "computado": "#000000",
+   "resultado": "ok"
+  },
+  {
+   "linha": "T1-S07-L6",
+   "alvo": "valor 2,10",
+   "propriedade": "color",
+   "esperado": "#000000",
+   "computado": "#000000",
+   "resultado": "ok"
+  },
+  {
+   "linha": "T1-S08-L5",
+   "alvo": "valor 1,20",
+   "propriedade": "color",
+   "esperado": "#000000",
+   "computado": "#000000",
+   "resultado": "ok"
+  },
+  {
+   "linha": "T1-S08-L5",
+   "alvo": "valor 1,00",
+   "propriedade": "color",
+   "esperado": "#000000",
+   "computado": "#000000",
+   "resultado": "ok"
+  },
+  {
+   "linha": "T1-S12-L2",
+   "alvo": "valor 14,00",
+   "propriedade": "color",
+   "esperado": "#000000",
+   "computado": "#000000",
+   "resultado": "ok"
+  },
+  {
+   "linha": "T1-S12-L2",
+   "alvo": "valor 2,70",
+   "propriedade": "color",
+   "esperado": "#000000",
+   "computado": "#000000",
+   "resultado": "ok"
+  },
+  {
+   "linha": "T1-S11-L7",
+   "alvo": "Área das paredes",
+   "propriedade": "color",
+   "esperado": "#333333",
+   "computado": "#333333",
+   "resultado": "ok"
+  },
+  {
+   "linha": "T1-S11-L7",
+   "alvo": "Porta e janela",
+   "propriedade": "color",
+   "esperado": "#333333",
+   "computado": "#333333",
+   "resultado": "ok"
+  },
+  {
+   "linha": "T1-S11-L7",
+   "alvo": "Área a pintar",
+   "propriedade": "color",
+   "esperado": "#333333",
+   "computado": "#333333",
+   "resultado": "ok"
+  },
+  {
+   "linha": "T1-S11-L7",
+   "alvo": "Tinta necessária",
+   "propriedade": "color",
+   "esperado": "#333333",
+   "computado": "#333333",
+   "resultado": "ok"
+  },
+  {
+   "linha": "T1-S11-L8",
+   "alvo": "37,80 m²",
+   "propriedade": "color",
+   "esperado": "#000000",
+   "computado": "#000000",
+   "resultado": "ok"
+  },
+  {
+   "linha": "T1-S11-L8",
+   "alvo": "2,88 m²",
+   "propriedade": "color",
+   "esperado": "#000000",
+   "computado": "#000000",
+   "resultado": "ok"
+  },
+  {
+   "linha": "T1-S11-L8",
+   "alvo": "34,92 m²",
+   "propriedade": "color",
+   "esperado": "#000000",
+   "computado": "#000000",
+   "resultado": "ok"
+  },
+  {
+   "linha": "T1-S11-L8",
+   "alvo": "6,984 L",
+   "propriedade": "color",
+   "esperado": "#000000",
+   "computado": "#000000",
+   "resultado": "ok"
+  },
+  {
+   "linha": "T1-S11-L9",
+   "alvo": "14,00 m × 2,70 m",
+   "propriedade": "color",
+   "esperado": "#666666",
+   "computado": "#666666",
+   "resultado": "ok"
+  },
+  {
+   "linha": "T1-S11-L9",
+   "alvo": "descontadas da área",
+   "propriedade": "color",
+   "esperado": "#666666",
+   "computado": "#666666",
+   "resultado": "ok"
+  },
+  {
+   "linha": "T1-S11-L9",
+   "alvo": "10 m² por litro, por demão",
+   "propriedade": "color",
+   "esperado": "#666666",
+   "computado": "#666666",
+   "resultado": "ok"
+  },
+  {
+   "linha": "T1-S05-L12",
+   "alvo": "opção Rende & Cobre Muito",
+   "propriedade": "borda / fundo / texto",
+   "esperado": "1px #999999 / #ffffff / #333333",
+   "computado": "1px #999999 / #ffffff / #333333",
+   "resultado": "ok"
+  },
+  {
+   "linha": "T1-S05-L10",
+   "alvo": "opção Rende & Cobre Muito",
+   "propriedade": "altura e raio",
+   "esperado": "40px / 20px",
+   "computado": "40px / 20px",
+   "resultado": "ok"
+  },
+  {
+   "linha": "T1-S05-L13",
+   "alvo": "opção Fosco Sempre Limpo",
+   "propriedade": "borda / fundo / texto",
+   "esperado": "2px #f66602 / #ffffff / #f66602",
+   "computado": "2px #f66602 / #ffffff / #f66602",
+   "resultado": "ok"
+  },
+  {
+   "linha": "T1-S05-L10",
+   "alvo": "opção Fosco Sempre Limpo",
+   "propriedade": "altura e raio",
+   "esperado": "40px / 20px",
+   "computado": "40px / 20px",
+   "resultado": "ok"
+  },
+  {
+   "linha": "T1-S05-L12",
+   "alvo": "opção Toque Fosco Completo",
+   "propriedade": "borda / fundo / texto",
+   "esperado": "1px #999999 / #ffffff / #333333",
+   "computado": "1px #999999 / #ffffff / #333333",
+   "resultado": "ok"
+  },
+  {
+   "linha": "T1-S05-L10",
+   "alvo": "opção Toque Fosco Completo",
+   "propriedade": "altura e raio",
+   "esperado": "40px / 20px",
+   "computado": "40px / 20px",
+   "resultado": "ok"
+  },
+  {
+   "linha": "T1-S05-L17",
+   "alvo": "opção 1",
+   "propriedade": "borda / fundo / texto",
+   "esperado": "1px #999999 / #ffffff / #333333",
+   "computado": "1px #999999 / #ffffff / #333333",
+   "resultado": "ok"
+  },
+  {
+   "linha": "T1-S05-L16",
+   "alvo": "opção 1",
+   "propriedade": "altura e raio",
+   "esperado": "40px / 20px",
+   "computado": "40px / 20px",
+   "resultado": "ok"
+  },
+  {
+   "linha": "T1-S05-L17",
+   "alvo": "opção 2",
+   "propriedade": "borda / fundo / texto",
+   "esperado": "2px #f66602 / #ffffff / #f66602",
+   "computado": "2px #f66602 / #ffffff / #f66602",
+   "resultado": "ok"
+  },
+  {
+   "linha": "T1-S05-L16",
+   "alvo": "opção 2",
+   "propriedade": "altura e raio",
+   "esperado": "40px / 20px",
+   "computado": "40px / 20px",
+   "resultado": "ok"
+  },
+  {
+   "linha": "T1-S05-L17",
+   "alvo": "opção 3",
+   "propriedade": "borda / fundo / texto",
+   "esperado": "1px #999999 / #ffffff / #333333",
+   "computado": "1px #999999 / #ffffff / #333333",
+   "resultado": "ok"
+  },
+  {
+   "linha": "T1-S05-L16",
+   "alvo": "opção 3",
+   "propriedade": "altura e raio",
+   "esperado": "40px / 20px",
+   "computado": "40px / 20px",
+   "resultado": "ok"
+  },
+  {
+   "linha": "T1-S06-L9",
+   "alvo": "campo 1",
+   "propriedade": "borda / fundo / altura",
+   "esperado": "1px #999999 / #ffffff / 44px",
+   "computado": "1px #999999 / #ffffff / 44px",
+   "resultado": "ok"
+  },
+  {
+   "linha": "T1-S06-L9",
+   "alvo": "campo 2",
+   "propriedade": "borda / fundo / altura",
+   "esperado": "1px #999999 / #ffffff / 44px",
+   "computado": "1px #999999 / #ffffff / 44px",
+   "resultado": "ok"
+  },
+  {
+   "linha": "T1-S07-L4",
+   "alvo": "campo 3",
+   "propriedade": "borda / fundo / altura",
+   "esperado": "1px #999999 / #ffffff / 44px",
+   "computado": "1px #999999 / #ffffff / 44px",
+   "resultado": "ok"
+  },
+  {
+   "linha": "T1-S07-L4",
+   "alvo": "campo 4",
+   "propriedade": "borda / fundo / altura",
+   "esperado": "1px #999999 / #ffffff / 44px",
+   "computado": "1px #999999 / #ffffff / 44px",
+   "resultado": "ok"
+  },
+  {
+   "linha": "T1-S08-L4",
+   "alvo": "campo 5",
+   "propriedade": "borda / fundo / altura",
+   "esperado": "1px #999999 / #ffffff / 44px",
+   "computado": "1px #999999 / #ffffff / 44px",
+   "resultado": "ok"
+  },
+  {
+   "linha": "T1-S08-L4",
+   "alvo": "campo 6",
+   "propriedade": "borda / fundo / altura",
+   "esperado": "1px #999999 / #ffffff / 44px",
+   "computado": "1px #999999 / #ffffff / 44px",
+   "resultado": "ok"
+  },
+  {
+   "linha": "T1-S08-L8",
+   "alvo": "LIMPAR",
+   "propriedade": "tamanho / fundo",
+   "esperado": "114×44 / #ffffff",
+   "computado": "114×44 / #ffffff",
+   "resultado": "ok"
+  },
+  {
+   "linha": "T1-S08-L9",
+   "alvo": "LIMPAR",
+   "propriedade": "borda",
+   "esperado": "1px #f66602",
+   "computado": "1px #f66602",
+   "resultado": "ok"
+  },
+  {
+   "linha": "T1-S08-L7",
+   "alvo": "LIMPAR",
+   "propriedade": "texto",
+   "esperado": "LIMPAR",
+   "computado": "LIMPAR",
+   "resultado": "ok"
+  },
+  {
+   "linha": "T1-S04-L9",
+   "alvo": "cartão de medidas",
+   "propriedade": "borda",
+   "esperado": "1px #e8e8e8",
+   "computado": "1px #e8e8e8",
+   "resultado": "ok"
+  },
+  {
+   "linha": "T1-S04-L10",
+   "alvo": "cartão de medidas",
+   "propriedade": "box-shadow",
+   "esperado": "none",
+   "computado": "none",
+   "resultado": "ok"
+  },
+  {
+   "linha": "T1-S04-L2/L3/L5/L6/T1-S10-L1",
+   "alvo": "cartão de medidas",
+   "propriedade": "getBoundingClientRect",
+   "esperado": "x 136 a 788, y 312 a 1089 (653 × 778)",
+   "computado": "x 136 a 788, y 312 a 1089 (653 × 778)",
+   "resultado": "ok"
+  },
+  {
+   "linha": "T1-S04-L9",
+   "alvo": "cartão Resultado vazio",
+   "propriedade": "borda",
+   "esperado": "1px #e8e8e8",
+   "computado": "1px #e8e8e8",
+   "resultado": "ok"
+  },
+  {
+   "linha": "T1-S04-L10",
+   "alvo": "cartão Resultado vazio",
+   "propriedade": "box-shadow",
+   "esperado": "none",
+   "computado": "none",
+   "resultado": "ok"
+  },
+  {
+   "linha": "T1-S04-L2/L3/L5/L6/T1-S10-L1",
+   "alvo": "cartão Resultado vazio",
+   "propriedade": "getBoundingClientRect",
+   "esperado": "x 821 a 1303, y 312 a 476 (483 × 165)",
+   "computado": "x 821 a 1303, y 312 a 476 (483 × 165)",
+   "resultado": "ok"
+  },
+  {
+   "linha": "T1-S10-L1",
+   "alvo": "cartão Resultado preenchido",
+   "propriedade": "borda",
+   "esperado": "1px #e8e8e8",
+   "computado": "1px #e8e8e8",
+   "resultado": "ok"
+  },
+  {
+   "linha": "T1-S04-L10",
+   "alvo": "cartão Resultado preenchido",
+   "propriedade": "box-shadow",
+   "esperado": "none",
+   "computado": "none",
+   "resultado": "ok"
+  },
+  {
+   "linha": "T1-S04-L2/L3/L5/L6/T1-S10-L1",
+   "alvo": "cartão Resultado preenchido",
+   "propriedade": "getBoundingClientRect",
+   "esperado": "x 821 a 1303, y 312 a 895 (483 × 584)",
+   "computado": "x 821 a 1303, y 312 a 895 (483 × 584)",
+   "resultado": "ok"
+  },
+  {
+   "linha": "T1-S10-L1",
+   "alvo": "fundo do cartão preenchido",
+   "propriedade": "backgroundColor",
+   "esperado": "#f7f7f7",
+   "computado": "#f7f7f7",
+   "resultado": "ok"
+  },
+  {
+   "linha": "T1-S01-L14",
+   "alvo": "cabeçalho",
+   "propriedade": "box-shadow",
+   "esperado": "none",
+   "computado": "none",
+   "resultado": "ok"
+  },
+  {
+   "linha": "T1-S03-L16",
+   "alvo": "caminho",
+   "propriedade": "text-decoration-line",
+   "esperado": "none",
+   "computado": "none",
+   "resultado": "ok"
+  },
+  {
+   "linha": "T1-S01-L7",
+   "alvo": "Suvinil mais pesado que 'Medidas do cômodo' e todos os outros",
+   "propriedade": "font-weight (relação)",
+   "esperado": "Suvinil mais pesado que 'Medidas do cômodo' e todos os outros",
+   "computado": "Suvinil 800; Medidas 600; maior dos outros 700",
+   "resultado": "ok"
+  },
+  {
+   "linha": "T1-S01-L12",
+   "alvo": "Fale com a gente com o mesmo peso de Produtos",
+   "propriedade": "font-weight (relação)",
+   "esperado": "Fale com a gente com o mesmo peso de Produtos",
+   "computado": "Fale 500; Produtos 500",
+   "resultado": "ok"
+  },
+  {
+   "linha": "T1-S02-L9",
+   "alvo": "Calculadora de tinta mais pesado que Produtos, Cores, Ideias",
+   "propriedade": "font-weight (relação)",
+   "esperado": "Calculadora de tinta mais pesado que Produtos, Cores, Ideias",
+   "computado": "atual 600; outros [500, 500, 500]",
+   "resultado": "ok"
+  },
+  {
+   "linha": "T1-S03-L3",
+   "alvo": "caminho com o mesmo peso de 'Fale com a gente'",
+   "propriedade": "font-weight (relação)",
+   "esperado": "caminho com o mesmo peso de 'Fale com a gente'",
+   "computado": "caminho 500; Fale 500",
+   "resultado": "ok"
+  },
+  {
+   "linha": "T1-S03-L8",
+   "alvo": "título mais leve que 'Medidas do cômodo' e 'Paredes'",
+   "propriedade": "font-weight (relação)",
+   "esperado": "título mais leve que 'Medidas do cômodo' e 'Paredes'",
+   "computado": "título 300; Medidas 600; Paredes 700",
+   "resultado": "ok"
+  },
+  {
+   "linha": "T1-S03-L12",
+   "alvo": "introdução com o mesmo peso do caminho",
+   "propriedade": "font-weight (relação)",
+   "esperado": "introdução com o mesmo peso do caminho",
+   "computado": "introdução 500; caminho 500",
+   "resultado": "ok"
+  },
+  {
+   "linha": "T1-S05-L4",
+   "alvo": "Medidas com o mesmo peso de Resultado; mais pesado que 'Linha de tinta' e que o título",
+   "propriedade": "font-weight (relação)",
+   "esperado": "Medidas com o mesmo peso de Resultado; mais pesado que 'Linha de tinta' e que o título",
+   "computado": "Medidas 600; Resultado 600; Linha de tinta 500; título 300",
+   "resultado": "ok"
+  },
+  {
+   "linha": "T1-S05-L14",
+   "alvo": "opção de linha selecionada mais pesada que as não selecionadas",
+   "propriedade": "font-weight (relação)",
+   "esperado": "opção de linha selecionada mais pesada que as não selecionadas",
+   "computado": "selecionada [600]; não selecionadas [500, 500]",
+   "resultado": "ok"
+  },
+  {
+   "linha": "T1-S05-L17",
+   "alvo": "demão 2 mais pesada que 1 e 3",
+   "propriedade": "font-weight (relação)",
+   "esperado": "demão 2 mais pesada que 1 e 3",
+   "computado": "2: [600]; 1 e 3: [500, 500]",
+   "resultado": "ok"
+  },
+  {
+   "linha": "T1-S06-L3",
+   "alvo": "Paredes negrito, mais pesado que 'Comprimento total das paredes'",
+   "propriedade": "font-weight (relação)",
+   "esperado": "Paredes negrito, mais pesado que 'Comprimento total das paredes'",
+   "computado": "Paredes 700; rótulo 500",
+   "resultado": "ok"
+  },
+  {
+   "linha": "T1-S07-L1",
+   "alvo": "Porta com o mesmo tamanho e peso de Paredes",
+   "propriedade": "font-weight (relação)",
+   "esperado": "Porta com o mesmo tamanho e peso de Paredes",
+   "computado": "Porta 15px/700; Paredes 15px/700",
+   "resultado": "ok"
+  },
+  {
+   "linha": "T1-S08-L1",
+   "alvo": "Janela com o mesmo tamanho e peso de Paredes",
+   "propriedade": "font-weight (relação)",
+   "esperado": "Janela com o mesmo tamanho e peso de Paredes",
+   "computado": "Janela 15px/700; Paredes 15px/700",
+   "resultado": "ok"
+  },
+  {
+   "linha": "T1-S07-L3/T1-S08-L3",
+   "alvo": "rótulos de porta e janela no mesmo estilo dos de Paredes",
+   "propriedade": "font-weight (relação)",
+   "esperado": "rótulos de porta e janela no mesmo estilo dos de Paredes",
+   "computado": [
+    "13px/500/#666666"
+   ],
+   "resultado": "ok"
+  },
+  {
+   "linha": "T1-S08-L11",
+   "alvo": "LIMPAR mais pesado que 'Largura da janela'",
+   "propriedade": "font-weight (relação)",
+   "esperado": "LIMPAR mais pesado que 'Largura da janela'",
+   "computado": "LIMPAR 600; Largura da janela 500",
+   "resultado": "ok"
+  },
+  {
+   "linha": "T1-S09-L3",
+   "alvo": "Resultado com o mesmo tamanho e peso de 'Medidas do cômodo'",
+   "propriedade": "font-weight (relação)",
+   "esperado": "Resultado com o mesmo tamanho e peso de 'Medidas do cômodo'",
+   "computado": "Resultado 20px/600; Medidas 20px/600",
+   "resultado": "ok"
+  },
+  {
+   "linha": "T1-S09-L7",
+   "alvo": "orientação com o mesmo peso da introdução",
+   "propriedade": "font-weight (relação)",
+   "esperado": "orientação com o mesmo peso da introdução",
+   "computado": "orientação 500; introdução 500",
+   "resultado": "ok"
+  },
+  {
+   "linha": "T1-S10-L7",
+   "alvo": "número de galões mais pesado que 'galões de 3,6 L'",
+   "propriedade": "font-weight (relação)",
+   "esperado": "número de galões mais pesado que 'galões de 3,6 L'",
+   "computado": "número 600; texto 300",
+   "resultado": "ok"
+  },
+  {
+   "linha": "T1-S10-L11",
+   "alvo": "linha e demãos com o mesmo peso de 'descontadas da área'",
+   "propriedade": "font-weight (relação)",
+   "esperado": "linha e demãos com o mesmo peso de 'descontadas da área'",
+   "computado": "linha e demãos 500; secundários [500, 500, 500]",
+   "resultado": "ok"
+  },
+  {
+   "linha": "T1-S11-L10",
+   "alvo": "secundários com o mesmo peso dos rótulos",
+   "propriedade": "font-weight (relação)",
+   "esperado": "secundários com o mesmo peso dos rótulos",
+   "computado": "rótulos [500, 500, 500, 500]; secundários [500, 500, 500]",
+   "resultado": "ok"
+  },
+  {
+   "linha": "T1-S11-L11",
+   "alvo": "valores negrito, mais pesados que os rótulos",
+   "propriedade": "font-weight (relação)",
+   "esperado": "valores negrito, mais pesados que os rótulos",
+   "computado": "valores [600, 600, 600, 600]; rótulos [500, 500, 500, 500]",
+   "resultado": "diferente"
+  },
+  {
+   "linha": "T1-S13-L4",
+   "alvo": "Custo estimado mais pesado que 'Área das paredes'",
+   "propriedade": "font-weight (relação)",
+   "esperado": "Custo estimado mais pesado que 'Área das paredes'",
+   "computado": "Custo estimado 600; Área das paredes 500",
+   "resultado": "ok"
+  },
+  {
+   "linha": "T1-S13-L6",
+   "alvo": "valor do custo negrito, mais pesado que 'Custo estimado'",
+   "propriedade": "font-weight (relação)",
+   "esperado": "valor do custo negrito, mais pesado que 'Custo estimado'",
+   "computado": "valor 700; Custo estimado 600",
+   "resultado": "ok"
+  },
+  {
+   "linha": "T1-S13-L10",
+   "alvo": "rodapé com o mesmo peso de 'Fosco Sempre Limpo · 2 demãos'",
+   "propriedade": "font-weight (relação)",
+   "esperado": "rodapé com o mesmo peso de 'Fosco Sempre Limpo · 2 demãos'",
+   "computado": "rodapé 500; linha e demãos 500",
+   "resultado": "ok"
+  }
+ ],
+ "diferentes": [
+  {
+   "linha": "T1-S11-L11",
+   "alvo": "valores negrito, mais pesados que os rótulos",
+   "propriedade": "font-weight (relação)",
+   "esperado": "valores negrito, mais pesados que os rótulos",
+   "computado": "valores [600, 600, 600, 600]; rótulos [500, 500, 500, 500]",
+   "resultado": "diferente"
+  }
+ ],
+ "fonte_computada_por_texto": [
+  {
+   "estado": "vazio",
+   "seletor": ".marca-nome",
+   "texto": "Suvinil",
+   "font-family": "\"Work Sans\", sans-serif",
+   "font-weight": "800",
+   "font-size": "28.5px",
+   "line-height": "35px",
+   "letter-spacing": "-1px",
+   "color": "#000000"
+  },
+  {
+   "estado": "vazio",
+   "seletor": ".contato",
+   "texto": "Fale com a gente",
+   "font-family": "\"Work Sans\", sans-serif",
+   "font-weight": "500",
+   "font-size": "14px",
+   "line-height": "20px",
+   "letter-spacing": "normal",
+   "color": "#666666"
+  },
+  {
+   "estado": "vazio",
+   "seletor": ".navegacao-item",
+   "texto": "Produtos",
+   "font-family": "\"Work Sans\", sans-serif",
+   "font-weight": "500",
+   "font-size": "14px",
+   "line-height": "20px",
+   "letter-spacing": "normal",
+   "color": "#333333"
+  },
+  {
+   "estado": "vazio",
+   "seletor": ".navegacao-item",
+   "texto": "Cores",
+   "font-family": "\"Work Sans\", sans-serif",
+   "font-weight": "500",
+   "font-size": "14px",
+   "line-height": "20px",
+   "letter-spacing": "normal",
+   "color": "#333333"
+  },
+  {
+   "estado": "vazio",
+   "seletor": ".navegacao-item",
+   "texto": "Ideias de pintura",
+   "font-family": "\"Work Sans\", sans-serif",
+   "font-weight": "500",
+   "font-size": "14px",
+   "line-height": "20px",
+   "letter-spacing": "normal",
+   "color": "#333333"
+  },
+  {
+   "estado": "vazio",
+   "seletor": ".navegacao-item",
+   "texto": "Calculadora de tinta",
+   "font-family": "\"Work Sans\", sans-serif",
+   "font-weight": "600",
+   "font-size": "14px",
+   "line-height": "20px",
+   "letter-spacing": "normal",
+   "color": "#f66602"
+  },
+  {
+   "estado": "vazio",
+   "seletor": ".caminho",
+   "texto": "Início / Calculadora de tinta",
+   "font-family": "\"Work Sans\", sans-serif",
+   "font-weight": "500",
+   "font-size": "13px",
+   "line-height": "20px",
+   "letter-spacing": "normal",
+   "color": "#999999"
+  },
+  {
+   "estado": "vazio",
+   "seletor": ".titulo",
+   "texto": "Quanto de tinta este cômodo precisa?",
+   "font-family": "\"Work Sans\", sans-serif",
+   "font-weight": "300",
+   "font-size": "32px",
+   "line-height": "40px",
+   "letter-spacing": "normal",
+   "color": "#000000"
+  },
+  {
+   "estado": "vazio",
+   "seletor": ".introducao",
+   "texto": "Informe as paredes, a porta e a janela d",
+   "font-family": "\"Work Sans\", sans-serif",
+   "font-weight": "500",
+   "font-size": "16px",
+   "line-height": "24px",
+   "letter-spacing": "normal",
+   "color": "#666666"
+  },
+  {
+   "estado": "vazio",
+   "seletor": ".cartao-titulo",
+   "texto": "Medidas do cômodo",
+   "font-family": "\"Work Sans\", sans-serif",
+   "font-weight": "600",
+   "font-size": "20px",
+   "line-height": "24px",
+   "letter-spacing": "normal",
+   "color": "#000000"
+  },
+  {
+   "estado": "vazio",
+   "seletor": ".cartao-titulo",
+   "texto": "Resultado",
+   "font-family": "\"Work Sans\", sans-serif",
+   "font-weight": "600",
+   "font-size": "20px",
+   "line-height": "24px",
+   "letter-spacing": "normal",
+   "color": "#000000"
+  },
+  {
+   "estado": "vazio",
+   "seletor": ".escolha-rotulo",
+   "texto": "Linha de tinta",
+   "font-family": "\"Work Sans\", sans-serif",
+   "font-weight": "500",
+   "font-size": "13px",
+   "line-height": "20px",
+   "letter-spacing": "normal",
+   "color": "#666666"
+  },
+  {
+   "estado": "vazio",
+   "seletor": ".escolha-rotulo",
+   "texto": "Demãos",
+   "font-family": "\"Work Sans\", sans-serif",
+   "font-weight": "500",
+   "font-size": "13px",
+   "line-height": "20px",
+   "letter-spacing": "normal",
+   "color": "#666666"
+  },
+  {
+   "estado": "vazio",
+   "seletor": ".opcao-linha",
+   "texto": "Rende & Cobre Muito",
+   "font-family": "\"Work Sans\", sans-serif",
+   "font-weight": "500",
+   "font-size": "14px",
+   "line-height": "20px",
+   "letter-spacing": "normal",
+   "color": "#333333"
+  },
+  {
+   "estado": "vazio",
+   "seletor": ".opcao-linha",
+   "texto": "Fosco Sempre Limpo",
+   "font-family": "\"Work Sans\", sans-serif",
+   "font-weight": "600",
+   "font-size": "14px",
+   "line-height": "20px",
+   "letter-spacing": "normal",
+   "color": "#f66602"
+  },
+  {
+   "estado": "vazio",
+   "seletor": ".opcao-linha",
+   "texto": "Toque Fosco Completo",
+   "font-family": "\"Work Sans\", sans-serif",
+   "font-weight": "500",
+   "font-size": "14px",
+   "line-height": "20px",
+   "letter-spacing": "normal",
+   "color": "#333333"
+  },
+  {
+   "estado": "vazio",
+   "seletor": ".opcao-demaos",
+   "texto": "1",
+   "font-family": "\"Work Sans\", sans-serif",
+   "font-weight": "500",
+   "font-size": "14px",
+   "line-height": "20px",
+   "letter-spacing": "normal",
+   "color": "#333333"
+  },
+  {
+   "estado": "vazio",
+   "seletor": ".opcao-demaos",
+   "texto": "2",
+   "font-family": "\"Work Sans\", sans-serif",
+   "font-weight": "600",
+   "font-size": "14px",
+   "line-height": "20px",
+   "letter-spacing": "normal",
+   "color": "#f66602"
+  },
+  {
+   "estado": "vazio",
+   "seletor": ".opcao-demaos",
+   "texto": "3",
+   "font-family": "\"Work Sans\", sans-serif",
+   "font-weight": "500",
+   "font-size": "14px",
+   "line-height": "20px",
+   "letter-spacing": "normal",
+   "color": "#333333"
+  },
+  {
+   "estado": "vazio",
+   "seletor": ".grupo-titulo",
+   "texto": "Paredes",
+   "font-family": "\"Work Sans\", sans-serif",
+   "font-weight": "700",
+   "font-size": "15px",
+   "line-height": "20px",
+   "letter-spacing": "normal",
+   "color": "#000000"
+  },
+  {
+   "estado": "vazio",
+   "seletor": ".grupo-titulo",
+   "texto": "Porta",
+   "font-family": "\"Work Sans\", sans-serif",
+   "font-weight": "700",
+   "font-size": "15px",
+   "line-height": "20px",
+   "letter-spacing": "normal",
+   "color": "#000000"
+  },
+  {
+   "estado": "vazio",
+   "seletor": ".grupo-titulo",
+   "texto": "Janela",
+   "font-family": "\"Work Sans\", sans-serif",
+   "font-weight": "700",
+   "font-size": "15px",
+   "line-height": "20px",
+   "letter-spacing": "normal",
+   "color": "#000000"
+  },
+  {
+   "estado": "vazio",
+   "seletor": ".campo-rotulo",
+   "texto": "Comprimento total das paredes",
+   "font-family": "\"Work Sans\", sans-serif",
+   "font-weight": "500",
+   "font-size": "13px",
+   "line-height": "20px",
+   "letter-spacing": "normal",
+   "color": "#666666"
+  },
+  {
+   "estado": "vazio",
+   "seletor": ".campo-rotulo",
+   "texto": "Altura das paredes",
+   "font-family": "\"Work Sans\", sans-serif",
+   "font-weight": "500",
+   "font-size": "13px",
+   "line-height": "20px",
+   "letter-spacing": "normal",
+   "color": "#666666"
+  },
+  {
+   "estado": "vazio",
+   "seletor": ".campo-rotulo",
+   "texto": "Largura da porta",
+   "font-family": "\"Work Sans\", sans-serif",
+   "font-weight": "500",
+   "font-size": "13px",
+   "line-height": "20px",
+   "letter-spacing": "normal",
+   "color": "#666666"
+  },
+  {
+   "estado": "vazio",
+   "seletor": ".campo-rotulo",
+   "texto": "Altura da porta",
+   "font-family": "\"Work Sans\", sans-serif",
+   "font-weight": "500",
+   "font-size": "13px",
+   "line-height": "20px",
+   "letter-spacing": "normal",
+   "color": "#666666"
+  },
+  {
+   "estado": "vazio",
+   "seletor": ".campo-rotulo",
+   "texto": "Largura da janela",
+   "font-family": "\"Work Sans\", sans-serif",
+   "font-weight": "500",
+   "font-size": "13px",
+   "line-height": "20px",
+   "letter-spacing": "normal",
+   "color": "#666666"
+  },
+  {
+   "estado": "vazio",
+   "seletor": ".campo-rotulo",
+   "texto": "Altura da janela",
+   "font-family": "\"Work Sans\", sans-serif",
+   "font-weight": "500",
+   "font-size": "13px",
+   "line-height": "20px",
+   "letter-spacing": "normal",
+   "color": "#666666"
+  },
+  {
+   "estado": "vazio",
+   "seletor": ".campo-entrada",
+   "texto": "",
+   "font-family": "\"Work Sans\", sans-serif",
+   "font-weight": "500",
+   "font-size": "15px",
+   "line-height": "20px",
+   "letter-spacing": "normal",
+   "color": "#000000"
+  },
+  {
+   "estado": "vazio",
+   "seletor": ".campo-entrada",
+   "texto": "",
+   "font-family": "\"Work Sans\", sans-serif",
+   "font-weight": "500",
+   "font-size": "15px",
+   "line-height": "20px",
+   "letter-spacing": "normal",
+   "color": "#000000"
+  },
+  {
+   "estado": "vazio",
+   "seletor": ".campo-entrada",
+   "texto": "0,80",
+   "font-family": "\"Work Sans\", sans-serif",
+   "font-weight": "500",
+   "font-size": "15px",
+   "line-height": "20px",
+   "letter-spacing": "normal",
+   "color": "#000000"
+  },
+  {
+   "estado": "vazio",
+   "seletor": ".campo-entrada",
+   "texto": "2,10",
+   "font-family": "\"Work Sans\", sans-serif",
+   "font-weight": "500",
+   "font-size": "15px",
+   "line-height": "20px",
+   "letter-spacing": "normal",
+   "color": "#000000"
+  },
+  {
+   "estado": "vazio",
+   "seletor": ".campo-entrada",
+   "texto": "1,20",
+   "font-family": "\"Work Sans\", sans-serif",
+   "font-weight": "500",
+   "font-size": "15px",
+   "line-height": "20px",
+   "letter-spacing": "normal",
+   "color": "#000000"
+  },
+  {
+   "estado": "vazio",
+   "seletor": ".campo-entrada",
+   "texto": "1,00",
+   "font-family": "\"Work Sans\", sans-serif",
+   "font-weight": "500",
+   "font-size": "15px",
+   "line-height": "20px",
+   "letter-spacing": "normal",
+   "color": "#000000"
+  },
+  {
+   "estado": "vazio",
+   "seletor": ".campo-unidade",
+   "texto": "m",
+   "font-family": "\"Work Sans\", sans-serif",
+   "font-weight": "500",
+   "font-size": "14px",
+   "line-height": "normal",
+   "letter-spacing": "normal",
+   "color": "#999999"
+  },
+  {
+   "estado": "vazio",
+   "seletor": ".campo-unidade",
+   "texto": "m",
+   "font-family": "\"Work Sans\", sans-serif",
+   "font-weight": "500",
+   "font-size": "14px",
+   "line-height": "normal",
+   "letter-spacing": "normal",
+   "color": "#999999"
+  },
+  {
+   "estado": "vazio",
+   "seletor": ".campo-unidade",
+   "texto": "m",
+   "font-family": "\"Work Sans\", sans-serif",
+   "font-weight": "500",
+   "font-size": "14px",
+   "line-height": "normal",
+   "letter-spacing": "normal",
+   "color": "#999999"
+  },
+  {
+   "estado": "vazio",
+   "seletor": ".campo-unidade",
+   "texto": "m",
+   "font-family": "\"Work Sans\", sans-serif",
+   "font-weight": "500",
+   "font-size": "14px",
+   "line-height": "normal",
+   "letter-spacing": "normal",
+   "color": "#999999"
+  },
+  {
+   "estado": "vazio",
+   "seletor": ".campo-unidade",
+   "texto": "m",
+   "font-family": "\"Work Sans\", sans-serif",
+   "font-weight": "500",
+   "font-size": "14px",
+   "line-height": "normal",
+   "letter-spacing": "normal",
+   "color": "#999999"
+  },
+  {
+   "estado": "vazio",
+   "seletor": ".campo-unidade",
+   "texto": "m",
+   "font-family": "\"Work Sans\", sans-serif",
+   "font-weight": "500",
+   "font-size": "14px",
+   "line-height": "normal",
+   "letter-spacing": "normal",
+   "color": "#999999"
+  },
+  {
+   "estado": "vazio",
+   "seletor": ".botao-limpar",
+   "texto": "LIMPAR",
+   "font-family": "\"Work Sans\", sans-serif",
+   "font-weight": "600",
+   "font-size": "14px",
+   "line-height": "20px",
+   "letter-spacing": "0.9px",
+   "color": "#f66602"
+  },
+  {
+   "estado": "vazio",
+   "seletor": ".orientacao",
+   "texto": "Informe o comprimento total e a altura d",
+   "font-family": "\"Work Sans\", sans-serif",
+   "font-weight": "500",
+   "font-size": "15px",
+   "line-height": "22px",
+   "letter-spacing": "normal",
+   "color": "#666666"
+  },
+  {
+   "estado": "preenchido",
+   "seletor": ".marca-nome",
+   "texto": "Suvinil",
+   "font-family": "\"Work Sans\", sans-serif",
+   "font-weight": "800",
+   "font-size": "28.5px",
+   "line-height": "35px",
+   "letter-spacing": "-1px",
+   "color": "#000000"
+  },
+  {
+   "estado": "preenchido",
+   "seletor": ".contato",
+   "texto": "Fale com a gente",
+   "font-family": "\"Work Sans\", sans-serif",
+   "font-weight": "500",
+   "font-size": "14px",
+   "line-height": "20px",
+   "letter-spacing": "normal",
+   "color": "#666666"
+  },
+  {
+   "estado": "preenchido",
+   "seletor": ".navegacao-item",
+   "texto": "Produtos",
+   "font-family": "\"Work Sans\", sans-serif",
+   "font-weight": "500",
+   "font-size": "14px",
+   "line-height": "20px",
+   "letter-spacing": "normal",
+   "color": "#333333"
+  },
+  {
+   "estado": "preenchido",
+   "seletor": ".navegacao-item",
+   "texto": "Cores",
+   "font-family": "\"Work Sans\", sans-serif",
+   "font-weight": "500",
+   "font-size": "14px",
+   "line-height": "20px",
+   "letter-spacing": "normal",
+   "color": "#333333"
+  },
+  {
+   "estado": "preenchido",
+   "seletor": ".navegacao-item",
+   "texto": "Ideias de pintura",
+   "font-family": "\"Work Sans\", sans-serif",
+   "font-weight": "500",
+   "font-size": "14px",
+   "line-height": "20px",
+   "letter-spacing": "normal",
+   "color": "#333333"
+  },
+  {
+   "estado": "preenchido",
+   "seletor": ".navegacao-item",
+   "texto": "Calculadora de tinta",
+   "font-family": "\"Work Sans\", sans-serif",
+   "font-weight": "600",
+   "font-size": "14px",
+   "line-height": "20px",
+   "letter-spacing": "normal",
+   "color": "#f66602"
+  },
+  {
+   "estado": "preenchido",
+   "seletor": ".caminho",
+   "texto": "Início / Calculadora de tinta",
+   "font-family": "\"Work Sans\", sans-serif",
+   "font-weight": "500",
+   "font-size": "13px",
+   "line-height": "20px",
+   "letter-spacing": "normal",
+   "color": "#999999"
+  },
+  {
+   "estado": "preenchido",
+   "seletor": ".titulo",
+   "texto": "Quanto de tinta este cômodo precisa?",
+   "font-family": "\"Work Sans\", sans-serif",
+   "font-weight": "300",
+   "font-size": "32px",
+   "line-height": "40px",
+   "letter-spacing": "normal",
+   "color": "#000000"
+  },
+  {
+   "estado": "preenchido",
+   "seletor": ".introducao",
+   "texto": "Informe as paredes, a porta e a janela d",
+   "font-family": "\"Work Sans\", sans-serif",
+   "font-weight": "500",
+   "font-size": "16px",
+   "line-height": "24px",
+   "letter-spacing": "normal",
+   "color": "#666666"
+  },
+  {
+   "estado": "preenchido",
+   "seletor": ".cartao-titulo",
+   "texto": "Medidas do cômodo",
+   "font-family": "\"Work Sans\", sans-serif",
+   "font-weight": "600",
+   "font-size": "20px",
+   "line-height": "24px",
+   "letter-spacing": "normal",
+   "color": "#000000"
+  },
+  {
+   "estado": "preenchido",
+   "seletor": ".cartao-titulo",
+   "texto": "Resultado",
+   "font-family": "\"Work Sans\", sans-serif",
+   "font-weight": "600",
+   "font-size": "20px",
+   "line-height": "24px",
+   "letter-spacing": "normal",
+   "color": "#000000"
+  },
+  {
+   "estado": "preenchido",
+   "seletor": ".escolha-rotulo",
+   "texto": "Linha de tinta",
+   "font-family": "\"Work Sans\", sans-serif",
+   "font-weight": "500",
+   "font-size": "13px",
+   "line-height": "20px",
+   "letter-spacing": "normal",
+   "color": "#666666"
+  },
+  {
+   "estado": "preenchido",
+   "seletor": ".escolha-rotulo",
+   "texto": "Demãos",
+   "font-family": "\"Work Sans\", sans-serif",
+   "font-weight": "500",
+   "font-size": "13px",
+   "line-height": "20px",
+   "letter-spacing": "normal",
+   "color": "#666666"
+  },
+  {
+   "estado": "preenchido",
+   "seletor": ".opcao-linha",
+   "texto": "Rende & Cobre Muito",
+   "font-family": "\"Work Sans\", sans-serif",
+   "font-weight": "500",
+   "font-size": "14px",
+   "line-height": "20px",
+   "letter-spacing": "normal",
+   "color": "#333333"
+  },
+  {
+   "estado": "preenchido",
+   "seletor": ".opcao-linha",
+   "texto": "Fosco Sempre Limpo",
+   "font-family": "\"Work Sans\", sans-serif",
+   "font-weight": "600",
+   "font-size": "14px",
+   "line-height": "20px",
+   "letter-spacing": "normal",
+   "color": "#f66602"
+  },
+  {
+   "estado": "preenchido",
+   "seletor": ".opcao-linha",
+   "texto": "Toque Fosco Completo",
+   "font-family": "\"Work Sans\", sans-serif",
+   "font-weight": "500",
+   "font-size": "14px",
+   "line-height": "20px",
+   "letter-spacing": "normal",
+   "color": "#333333"
+  },
+  {
+   "estado": "preenchido",
+   "seletor": ".opcao-demaos",
+   "texto": "1",
+   "font-family": "\"Work Sans\", sans-serif",
+   "font-weight": "500",
+   "font-size": "14px",
+   "line-height": "20px",
+   "letter-spacing": "normal",
+   "color": "#333333"
+  },
+  {
+   "estado": "preenchido",
+   "seletor": ".opcao-demaos",
+   "texto": "2",
+   "font-family": "\"Work Sans\", sans-serif",
+   "font-weight": "600",
+   "font-size": "14px",
+   "line-height": "20px",
+   "letter-spacing": "normal",
+   "color": "#f66602"
+  },
+  {
+   "estado": "preenchido",
+   "seletor": ".opcao-demaos",
+   "texto": "3",
+   "font-family": "\"Work Sans\", sans-serif",
+   "font-weight": "500",
+   "font-size": "14px",
+   "line-height": "20px",
+   "letter-spacing": "normal",
+   "color": "#333333"
+  },
+  {
+   "estado": "preenchido",
+   "seletor": ".grupo-titulo",
+   "texto": "Paredes",
+   "font-family": "\"Work Sans\", sans-serif",
+   "font-weight": "700",
+   "font-size": "15px",
+   "line-height": "20px",
+   "letter-spacing": "normal",
+   "color": "#000000"
+  },
+  {
+   "estado": "preenchido",
+   "seletor": ".grupo-titulo",
+   "texto": "Porta",
+   "font-family": "\"Work Sans\", sans-serif",
+   "font-weight": "700",
+   "font-size": "15px",
+   "line-height": "20px",
+   "letter-spacing": "normal",
+   "color": "#000000"
+  },
+  {
+   "estado": "preenchido",
+   "seletor": ".grupo-titulo",
+   "texto": "Janela",
+   "font-family": "\"Work Sans\", sans-serif",
+   "font-weight": "700",
+   "font-size": "15px",
+   "line-height": "20px",
+   "letter-spacing": "normal",
+   "color": "#000000"
+  },
+  {
+   "estado": "preenchido",
+   "seletor": ".campo-rotulo",
+   "texto": "Comprimento total das paredes",
+   "font-family": "\"Work Sans\", sans-serif",
+   "font-weight": "500",
+   "font-size": "13px",
+   "line-height": "20px",
+   "letter-spacing": "normal",
+   "color": "#666666"
+  },
+  {
+   "estado": "preenchido",
+   "seletor": ".campo-rotulo",
+   "texto": "Altura das paredes",
+   "font-family": "\"Work Sans\", sans-serif",
+   "font-weight": "500",
+   "font-size": "13px",
+   "line-height": "20px",
+   "letter-spacing": "normal",
+   "color": "#666666"
+  },
+  {
+   "estado": "preenchido",
+   "seletor": ".campo-rotulo",
+   "texto": "Largura da porta",
+   "font-family": "\"Work Sans\", sans-serif",
+   "font-weight": "500",
+   "font-size": "13px",
+   "line-height": "20px",
+   "letter-spacing": "normal",
+   "color": "#666666"
+  },
+  {
+   "estado": "preenchido",
+   "seletor": ".campo-rotulo",
+   "texto": "Altura da porta",
+   "font-family": "\"Work Sans\", sans-serif",
+   "font-weight": "500",
+   "font-size": "13px",
+   "line-height": "20px",
+   "letter-spacing": "normal",
+   "color": "#666666"
+  },
+  {
+   "estado": "preenchido",
+   "seletor": ".campo-rotulo",
+   "texto": "Largura da janela",
+   "font-family": "\"Work Sans\", sans-serif",
+   "font-weight": "500",
+   "font-size": "13px",
+   "line-height": "20px",
+   "letter-spacing": "normal",
+   "color": "#666666"
+  },
+  {
+   "estado": "preenchido",
+   "seletor": ".campo-rotulo",
+   "texto": "Altura da janela",
+   "font-family": "\"Work Sans\", sans-serif",
+   "font-weight": "500",
+   "font-size": "13px",
+   "line-height": "20px",
+   "letter-spacing": "normal",
+   "color": "#666666"
+  },
+  {
+   "estado": "preenchido",
+   "seletor": ".campo-entrada",
+   "texto": "14,00",
+   "font-family": "\"Work Sans\", sans-serif",
+   "font-weight": "500",
+   "font-size": "15px",
+   "line-height": "20px",
+   "letter-spacing": "normal",
+   "color": "#000000"
+  },
+  {
+   "estado": "preenchido",
+   "seletor": ".campo-entrada",
+   "texto": "2,70",
+   "font-family": "\"Work Sans\", sans-serif",
+   "font-weight": "500",
+   "font-size": "15px",
+   "line-height": "20px",
+   "letter-spacing": "normal",
+   "color": "#000000"
+  },
+  {
+   "estado": "preenchido",
+   "seletor": ".campo-entrada",
+   "texto": "0,80",
+   "font-family": "\"Work Sans\", sans-serif",
+   "font-weight": "500",
+   "font-size": "15px",
+   "line-height": "20px",
+   "letter-spacing": "normal",
+   "color": "#000000"
+  },
+  {
+   "estado": "preenchido",
+   "seletor": ".campo-entrada",
+   "texto": "2,10",
+   "font-family": "\"Work Sans\", sans-serif",
+   "font-weight": "500",
+   "font-size": "15px",
+   "line-height": "20px",
+   "letter-spacing": "normal",
+   "color": "#000000"
+  },
+  {
+   "estado": "preenchido",
+   "seletor": ".campo-entrada",
+   "texto": "1,20",
+   "font-family": "\"Work Sans\", sans-serif",
+   "font-weight": "500",
+   "font-size": "15px",
+   "line-height": "20px",
+   "letter-spacing": "normal",
+   "color": "#000000"
+  },
+  {
+   "estado": "preenchido",
+   "seletor": ".campo-entrada",
+   "texto": "1,00",
+   "font-family": "\"Work Sans\", sans-serif",
+   "font-weight": "500",
+   "font-size": "15px",
+   "line-height": "20px",
+   "letter-spacing": "normal",
+   "color": "#000000"
+  },
+  {
+   "estado": "preenchido",
+   "seletor": ".campo-unidade",
+   "texto": "m",
+   "font-family": "\"Work Sans\", sans-serif",
+   "font-weight": "500",
+   "font-size": "14px",
+   "line-height": "normal",
+   "letter-spacing": "normal",
+   "color": "#999999"
+  },
+  {
+   "estado": "preenchido",
+   "seletor": ".campo-unidade",
+   "texto": "m",
+   "font-family": "\"Work Sans\", sans-serif",
+   "font-weight": "500",
+   "font-size": "14px",
+   "line-height": "normal",
+   "letter-spacing": "normal",
+   "color": "#999999"
+  },
+  {
+   "estado": "preenchido",
+   "seletor": ".campo-unidade",
+   "texto": "m",
+   "font-family": "\"Work Sans\", sans-serif",
+   "font-weight": "500",
+   "font-size": "14px",
+   "line-height": "normal",
+   "letter-spacing": "normal",
+   "color": "#999999"
+  },
+  {
+   "estado": "preenchido",
+   "seletor": ".campo-unidade",
+   "texto": "m",
+   "font-family": "\"Work Sans\", sans-serif",
+   "font-weight": "500",
+   "font-size": "14px",
+   "line-height": "normal",
+   "letter-spacing": "normal",
+   "color": "#999999"
+  },
+  {
+   "estado": "preenchido",
+   "seletor": ".campo-unidade",
+   "texto": "m",
+   "font-family": "\"Work Sans\", sans-serif",
+   "font-weight": "500",
+   "font-size": "14px",
+   "line-height": "normal",
+   "letter-spacing": "normal",
+   "color": "#999999"
+  },
+  {
+   "estado": "preenchido",
+   "seletor": ".campo-unidade",
+   "texto": "m",
+   "font-family": "\"Work Sans\", sans-serif",
+   "font-weight": "500",
+   "font-size": "14px",
+   "line-height": "normal",
+   "letter-spacing": "normal",
+   "color": "#999999"
+  },
+  {
+   "estado": "preenchido",
+   "seletor": ".botao-limpar",
+   "texto": "LIMPAR",
+   "font-family": "\"Work Sans\", sans-serif",
+   "font-weight": "600",
+   "font-size": "14px",
+   "line-height": "20px",
+   "letter-spacing": "0.9px",
+   "color": "#f66602"
+  },
+  {
+   "estado": "preenchido",
+   "seletor": ".destaque",
+   "texto": "2 galões de 3,6 L",
+   "font-family": "\"Work Sans\", sans-serif",
+   "font-weight": "300",
+   "font-size": "44.5px",
+   "line-height": "48px",
+   "letter-spacing": "-0.25px",
+   "color": "#000000"
+  },
+  {
+   "estado": "preenchido",
+   "seletor": ".destaque-numero",
+   "texto": "2",
+   "font-family": "\"Work Sans\", sans-serif",
+   "font-weight": "600",
+   "font-size": "44.5px",
+   "line-height": "48px",
+   "letter-spacing": "-0.25px",
+   "color": "#f66602"
+  },
+  {
+   "estado": "preenchido",
+   "seletor": ".linha-demaos",
+   "texto": "Fosco Sempre Limpo · 2 demãos",
+   "font-family": "\"Work Sans\", sans-serif",
+   "font-weight": "500",
+   "font-size": "14px",
+   "line-height": "20px",
+   "letter-spacing": "normal",
+   "color": "#666666"
+  },
+  {
+   "estado": "preenchido",
+   "seletor": ".detalhe-rotulo",
+   "texto": "Área das paredes",
+   "font-family": "\"Work Sans\", sans-serif",
+   "font-weight": "500",
+   "font-size": "15px",
+   "line-height": "18px",
+   "letter-spacing": "normal",
+   "color": "#333333"
+  },
+  {
+   "estado": "preenchido",
+   "seletor": ".detalhe-rotulo",
+   "texto": "Porta e janela",
+   "font-family": "\"Work Sans\", sans-serif",
+   "font-weight": "500",
+   "font-size": "15px",
+   "line-height": "18px",
+   "letter-spacing": "normal",
+   "color": "#333333"
+  },
+  {
+   "estado": "preenchido",
+   "seletor": ".detalhe-rotulo",
+   "texto": "Área a pintar",
+   "font-family": "\"Work Sans\", sans-serif",
+   "font-weight": "500",
+   "font-size": "15px",
+   "line-height": "18px",
+   "letter-spacing": "normal",
+   "color": "#333333"
+  },
+  {
+   "estado": "preenchido",
+   "seletor": ".detalhe-rotulo",
+   "texto": "Tinta necessária",
+   "font-family": "\"Work Sans\", sans-serif",
+   "font-weight": "500",
+   "font-size": "15px",
+   "line-height": "18px",
+   "letter-spacing": "normal",
+   "color": "#333333"
+  },
+  {
+   "estado": "preenchido",
+   "seletor": ".detalhe-secundario",
+   "texto": "14,00 m × 2,70 m",
+   "font-family": "\"Work Sans\", sans-serif",
+   "font-weight": "500",
+   "font-size": "13px",
+   "line-height": "18px",
+   "letter-spacing": "normal",
+   "color": "#666666"
+  },
+  {
+   "estado": "preenchido",
+   "seletor": ".detalhe-secundario",
+   "texto": "descontadas da área",
+   "font-family": "\"Work Sans\", sans-serif",
+   "font-weight": "500",
+   "font-size": "13px",
+   "line-height": "18px",
+   "letter-spacing": "normal",
+   "color": "#666666"
+  },
+  {
+   "estado": "preenchido",
+   "seletor": ".detalhe-secundario",
+   "texto": "10 m² por litro, por demão",
+   "font-family": "\"Work Sans\", sans-serif",
+   "font-weight": "500",
+   "font-size": "13px",
+   "line-height": "18px",
+   "letter-spacing": "normal",
+   "color": "#666666"
+  },
+  {
+   "estado": "preenchido",
+   "seletor": ".detalhe-valor",
+   "texto": "37,80 m²",
+   "font-family": "\"Work Sans\", sans-serif",
+   "font-weight": "600",
+   "font-size": "17px",
+   "line-height": "18px",
+   "letter-spacing": "-0.8px",
+   "color": "#000000"
+  },
+  {
+   "estado": "preenchido",
+   "seletor": ".detalhe-valor",
+   "texto": "2,88 m²",
+   "font-family": "\"Work Sans\", sans-serif",
+   "font-weight": "600",
+   "font-size": "17px",
+   "line-height": "18px",
+   "letter-spacing": "-0.8px",
+   "color": "#000000"
+  },
+  {
+   "estado": "preenchido",
+   "seletor": ".detalhe-valor",
+   "texto": "34,92 m²",
+   "font-family": "\"Work Sans\", sans-serif",
+   "font-weight": "600",
+   "font-size": "17px",
+   "line-height": "18px",
+   "letter-spacing": "-0.8px",
+   "color": "#000000"
+  },
+  {
+   "estado": "preenchido",
+   "seletor": ".detalhe-valor",
+   "texto": "6,984 L",
+   "font-family": "\"Work Sans\", sans-serif",
+   "font-weight": "600",
+   "font-size": "17px",
+   "line-height": "18px",
+   "letter-spacing": "-0.8px",
+   "color": "#000000"
+  },
+  {
+   "estado": "preenchido",
+   "seletor": ".custo-rotulo",
+   "texto": "Custo estimado",
+   "font-family": "\"Work Sans\", sans-serif",
+   "font-weight": "600",
+   "font-size": "15px",
+   "line-height": "20px",
+   "letter-spacing": "normal",
+   "color": "#000000"
+  },
+  {
+   "estado": "preenchido",
+   "seletor": ".custo-valor",
+   "texto": "R$ 379,80",
+   "font-family": "\"Work Sans\", sans-serif",
+   "font-weight": "700",
+   "font-size": "28px",
+   "line-height": "32px",
+   "letter-spacing": "normal",
+   "color": "#000000"
+  },
+  {
+   "estado": "preenchido",
+   "seletor": ".rodape-resultado",
+   "texto": "2 galões de R$ 189,90. Sobram 0,216 L.",
+   "font-family": "\"Work Sans\", sans-serif",
+   "font-weight": "500",
+   "font-size": "13px",
+   "line-height": "20px",
+   "letter-spacing": "normal",
+   "color": "#666666"
+  }
+ ],
+ "falta_registrada": "As linhas não trazem valor absoluto de peso nem de família tipográfica (Especificação de interface b62cf36e, faltas; T1-S01 faltas): o computado fica registrado em fonte_computada_por_texto, sem comparação de espessura de traço."
+}

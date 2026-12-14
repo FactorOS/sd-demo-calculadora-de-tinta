@@ -1,0 +1,38 @@
+$ cd repos/sd-demo-calculadora-de-tinta && npm run test:e2e   # commit ddc2e4cf7bc4d093246b9e878babd453223c4ec1, executado em 2026-12-14T15:02:45Z, saída completa uma vez para todos os casos
+Trecho literal da saída com os testes de medidas.spec.ts (CA1:):
+  ✓   5 [chromium] › tests/e2e/medidas.spec.ts:5:3 › História: informar as medidas do cômodo › CA1: seis medidas de um único cômodo, com uma porta e uma janela, e valores de abertura (2.0s)
+Totais da execução:
+  1 failed
+  32 passed (33.4s)
+
+$ cd repos/sd-demo-calculadora-de-tinta && npm test -- --run   # executado em 2026-12-14T15:01:43Z
+Trecho literal da saída:
+ ✓ tests/unit/estado.test.ts (3 tests) 7ms
+ Test Files  5 passed (5)
+      Tests  52 passed (52)
+
+Passos no navegador (Chromium 136.0.7103.113, /usr/lib/chromium/chromium, viewport 1440×1160, deviceScaleFactor 1; prints da janela 1440×720), executado em 2026-12-14T15:07:21Z. Leituras literais:
+{
+ "campos_medida": 6,
+ "grupos": [
+  "Paredes",
+  "Porta",
+  "Janela"
+ ],
+ "valores_abertura": {
+  "Comprimento total das paredes": "",
+  "Altura das paredes": "",
+  "Largura da porta": "0,80",
+  "Altura da porta": "2,10",
+  "Largura da janela": "1,20",
+  "Altura da janela": "1,00"
+ },
+ "valores_digitados": {
+  "Comprimento total das paredes": "14,00",
+  "Altura das paredes": "2,70",
+  "Largura da porta": "0,90",
+  "Altura da porta": "2,00",
+  "Largura da janela": "1,50",
+  "Altura da janela": "1,20"
+ }
+}

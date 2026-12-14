@@ -1,0 +1,72 @@
+$ cd repos/sd-demo-calculadora-de-tinta && npm run test:e2e   # commit ddc2e4cf7bc4d093246b9e878babd453223c4ec1, executado em 2026-12-14T15:02:45Z, saída completa uma vez para todos os casos
+Trecho literal da saída com os testes de escolhas.spec.ts (CA3:):
+  ✓   3 [chromium] › tests/e2e/escolhas.spec.ts:4:1 › CA3: linha inicial, escolha única de linha e opções de demãos (3.5s)
+Totais da execução:
+  1 failed
+  32 passed (33.4s)
+
+$ cd repos/sd-demo-calculadora-de-tinta && npm test -- --run   # executado em 2026-12-14T15:01:43Z
+Trecho literal da saída:
+ ✓ tests/unit/catalogo.test.ts (5 tests) 8ms
+ Test Files  5 passed (5)
+      Tests  52 passed (52)
+
+Passos no navegador (Chromium 136.0.7103.113, /usr/lib/chromium/chromium, viewport 1440×1160, deviceScaleFactor 1; prints da janela 1440×720), executado em 2026-12-14T15:07:25Z. Leituras literais:
+{
+ "abertura": [
+  {
+   "nome": "Rende & Cobre Muito",
+   "checked": "false"
+  },
+  {
+   "nome": "Fosco Sempre Limpo",
+   "checked": "true"
+  },
+  {
+   "nome": "Toque Fosco Completo",
+   "checked": "false"
+  },
+  {
+   "nome": "1 demão",
+   "checked": "false"
+  },
+  {
+   "nome": "2 demãos",
+   "checked": "true"
+  },
+  {
+   "nome": "3 demãos",
+   "checked": "false"
+  }
+ ],
+ "cliques": [
+  {
+   "clicado": "Toque Fosco Completo",
+   "selecionadas": [
+    "Toque Fosco Completo",
+    "2 demãos"
+   ]
+  },
+  {
+   "clicado": "Rende & Cobre Muito",
+   "selecionadas": [
+    "Rende & Cobre Muito",
+    "2 demãos"
+   ]
+  },
+  {
+   "clicado": "3 demãos",
+   "selecionadas": [
+    "Rende & Cobre Muito",
+    "3 demãos"
+   ]
+  },
+  {
+   "clicado": "1 demão",
+   "selecionadas": [
+    "Rende & Cobre Muito",
+    "1 demão"
+   ]
+  }
+ ]
+}
