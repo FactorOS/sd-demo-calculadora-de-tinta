@@ -1,0 +1,474 @@
+/* Tela T1 a 1440 px (M1 e M2). Valores medidos na Especificação de tela. */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  background: #ffffff;
+  color: #000000;
+  font-family: 'Work Sans', sans-serif;
+  font-weight: 500;
+  -webkit-font-smoothing: antialiased;
+}
+
+body {
+  min-height: 1160px;
+}
+
+h1,
+h2,
+p,
+dl,
+dt,
+dd,
+ul {
+  margin: 0;
+  padding: 0;
+}
+
+button,
+input {
+  font-family: inherit;
+}
+
+.conteudo {
+  width: 1168px;
+  margin: 0 auto;
+}
+
+/* T1-S01 cabeçalho */
+.cabecalho {
+  height: 64px;
+  background: #ffffff;
+  border-bottom: 1px solid #e8e8e8;
+}
+
+.cabecalho-conteudo {
+  height: 63px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.marca {
+  display: flex;
+  align-items: center;
+}
+
+.marca-simbolo {
+  display: block;
+  width: 22px;
+  height: 22px;
+  background: #f66602;
+  border-radius: 4px;
+  transform: rotate(-6deg);
+}
+
+.marca-nome {
+  margin-left: 8px;
+  font-size: 28px;
+  line-height: 36px;
+  font-weight: 800;
+  color: #000000;
+}
+
+.contato {
+  font-size: 14px;
+  line-height: 20px;
+  color: #666666;
+  font-weight: 500;
+}
+
+/* T1-S02 navegação */
+.navegacao {
+  height: 48px;
+  background: #ffffff;
+  border-bottom: 1px solid #e8e8e8;
+}
+
+.navegacao-itens {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  gap: 48px;
+  height: 48px;
+}
+
+.navegacao-item {
+  display: flex;
+  align-items: center;
+  height: 48px;
+  font-size: 14px;
+  line-height: 20px;
+  color: #333333;
+  font-weight: 500;
+  border-bottom: 2px solid transparent;
+}
+
+.navegacao-item a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.navegacao-item-atual {
+  margin-left: -2px;
+  color: #f66602;
+  font-weight: 600;
+  border-bottom-color: #f66602;
+}
+
+/* T1-S03 caminho, título e introdução */
+.principal {
+  padding-top: 40px;
+  padding-bottom: 70px;
+}
+
+.caminho {
+  font-size: 13px;
+  line-height: 20px;
+  color: #999999;
+  font-weight: 500;
+}
+
+.titulo {
+  margin-top: 12px;
+  font-size: 32px;
+  line-height: 40px;
+  font-weight: 300;
+  color: #000000;
+}
+
+.introducao {
+  margin-top: 8px;
+  font-size: 16px;
+  line-height: 24px;
+  font-weight: 500;
+  color: #666666;
+}
+
+/* T1-S04 cartões */
+.cartoes {
+  margin-top: 32px;
+  display: flex;
+  align-items: flex-start;
+  gap: 32px;
+}
+
+.cartao {
+  border: 1px solid #e8e8e8;
+  border-radius: 4px;
+  box-shadow: none;
+  padding: 0 28px;
+}
+
+.cartao-medidas {
+  width: 653px;
+  background: #ffffff;
+  padding-bottom: 28px;
+}
+
+.cartao-resultado {
+  width: 483px;
+  background: #f7f7f7;
+  padding-bottom: 33px;
+}
+
+.cartao-resultado:not(.cartao-resultado-vazio) {
+  padding-bottom: 28px;
+}
+
+.cartao-titulo {
+  padding-top: 31px;
+  font-size: 20px;
+  line-height: 24px;
+  font-weight: 600;
+  color: #000000;
+}
+
+/* T1-S05 linha e demãos */
+.escolha-rotulo {
+  display: block;
+  font-size: 13px;
+  line-height: 20px;
+  font-weight: 500;
+  color: #666666;
+}
+
+.escolha-linha {
+  margin-top: 23px;
+}
+
+.escolha-demaos {
+  margin-top: 24px;
+}
+
+.opcoes {
+  display: flex;
+  gap: 10px;
+  margin-top: 7px;
+}
+
+.opcao {
+  height: 40px;
+  border-radius: 20px;
+  border: 1px solid #999999;
+  background: #ffffff;
+  color: #333333;
+  font-size: 14px;
+  line-height: 20px;
+  font-weight: 500;
+  text-align: center;
+  cursor: pointer;
+  padding: 0 20px;
+}
+
+.opcao-linha:nth-child(1) {
+  width: 187px;
+  padding: 0;
+}
+
+.opcao-linha:nth-child(2) {
+  width: 186px;
+  padding: 0;
+}
+
+.opcao-linha:nth-child(3) {
+  width: 199px;
+  padding: 0;
+}
+
+.opcao-demaos {
+  width: 56px;
+  padding: 0;
+}
+
+.opcao-selecionada {
+  border: 2px solid #f66602;
+  color: #f66602;
+  font-weight: 600;
+}
+
+/* T1-S06 a T1-S08 grupos de medidas */
+.grupo {
+  margin: 0;
+  padding: 0 0 20px;
+  border: 0;
+  border-top: 1px solid #e8e8e8;
+  min-width: 0;
+}
+
+.escolha-demaos {
+  padding-bottom: 24px;
+}
+
+.escolha-demaos .opcoes {
+  margin-top: 8px;
+}
+
+.grupo:last-of-type {
+  padding-bottom: 0;
+}
+
+.grupo-titulo {
+  float: left;
+  width: 100%;
+  padding: 21px 0 0;
+  font-size: 15px;
+  line-height: 20px;
+  font-weight: 700;
+  color: #000000;
+}
+
+.grupo-campos {
+  clear: both;
+  display: grid;
+  grid-template-columns: 289px 290px;
+  column-gap: 16px;
+  padding-top: 13px;
+}
+
+.campo-rotulo {
+  display: block;
+  font-size: 13px;
+  line-height: 20px;
+  font-weight: 500;
+  color: #666666;
+}
+
+.campo-caixa {
+  position: relative;
+  margin-top: 6px;
+}
+
+.campo-entrada {
+  display: block;
+  width: 100%;
+  height: 44px;
+  border: 1px solid #999999;
+  border-radius: 2px;
+  background: #ffffff;
+  color: #000000;
+  font-size: 15px;
+  line-height: 20px;
+  font-weight: 500;
+  padding: 0 36px 3px 12px;
+  outline: none;
+  appearance: none;
+}
+
+.campo-entrada::placeholder {
+  color: #999999;
+  opacity: 1;
+}
+
+.campo-unidade {
+  position: absolute;
+  right: 13px;
+  top: 0;
+  height: 44px;
+  display: flex;
+  align-items: center;
+  font-size: 14px;
+  color: #999999;
+  pointer-events: none;
+}
+
+/* LIMPAR */
+.acoes {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 28px;
+}
+
+.botao-limpar {
+  width: 114px;
+  height: 44px;
+  border: 1px solid #f66602;
+  border-radius: 2px;
+  background: #ffffff;
+  color: #f66602;
+  font-size: 14px;
+  line-height: 20px;
+  font-weight: 600;
+  letter-spacing: 0.9px;
+  cursor: pointer;
+}
+
+/* T1-S09 resultado vazio */
+.orientacao {
+  margin-top: 31px;
+  font-size: 15px;
+  line-height: 22px;
+  font-weight: 500;
+  color: #666666;
+}
+
+/* T1-S10 cabeça do resultado */
+.resultado-cabeca {
+  padding-bottom: 20px;
+  border-bottom: 1px solid #e8e8e8;
+}
+
+.destaque {
+  margin-top: 23px;
+  font-size: 42px;
+  line-height: 48px;
+  font-weight: 500;
+  color: #000000;
+}
+
+.destaque-numero {
+  color: #f66602;
+  font-weight: 600;
+}
+
+.linha-demaos {
+  margin-top: 7px;
+  font-size: 14px;
+  line-height: 20px;
+  font-weight: 500;
+  color: #666666;
+}
+
+/* T1-S11 detalhamento */
+.detalhe {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  padding: 16px 0;
+  border-bottom: 1px solid #e8e8e8;
+}
+
+.detalhe:first-child {
+  padding-top: 24px;
+}
+
+.detalhe dt {
+  display: flex;
+  flex-direction: column;
+}
+
+.detalhe-rotulo {
+  font-size: 15px;
+  line-height: 18px;
+  color: #333333;
+  font-weight: 500;
+}
+
+.detalhe-secundario {
+  margin-top: 2px;
+  font-size: 13px;
+  line-height: 18px;
+  color: #666666;
+  font-weight: 500;
+}
+
+.detalhe-valor {
+  font-size: 16px;
+  line-height: 18px;
+  font-weight: 700;
+  color: #000000;
+}
+
+/* T1-S13 custo e rodapé */
+.custo {
+  margin-top: 12px;
+  border-top: 2px solid #000000;
+  padding-top: 22px;
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+}
+
+.custo-rotulo {
+  font-size: 15px;
+  line-height: 20px;
+  font-weight: 600;
+  color: #000000;
+}
+
+.custo-valor {
+  font-size: 28px;
+  line-height: 32px;
+  font-weight: 700;
+  color: #000000;
+}
+
+.rodape-resultado {
+  margin-top: 20px;
+  font-size: 13px;
+  line-height: 20px;
+  font-weight: 500;
+  color: #666666;
+}
+
+.erro-geral {
+  padding: 40px;
+  font-size: 16px;
+  color: #333333;
+}
