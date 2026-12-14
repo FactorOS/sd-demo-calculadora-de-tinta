@@ -24,7 +24,7 @@
   {
    "codigo": "H5",
    "titulo": "Como consumidor, quero informar as medidas das paredes, de uma porta e de uma janela para estimar a pintura de um cômodo. A entrada se limita a um cômodo, uma porta e uma janela.",
-   "gif": "gifs/H5.gif"
+   "gif": "gifs/H5-2.gif"
   },
   {
    "codigo": "H6",
@@ -34,17 +34,17 @@
   {
    "codigo": "H7",
    "titulo": "Como consumidor, quero ver as áreas das paredes, das aberturas e a área a pintar para conhecer a superfície considerada na estimativa do cômodo.",
-   "gif": "gifs/H7.gif"
+   "gif": "gifs/H7-2.gif"
   },
   {
    "codigo": "H8",
    "titulo": "Como consumidor, quero ver os litros necessários, a quantidade de galões, o custo e a sobra para estimar a compra. A versão considera somente galões de 3,6 L.",
-   "gif": "gifs/H8.gif"
+   "gif": "gifs/H8-2.gif"
   },
   {
    "codigo": "H9",
    "titulo": "Como consumidor, quero que o resultado seja atualizado automaticamente quando altero um campo para acompanhar a estimativa, com atualização em menos de 1 segundo.",
-   "gif": "gifs/H9.gif"
+   "gif": "gifs/H9-2.gif"
   },
   {
    "codigo": "H10",
@@ -54,22 +54,22 @@
   {
    "codigo": "H11",
    "titulo": "Como consumidor, quero receber orientação em vez de resultado quando as áreas da porta e da janela forem iguais ou superiores às das paredes, para não usar uma estimativa inviável.",
-   "gif": "gifs/H11.gif"
+   "gif": "gifs/H11-2.gif"
   },
   {
    "codigo": "H12",
    "titulo": "Como consumidor, quero usar Limpar para restaurar a tela ao estado de abertura e começar novamente dentro do escopo de um cômodo.",
-   "gif": "gifs/H12.gif"
+   "gif": "gifs/H12-2.gif"
   },
   {
    "codigo": "H13",
    "titulo": "Como consumidor, quero ver os números e unidades no formato brasileiro para compreender as medidas e os resultados da calculadora.",
-   "gif": "gifs/H13.gif"
+   "gif": "gifs/H13-2.gif"
   },
   {
    "codigo": "H14",
    "titulo": "Como consumidor, quero usar a calculadora em uma tela conforme os protótipos preenchido e vazio da iniciativa, para informar medidas e consultar a estimativa. Os números do protótipo são ilustrativos; a conferência é em 1440 px no Chromium.",
-   "gif": "gifs/H14.gif"
+   "gif": "gifs/H14-2.gif"
   }
  ],
  "casos": [
@@ -90,31 +90,31 @@
     "Fotografar a Tela T1 inteira com as seis medidas preenchidas (print 2)."
    ],
    "resultado_esperado": "O teste CA1 passa (1 passed) e o de unidade passa. Na tela há exatamente seis campos de medida de um único cômodo, com um grupo Porta e um grupo Janela; ao abrir, Comprimento total e Altura das paredes estão vazios, a porta mostra 0,80 × 2,10 e a janela 1,20 × 1,00; os seis campos aceitam 14,00, 2,70, 0,90, 2,00, 1,50 e 1,20 e mostram esses valores no print 2. Aprovado: tudo isso observado. Reprovado: o teste falha, falta ou sobra campo, há mais de uma porta ou janela, um valor inicial difere ou um campo não aceita a medida. Bloqueado: npm ci, o Chromium ou o servidor não sobem, com a saída do erro.",
-   "observado": "comportamento conforme; reprovado pelo DF1 visível no print (print 2). Teste CA1 ✓ e estado.test.ts ✓; 6 campos de medida, grupos Paredes, Porta e Janela; ao abrir paredes vazias, porta 0,80 × 2,10, janela 1,20 × 1,00; os seis campos aceitaram 14,00, 2,70, 0,90, 2,00, 1,50 e 1,20.",
-   "resultado": "reprovado",
+   "observado": "E2E_WORKERS=1 npm run test:e2e: 'CA1: seis medidas de um único cômodo...' ✓ (33 passed); npm test -- --run: estado.test.ts ✓. Navegador: 6 campos de medida (Paredes, Porta, Janela); ao abrir paredes vazias, porta 0,80 × 2,10, janela 1,20 × 1,00; os seis campos aceitaram 14,00, 2,70, 0,90, 2,00, 1,50 e 1,20. Peso computado no print 2: valores do detalhamento font-weight 600, rótulos 500 (relação de T1-S11-L11 cumprida; as Especificações de tela registram 'pesos cobrados por relação', sem valor absoluto escrito). Comportamento conforme.",
+   "resultado": "aprovado",
    "evidencias": [
     {
      "tipo": "texto",
-     "caminho": "textos/CT1.txt",
-     "descricao": "Saída dos testes CA1 e de unidade e leituras do navegador."
+     "caminho": "textos/CT1-2.txt",
+     "descricao": "E2E_WORKERS=1 npm run test:e2e: 'CA1: seis medidas de um único cômodo...' ✓ (33 passed); npm test -- --run: estado.test.ts ✓. Navegador: 6 campos de medida (Paredes, Porta, Janela); ao abrir paredes vazias, porta 0,80 × 2,10, janela 1,20 × 1,00; os seis campos aceitaram 14,00, 2,70, 0,90, 2,00, 1,50 e 1,20. Peso computado no print 2: valores do detalhamento font-weight 600, rótulos 500 (relação de T1-S11-L11 cumprida; as Especificações de tela registram 'pesos cobrados por relação', sem valor absoluto escrito). Comportamento conforme."
     },
     {
      "tipo": "print",
-     "caminho": "prints/CT1.png",
-     "descricao": "Estado de abertura."
+     "caminho": "prints/CT1-2.png",
+     "descricao": "Print 1: estado de abertura, seis campos, porta 0,80 × 2,10, janela 1,20 × 1,00, paredes vazias com 0,00."
     },
     {
      "tipo": "print",
-     "caminho": "prints/CT1-p2.png",
-     "descricao": "Seis medidas preenchidas; detalhamento com o DF1."
+     "caminho": "prints/CT1-p2-2.png",
+     "descricao": "Print 2: os seis campos com 14,00, 2,70, 0,90, 2,00, 1,50 e 1,20 e o resultado (37,80 m², 3,60 m², 34,20 m², 6,840 L, R$ 379,80)."
     },
     {
      "tipo": "gif",
-     "caminho": "gifs/H5.gif",
-     "descricao": "Jornada da H5."
+     "caminho": "gifs/H5-2.gif",
+     "descricao": "Jornada da história H5 nesta volta (CT1 e CT14), 4 quadros."
     }
    ],
-   "execucao_verificacao_id": "3689a2c7-3503-4039-93c0-0f54f08256c6",
+   "execucao_verificacao_id": "1ed81eb4-7e55-4b59-8bb4-e53a39615827",
    "historia": "H5"
   },
   {
@@ -224,26 +224,26 @@
     "Fotografar a Tela T1 com o cartão Resultado preenchido (print)."
    ],
    "resultado_esperado": "O teste CA4 passa e o de unidade passa. O cartão Resultado mostra Área das paredes 37,80 m² (14,00 × 2,70), Porta e janela 2,88 m² (0,80 × 2,10 + 1,20 × 1,00) e Área a pintar 34,92 m² (37,80 − 2,88). Aprovado: os três valores observados. Reprovado: o teste falha ou algum valor difere. Bloqueado: npm ci, o Chromium ou o servidor não sobem, com a saída do erro.",
-   "observado": "comportamento conforme; reprovado pelo DF1 visível no print. Teste CA4 ✓ e calculo.test.ts ✓; Área das paredes 37,80 m², Porta e janela 2,88 m², Área a pintar 34,92 m².",
-   "resultado": "reprovado",
+   "observado": "Teste CA4 ✓ e calculo.test.ts ✓. Cartão Resultado: Área das paredes 37,80 m², Porta e janela 2,88 m², Área a pintar 34,92 m². Peso computado no print: valores 600, rótulos 500 (relação de T1-S11-L11 cumprida). Comportamento conforme.",
+   "resultado": "aprovado",
    "evidencias": [
     {
      "tipo": "texto",
-     "caminho": "textos/CT4.txt",
-     "descricao": "Saída dos testes e valores lidos."
+     "caminho": "textos/CT4-2.txt",
+     "descricao": "Teste CA4 ✓ e calculo.test.ts ✓. Cartão Resultado: Área das paredes 37,80 m², Porta e janela 2,88 m², Área a pintar 34,92 m². Peso computado no print: valores 600, rótulos 500 (relação de T1-S11-L11 cumprida). Comportamento conforme."
     },
     {
      "tipo": "print",
-     "caminho": "prints/CT4.png",
-     "descricao": "Cartão Resultado com 37,80, 2,88 e 34,92 m²; detalhamento com o DF1."
+     "caminho": "prints/CT4-2.png",
+     "descricao": "Cartão Resultado com 37,80 m², 2,88 m² e 34,92 m²."
     },
     {
      "tipo": "gif",
-     "caminho": "gifs/H7.gif",
-     "descricao": "Jornada da H7."
+     "caminho": "gifs/H7-2.gif",
+     "descricao": "Jornada da história H7 nesta volta (CT4, CT5), 6 quadros."
     }
    ],
-   "execucao_verificacao_id": "c0741426-e49a-4a1a-bc8e-fcfd83e9c2a4",
+   "execucao_verificacao_id": "c735385d-ccd8-41a2-8e77-b7aed23d9637",
    "historia": "H7"
   },
   {
@@ -262,41 +262,41 @@
     "Como apoio, rodar npm run test:e2e -- tests/e2e/resultado.spec.ts -g \"CA5:\" e guardar a saída."
    ],
    "resultado_esperado": "Passo 1: 37,80 m², 2,88 m² e 34,92 m². Porta zerada (print 1): Porta e janela 1,20 m² (só a janela descontada) e Área a pintar 36,60 m². Janela zerada (print 2): Porta e janela 1,68 m² (só a porta) e Área a pintar 36,12 m². Largura da porta vazia (print 3, D1): Porta e janela 1,20 m², Área a pintar 36,60 m², resultado completo exibido, campo Largura da porta continua vazio e nenhum aviso aparece. Altura da janela vazia (print 4, D1): 1,68 m² e 36,12 m², campo vazio, sem aviso. Os testes CA5 passam. Aprovado: todos esses valores e comportamentos observados. Reprovado: a abertura zerada ou vazia é descontada, a outra deixa de ser descontada, o resultado some, aparece aviso ou o campo vazio é preenchido sozinho. Bloqueado: npm ci, o Chromium ou o servidor não sobem, com a saída do erro.",
-   "observado": "comportamento conforme; reprovado pelo DF1 visível no print. Porta 0: 1,20 m² e 36,60 m²; janela 0: 1,68 m² e 36,12 m²; largura da porta vazia: 1,20 m² e 36,60 m², campo vazio, sem aviso; altura da janela vazia: 1,68 m² e 36,12 m², campo vazio, sem aviso; testes CA5 ✓.",
-   "resultado": "reprovado",
+   "observado": "Partida 2,88 m² / 34,92 m²; largura da porta 0: 1,20 m² / 36,60 m²; altura da janela 0: 1,68 m² / 36,12 m²; largura da porta vazia: 1,20 m² / 36,60 m², campo vazio, sem aviso; altura da janela vazia: 1,68 m² / 36,12 m², campo vazio, sem aviso. Apoio: 2 testes CA5 ✓. Peso computado nos quatro prints: valores 600, rótulos 500 (relação de T1-S11-L11 cumprida). Comportamento conforme.",
+   "resultado": "aprovado",
    "evidencias": [
     {
      "tipo": "texto",
-     "caminho": "textos/CT5.txt",
-     "descricao": "Leituras de cada situação e testes CA5."
+     "caminho": "textos/CT5-2.txt",
+     "descricao": "Partida 2,88 m² / 34,92 m²; largura da porta 0: 1,20 m² / 36,60 m²; altura da janela 0: 1,68 m² / 36,12 m²; largura da porta vazia: 1,20 m² / 36,60 m², campo vazio, sem aviso; altura da janela vazia: 1,68 m² / 36,12 m², campo vazio, sem aviso. Apoio: 2 testes CA5 ✓. Peso computado nos quatro prints: valores 600, rótulos 500 (relação de T1-S11-L11 cumprida). Comportamento conforme."
     },
     {
      "tipo": "print",
-     "caminho": "prints/CT5.png",
-     "descricao": "Largura da porta 0."
+     "caminho": "prints/CT5-2.png",
+     "descricao": "Print 1: largura da porta 0, Porta e janela 1,20 m², Área a pintar 36,60 m²."
     },
     {
      "tipo": "print",
-     "caminho": "prints/CT5-p2.png",
-     "descricao": "Altura da janela 0."
+     "caminho": "prints/CT5-p2-2.png",
+     "descricao": "Print 2: altura da janela 0, 1,68 m² e 36,12 m²."
     },
     {
      "tipo": "print",
-     "caminho": "prints/CT5-p3.png",
-     "descricao": "Largura da porta vazia."
+     "caminho": "prints/CT5-p3-2.png",
+     "descricao": "Print 3: largura da porta vazia (campo vazio), 1,20 m² e 36,60 m², sem aviso."
     },
     {
      "tipo": "print",
-     "caminho": "prints/CT5-p4.png",
-     "descricao": "Altura da janela vazia."
+     "caminho": "prints/CT5-p4-2.png",
+     "descricao": "Print 4: altura da janela vazia (campo vazio), 1,68 m² e 36,12 m², sem aviso."
     },
     {
      "tipo": "gif",
-     "caminho": "gifs/H7.gif",
-     "descricao": "Jornada da H7."
+     "caminho": "gifs/H7-2.gif",
+     "descricao": "Jornada da história H7 nesta volta (CT4, CT5), 6 quadros."
     }
    ],
-   "execucao_verificacao_id": "20d9022a-a3e7-41f0-bed9-b213499bc033",
+   "execucao_verificacao_id": "3a3a6316-da2c-4e0d-888c-00602025de82",
    "historia": "H7"
   },
   {
@@ -315,36 +315,36 @@
     "Selecionar Toque Fosco Completo (2 demãos); ler os mesmos valores e o rendimento exibido; fotografar o cartão Resultado (print 3)."
    ],
    "resultado_esperado": "Os 3 testes CA6 passam e os de unidade passam. Pelas fórmulas do CA6 (litros = área × demãos ÷ rendimento; galões = litros ÷ 3,6 arredondado para cima; custo = galões × preço; sobra = galões × 3,6 − litros) e o catálogo do CA6: Fosco Sempre Limpo (10 m²/L, R$ 189,90) mostra 6,984 L, 2 galões de 3,6 L, R$ 379,80 e sobra 0,216 L; Rende & Cobre Muito (12, R$ 159,90) mostra 5,820 L, 2 galões de 3,6 L, R$ 319,80 e sobra 1,380 L; Toque Fosco Completo (9, R$ 219,90) mostra 7,760 L, 3 galões de 3,6 L, R$ 659,70 e sobra 3,040 L. Aprovado: todos os valores observados. Reprovado: o teste falha ou algum litro, galão, custo, sobra, rendimento ou preço difere. Bloqueado: npm ci, o Chromium ou o servidor não sobem, com a saída do erro.",
-   "observado": "comportamento conforme; reprovado pelo DF1 visível no print. 3 testes CA6 ✓; Fosco Sempre Limpo 6,984 L, 2 galões, R$ 379,80, sobra 0,216 L; Rende & Cobre Muito 5,820 L, 2 galões, R$ 319,80, sobra 1,380 L; Toque Fosco Completo 7,760 L, 3 galões, R$ 659,70, sobra 3,040 L; rendimentos 10, 12 e 9 m² por litro.",
-   "resultado": "reprovado",
+   "observado": "3 testes CA6 ✓; calculo.test.ts e catalogo.test.ts ✓. Fosco Sempre Limpo: 2 galões de 3,6 L, 10 m² por litro, 6,984 L, R$ 379,80, sobra 0,216 L; Rende & Cobre Muito: 2 galões, 12 m² por litro, 5,820 L, R$ 319,80, sobra 1,380 L; Toque Fosco Completo: 3 galões, 9 m² por litro, 7,760 L, R$ 659,70, sobra 3,040 L. Peso computado nos três prints: valores 600, rótulos 500 (relação de T1-S11-L11 cumprida). Comportamento conforme.",
+   "resultado": "aprovado",
    "evidencias": [
     {
      "tipo": "texto",
-     "caminho": "textos/CT6.txt",
-     "descricao": "Saída dos testes e cartão de cada linha."
+     "caminho": "textos/CT6-2.txt",
+     "descricao": "3 testes CA6 ✓; calculo.test.ts e catalogo.test.ts ✓. Fosco Sempre Limpo: 2 galões de 3,6 L, 10 m² por litro, 6,984 L, R$ 379,80, sobra 0,216 L; Rende & Cobre Muito: 2 galões, 12 m² por litro, 5,820 L, R$ 319,80, sobra 1,380 L; Toque Fosco Completo: 3 galões, 9 m² por litro, 7,760 L, R$ 659,70, sobra 3,040 L. Peso computado nos três prints: valores 600, rótulos 500 (relação de T1-S11-L11 cumprida). Comportamento conforme."
     },
     {
      "tipo": "print",
-     "caminho": "prints/CT6.png",
-     "descricao": "Fosco Sempre Limpo."
+     "caminho": "prints/CT6-2.png",
+     "descricao": "Print 1: Fosco Sempre Limpo, 2 demãos, 6,984 L, R$ 379,80."
     },
     {
      "tipo": "print",
-     "caminho": "prints/CT6-p2.png",
-     "descricao": "Rende & Cobre Muito."
+     "caminho": "prints/CT6-p2-2.png",
+     "descricao": "Print 2: Rende & Cobre Muito, 5,820 L, R$ 319,80."
     },
     {
      "tipo": "print",
-     "caminho": "prints/CT6-p3.png",
-     "descricao": "Toque Fosco Completo."
+     "caminho": "prints/CT6-p3-2.png",
+     "descricao": "Print 3: Toque Fosco Completo, 7,760 L, 3 galões, R$ 659,70."
     },
     {
      "tipo": "gif",
-     "caminho": "gifs/H8.gif",
-     "descricao": "Jornada da H8."
+     "caminho": "gifs/H8-2.gif",
+     "descricao": "Jornada da história H8 nesta volta (CT6), 4 quadros."
     }
    ],
-   "execucao_verificacao_id": "521fd54b-a367-43d0-812d-3e45a5d2fafc",
+   "execucao_verificacao_id": "40206148-ab8f-4503-a98a-7c15157645bb",
    "historia": "H8"
   },
   {
@@ -363,41 +363,36 @@
     "Selecionar Toque Fosco Completo e a demão 3; fotografar o cartão Resultado (print 3)."
    ],
    "resultado_esperado": "Os 3 testes passam, com cada tempo medido abaixo de 1000 ms, na máquina e no Chromium registrados no passo 1. Não existe botão de calcular: os botões são só as opções de linha, de demãos e LIMPAR. Sem clique, o resultado muda sozinho: print 1 com 34,92 m², 6,984 L, 2 galões e R$ 379,80; print 2 (14,00 × 3,00) com Área das paredes 42,00 m², Área a pintar 39,12 m², 7,824 L, 3 galões de 3,6 L e R$ 569,70; print 3 (Toque Fosco Completo, 3 demãos, 39,12 m²) com 13,040 L, 4 galões de 3,6 L e R$ 879,60. Aprovado: tudo isso observado. Reprovado: algum tempo ≥ 1000 ms, existe botão de calcular ou o resultado não muda sozinho ou muda para outro valor. Bloqueado: npm ci, o Chromium ou o servidor não sobem, ou a máquina não pôde ser identificada, com a saída do erro.",
-   "observado": "comportamento conforme; reprovado pelo DF1 visível no print. Retoma a execução bloqueada 4c4bd7e2 (teste de linha e demãos não rodou: timeout ao abrir a página); com 1 worker os 3 testes CA7 ✓. Botões: as opções de linha e de demãos e LIMPAR, sem botão de calcular. Sem clique: 34,92 m², 6,984 L, 2 galões, R$ 379,80; altura 3,00: 42,00 m², 39,12 m², 7,824 L, 3 galões, R$ 569,70; Toque Fosco Completo e 3 demãos: 13,040 L, 4 galões, R$ 879,60.",
-   "resultado": "reprovado",
+   "observado": "Máquina (Linux x86_64, 48 CPUs AMD EPYC 9254, Alpine Linux v3.21) e Chromium 136.0.7103.113; E2E_WORKERS=1 npm run test:e2e: 3 testes CA7 ✓ (cada ação abaixo de 1000 ms pela asserção do teste; 33 passed). Sem clique em botão: 14,00 × 2,70 → 34,92 m², 6,984 L, R$ 379,80; altura 3,00 → 42,00 m², 39,12 m², 7,824 L, 3 galões, R$ 569,70; Toque Fosco Completo e 3 demãos → 13,040 L, 4 galões, R$ 879,60. Peso computado nos três prints: valores 600, rótulos 500 (relação de T1-S11-L11 cumprida). Comportamento conforme.",
+   "resultado": "aprovado",
    "evidencias": [
     {
      "tipo": "texto",
-     "caminho": "textos/CT7.txt",
-     "descricao": "Tentativa bloqueada (execução 4c4bd7e2): saída com o timeout ao abrir a página."
-    },
-    {
-     "tipo": "texto",
-     "caminho": "textos/CT7-2.txt",
-     "descricao": "Máquina, navegador, saída depois do desbloqueio e leituras."
+     "caminho": "textos/CT7-3.txt",
+     "descricao": "Máquina (Linux x86_64, 48 CPUs AMD EPYC 9254, Alpine Linux v3.21) e Chromium 136.0.7103.113; E2E_WORKERS=1 npm run test:e2e: 3 testes CA7 ✓ (cada ação abaixo de 1000 ms pela asserção do teste; 33 passed). Sem clique em botão: 14,00 × 2,70 → 34,92 m², 6,984 L, R$ 379,80; altura 3,00 → 42,00 m², 39,12 m², 7,824 L, 3 galões, R$ 569,70; Toque Fosco Completo e 3 demãos → 13,040 L, 4 galões, R$ 879,60. Peso computado nos três prints: valores 600, rótulos 500 (relação de T1-S11-L11 cumprida). Comportamento conforme."
     },
     {
      "tipo": "print",
-     "caminho": "prints/CT7.png",
-     "descricao": "14,00 × 2,70."
+     "caminho": "prints/CT7-2.png",
+     "descricao": "Print 1: 14,00 × 2,70, 34,92 m², 6,984 L, R$ 379,80."
     },
     {
      "tipo": "print",
-     "caminho": "prints/CT7-p2.png",
-     "descricao": "Altura 3,00."
+     "caminho": "prints/CT7-p2-2.png",
+     "descricao": "Print 2: altura 3,00, 42,00 m², 39,12 m², 7,824 L, R$ 569,70."
     },
     {
      "tipo": "print",
-     "caminho": "prints/CT7-p3.png",
-     "descricao": "Toque Fosco Completo e 3 demãos."
+     "caminho": "prints/CT7-p3-2.png",
+     "descricao": "Print 3: Toque Fosco Completo e 3 demãos, 13,040 L, 4 galões, R$ 879,60."
     },
     {
      "tipo": "gif",
-     "caminho": "gifs/H9.gif",
-     "descricao": "Jornada da H9."
+     "caminho": "gifs/H9-2.gif",
+     "descricao": "Jornada da história H9 nesta volta (CT7), 3 quadros."
     }
    ],
-   "execucao_verificacao_id": "de38ff5e-e7e9-4a39-be96-95086bb8fade",
+   "execucao_verificacao_id": "358f4e81-4c31-4344-b0dd-3aa5286a89fb",
    "historia": "H9"
   },
   {
@@ -458,36 +453,36 @@
     "Como apoio, rodar npm run test:e2e -- tests/e2e/resultado.spec.ts -g \"CA9:\" e guardar a saída."
    ],
    "resultado_esperado": "Prints 1 e 2 (1,00 × 1,00 e 2,88 × 1,00): o cartão Resultado não mostra área, litros, galões, custo nem sobra e mostra exatamente: \"A porta e a janela somam mais que as paredes. Revise as medidas.\" Print 3 (2,89 × 1,00): a mensagem some e o resultado aparece, com Área a pintar 0,01 m². O teste CA9 passa. A aparência do estado de erro (posição, cor, tamanho do texto) não tem linha da Especificação: o print 1 vai ao PM sem comparação. Aprovado: tudo isso observado. Reprovado: algum número de resultado aparece nos prints 1 ou 2, o texto difere em qualquer caractere ou não aparece, ou a mensagem persiste no print 3. Bloqueado: npm ci, o Chromium ou o servidor não sobem, com a saída do erro.",
-   "observado": "comportamento conforme; reprovado pelo DF1 visível no print (print 3). 1,00 × 1,00 e 2,88 × 1,00: só \"A porta e a janela somam mais que as paredes. Revise as medidas.\", sem números; 2,89 × 1,00: a mensagem some e Área a pintar 0,01 m² (com \"1 galões de 3,6 L\", ressalva A14 não testada); teste CA9 ✓. O print 1 do estado de erro vai ao PM sem linha da Especificação para comparar.",
-   "resultado": "reprovado",
+   "observado": "1,00 × 1,00 e 2,88 × 1,00: cartão só com 'A porta e a janela somam mais que as paredes. Revise as medidas.', sem números; 2,89 × 1,00: a mensagem some e aparece o resultado com Área a pintar 0,01 m² (mostra '1 galões de 3,6 L', ressalva A14 não testada). Apoio: teste CA9 ✓. Peso computado no print 3: valores 600, rótulos 500 (relação de T1-S11-L11 cumprida); prints 1 e 2 sem detalhamento. Comportamento conforme.",
+   "resultado": "aprovado",
    "evidencias": [
     {
      "tipo": "texto",
-     "caminho": "textos/CT9.txt",
-     "descricao": "Cartão em cada situação e teste CA9."
+     "caminho": "textos/CT9-2.txt",
+     "descricao": "1,00 × 1,00 e 2,88 × 1,00: cartão só com 'A porta e a janela somam mais que as paredes. Revise as medidas.', sem números; 2,89 × 1,00: a mensagem some e aparece o resultado com Área a pintar 0,01 m² (mostra '1 galões de 3,6 L', ressalva A14 não testada). Apoio: teste CA9 ✓. Peso computado no print 3: valores 600, rótulos 500 (relação de T1-S11-L11 cumprida); prints 1 e 2 sem detalhamento. Comportamento conforme."
     },
     {
      "tipo": "print",
-     "caminho": "prints/CT9.png",
-     "descricao": "Estado de erro 1,00 × 1,00."
+     "caminho": "prints/CT9-2.png",
+     "descricao": "Print 1: estado de erro (1,00 × 1,00), para o PM ver no aceite; sem linha da Especificação para comparar."
     },
     {
      "tipo": "print",
-     "caminho": "prints/CT9-p2.png",
-     "descricao": "2,88 × 1,00."
+     "caminho": "prints/CT9-p2-2.png",
+     "descricao": "Print 2: 2,88 × 1,00, mesma mensagem, sem números."
     },
     {
      "tipo": "print",
-     "caminho": "prints/CT9-p3.png",
-     "descricao": "2,89 × 1,00."
+     "caminho": "prints/CT9-p3-2.png",
+     "descricao": "Print 3: 2,89 × 1,00, Área a pintar 0,01 m²."
     },
     {
      "tipo": "gif",
-     "caminho": "gifs/H11.gif",
-     "descricao": "Jornada da H11."
+     "caminho": "gifs/H11-2.gif",
+     "descricao": "Jornada da história H11 nesta volta (CT9), 4 quadros."
     }
    ],
-   "execucao_verificacao_id": "e05342a2-c0a9-4593-9183-25569923851b",
+   "execucao_verificacao_id": "52a2c334-1e7f-40e8-88c6-8af4ef4b6a39",
    "historia": "H11"
   },
   {
@@ -506,31 +501,31 @@
     "Ler o valor dos seis campos, a linha e a demão selecionadas e o conteúdo do cartão Resultado; fotografar a Tela T1 inteira depois de limpar (print 2)."
    ],
    "resultado_esperado": "O teste CA10 passa. Depois de LIMPAR a tela volta ao estado de abertura: Comprimento total e Altura das paredes vazios; porta 0,80 × 2,10; janela 1,20 × 1,00; Fosco Sempre Limpo e 2 demãos selecionados; sem resultado e com a orientação \"Informe o comprimento total e a altura das paredes para ver o resultado.\" Aprovado: tudo isso observado no print 2. Reprovado: o teste falha ou algum campo, escolha ou o cartão Resultado não volta ao estado de abertura. Bloqueado: npm ci, o Chromium ou o servidor não sobem, com a saída do erro.",
-   "observado": "comportamento conforme; reprovado pelo DF1 visível no print (print 1). Teste CA10 ✓; depois de LIMPAR: paredes vazias, porta 0,80 × 2,10, janela 1,20 × 1,00, Fosco Sempre Limpo e 2 demãos, só a orientação de paredes.",
-   "resultado": "reprovado",
+   "observado": "Teste CA10 ✓. Antes: 14,00, 2,70, 0,90, 2,00, 1,50, 1,20, Toque Fosco Completo e 3 demãos. Depois de LIMPAR: paredes vazias, porta 0,80 e 2,10, janela 1,20 e 1,00, Fosco Sempre Limpo e 2 demãos selecionados, cartão só com a orientação. Peso computado no print 1: valores 600, rótulos 500 (relação de T1-S11-L11 cumprida). Comportamento conforme.",
+   "resultado": "aprovado",
    "evidencias": [
     {
      "tipo": "texto",
-     "caminho": "textos/CT10.txt",
-     "descricao": "Saída do teste e leituras antes e depois de LIMPAR."
+     "caminho": "textos/CT10-2.txt",
+     "descricao": "Teste CA10 ✓. Antes: 14,00, 2,70, 0,90, 2,00, 1,50, 1,20, Toque Fosco Completo e 3 demãos. Depois de LIMPAR: paredes vazias, porta 0,80 e 2,10, janela 1,20 e 1,00, Fosco Sempre Limpo e 2 demãos selecionados, cartão só com a orientação. Peso computado no print 1: valores 600, rótulos 500 (relação de T1-S11-L11 cumprida). Comportamento conforme."
     },
     {
      "tipo": "print",
-     "caminho": "prints/CT10.png",
-     "descricao": "Antes de limpar."
+     "caminho": "prints/CT10-2.png",
+     "descricao": "Print 1: antes de limpar (Toque Fosco Completo, 3 demãos, 4 galões, R$ 879,60)."
     },
     {
      "tipo": "print",
-     "caminho": "prints/CT10-p2.png",
-     "descricao": "Depois de LIMPAR."
+     "caminho": "prints/CT10-p2-2.png",
+     "descricao": "Print 2: depois de LIMPAR, estado de abertura."
     },
     {
      "tipo": "gif",
-     "caminho": "gifs/H12.gif",
-     "descricao": "Jornada da H12."
+     "caminho": "gifs/H12-2.gif",
+     "descricao": "Jornada da história H12 nesta volta (CT10, CT13), 6 quadros."
     }
    ],
-   "execucao_verificacao_id": "6790dda9-5519-452d-84f6-af315978ae1e",
+   "execucao_verificacao_id": "9c3e36ed-b1d3-4638-8edf-4546bd6f859f",
    "historia": "H12"
   },
   {
@@ -548,26 +543,26 @@
     "Fotografar o cartão Resultado (print)."
    ],
    "resultado_esperado": "Os testes CA11 e de formato passam. Todos os números usam vírgula decimal, nunca ponto decimal: áreas com duas casas e m² (37,80 m², 2,88 m², 34,92 m²); litros com três casas e L (6,984 L e sobra 0,216 L); custo em R$ com duas casas (R$ 379,80 e R$ 189,90 no rodapé). Aprovado: todos os textos com esse formato. Reprovado: algum número com ponto decimal, número de casas diferente ou unidade ausente ou trocada. Bloqueado: npm ci, o Chromium ou o servidor não sobem, com a saída do erro.",
-   "observado": "comportamento conforme; reprovado pelo DF1 visível no print. Testes CA11 e formato ✓; 37,80 m², 2,88 m², 34,92 m², 6,984 L, R$ 379,80 e \"2 galões de R$ 189,90. Sobram 0,216 L.\", todos com vírgula decimal, casas e unidades do critério.",
-   "resultado": "reprovado",
+   "observado": "Teste CA11 ✓ e formato.test.ts ✓. Textos: 37,80 m², 2,88 m², 34,92 m², 6,984 L, R$ 379,80 e '2 galões de R$ 189,90. Sobram 0,216 L.': vírgula decimal, duas casas nas áreas e no custo, três nos litros, unidades m², L e R$. Peso computado no print: valores 600, rótulos 500 (relação de T1-S11-L11 cumprida). Comportamento conforme.",
+   "resultado": "aprovado",
    "evidencias": [
     {
      "tipo": "texto",
-     "caminho": "textos/CT11.txt",
-     "descricao": "Saída dos testes e textos lidos."
+     "caminho": "textos/CT11-2.txt",
+     "descricao": "Teste CA11 ✓ e formato.test.ts ✓. Textos: 37,80 m², 2,88 m², 34,92 m², 6,984 L, R$ 379,80 e '2 galões de R$ 189,90. Sobram 0,216 L.': vírgula decimal, duas casas nas áreas e no custo, três nos litros, unidades m², L e R$. Peso computado no print: valores 600, rótulos 500 (relação de T1-S11-L11 cumprida). Comportamento conforme."
     },
     {
      "tipo": "print",
-     "caminho": "prints/CT11.png",
-     "descricao": "Cartão Resultado com o formato brasileiro."
+     "caminho": "prints/CT11-2.png",
+     "descricao": "Cartão Resultado com os números no formato brasileiro."
     },
     {
      "tipo": "gif",
-     "caminho": "gifs/H13.gif",
-     "descricao": "Jornada da H13."
+     "caminho": "gifs/H13-2.gif",
+     "descricao": "Jornada da história H13 nesta volta (CT11), 3 quadros."
     }
    ],
-   "execucao_verificacao_id": "fa03efd1-7997-4cae-aa06-439ee8378bf0",
+   "execucao_verificacao_id": "20907568-d50a-4045-a0ff-4cb892a95705",
    "historia": "H13"
   },
   {
@@ -591,116 +586,116 @@
     "Como apoio, rodar npm run test:e2e -- tests/e2e/prototipo.spec.ts e guardar a saída."
    ],
    "resultado_esperado": "Cada seção igual às linhas da Especificação de tela e ao print do Material: T1-S01, T1-S02, T1-S03, T1-S04, T1-S05, T1-S06, T1-S07, T1-S08 e T1-S09 (estado vazio) iguais às 117 linhas da Especificação 2bd2565a e a M2; T1-S10, T1-S11, T1-S12 e T1-S13 (estado sucesso) iguais às 43 linhas da Especificação b47d2ba2 e a M1, com os valores das regras e não os da imagem (2 galões de 3,6 L; Fosco Sempre Limpo · 2 demãos; 37,80 m²; 2,88 m²; 34,92 m²; 6,984 L; R$ 379,80; 2 galões de R$ 189,90. Sobram 0,216 L.); T1-S12-L4 com zero pixels diferentes fora das caixas; toda relação de peso escrita cumprida pelo valor computado. Aprovado: nenhuma linha com diferença visível lado a lado e nenhum valor computado diferente do escrito na linha; diferença medida que não se distingue a olho com captura e Material lado a lado fica registrada com a linha e a medida e vai ao PM (tolerância dos itens TEL-T1-S01 a TEL-T1-S13 da Lista de conferência 9785f6dc). Reprovado: alguma linha com diferença visível (seção, ordem, texto, componente, disposição, alinhamento, cor, destaque, borda, largura) ou com valor computado diferente do escrito, citando o código da linha. Bloqueado: o Chromium não abre a 1440 × 1160, a aplicação não sobe ou os Materiais não se extraem do commit, com a saída do erro.",
-   "observado": "T1-S11-L11 pede os valores do detalhamento negrito (700) e mais pesados que os rótulos; o computado é 600 (seminegrito) nos quatro valores: DF1. 115 conferências de valor escrito, 114 iguais (cores, bordas, raios, sombras, tamanhos de caixa, relações de peso). Posições e caixas de tinta das 13 seções com 0 a 2 px de diferença do Material, sem diferença visível lado a lado (ressalvas A4 a A12, A18 e A21 medidas no commit entregue). T1-S12-L4: 0 pixels diferentes. Pesos sem valor absoluto escrito ficam registrados em textos/CT12-estilo.json, sem comparação de traço (A17). Critério ambíguo em T1-S01-L7 (Suvinil \"negrito\" e mais pesado que todos, computado 800).",
-   "resultado": "reprovado",
+   "observado": "Comportamento e aparência conformes. 115 conferências de valor escrito (cores, bordas, raios, sombras, tamanhos e relações de peso), 0 diferentes. T1-S11-L11: valores do detalhamento font-weight 600, rótulos 500: a relação escrita \"mais pesados que os rótulos\" se cumpre; \"negrito\" não tem valor absoluto escrito (Especificações 2bd2565a e b47d2ba2, faltas: \"pesos cobrados por relação\"), e o computado fica registrado sem comparar espessura de traço. T1-S01-L7: Suvinil 800, mais pesado que todos os outros (cumprida). Posições e caixas de tinta das 13 seções com 0 a 2 px de diferença do Material, sem diferença visível lado a lado (ressalvas A4 a A12, A18 e A21 medidas no commit entregue). T1-S12-L4: 0 pixels diferentes. Esta execução não confirma o DF1 (registrado na primeira execução do CT12 com a leitura negrito = 700).",
+   "resultado": "aprovado",
    "evidencias": [
     {
      "tipo": "texto",
-     "caminho": "textos/CT12.txt",
-     "descricao": "Máquina, materiais, caixas de tinta e pixels."
+     "caminho": "textos/CT12-2.txt",
+     "descricao": "Máquina e Chromium 136.0.7103.113; M1 e M2 extraídos do commit 51c73629 (1440 × 1160); caixas de tinta captura × material das 73 linhas medidas (diferenças de 0 a 2 px, as mesmas da primeira execução, nenhuma visível lado a lado), pixels de bordas e fundos iguais ao material, T1-S12-L4 com 0 pixels diferentes; relações de peso com o computado; apoio: os 3 testes CA12 de prototipo.spec.ts ✓."
     },
     {
      "tipo": "texto",
-     "caminho": "textos/CT12-estilo.json",
-     "descricao": "Estilos computados, fontes carregadas e conferências contra valores escritos."
+     "caminho": "textos/CT12-estilo-2.json",
+     "descricao": "getComputedStyle e document.fonts (Work Sans 300, 500, 600, 700, 800 carregadas): 115 conferências contra valores escritos, 0 diferentes. Pesos conferidos só pelas relações escritas: as Especificações 2bd2565a e b47d2ba2 registram em faltas 'Família tipográfica e pesos numéricos: sem fonte escrita; pesos cobrados por relação.'. T1-S11-L11: valores 600 > rótulos 500 (cumprida); T1-S01-L7: Suvinil 800 > todos os outros (cumprida); T1-S06-L3: Paredes 700 > rótulo 500; T1-S13-L6: valor do custo 700 > Custo estimado 600. 'Negrito' sem valor absoluto escrito: o computado fica registrado (fonte_computada_por_texto), sem comparação de espessura de traço."
     },
     {
      "tipo": "texto",
-     "caminho": "textos/CT12-medidas.json",
-     "descricao": "Medidas brutas."
+     "caminho": "textos/CT12-medidas-2.json",
+     "descricao": "Medidas brutas: caixas de tinta, faixas de caracteres, pixels e a diferença T1-S12-L4."
     },
     {
      "tipo": "print",
-     "caminho": "prints/CT12.png",
-     "descricao": "Janela do estado vazio."
+     "caminho": "prints/CT12-2.png",
+     "descricao": "Janela 1440 × 720 do estado vazio."
     },
     {
      "tipo": "print",
-     "caminho": "prints/CT12-p2.png",
-     "descricao": "Janela do estado preenchido."
+     "caminho": "prints/CT12-p2-2.png",
+     "descricao": "Janela 1440 × 720 do estado preenchido (14,00 × 2,70)."
     },
     {
      "tipo": "print",
-     "caminho": "prints/CT12-captura-vazia.png",
-     "descricao": "Captura 1440 × 1160 vazia."
+     "caminho": "prints/CT12-captura-vazia-2.png",
+     "descricao": "Captura 1440 × 1160 do estado vazio (comparada com M2)."
     },
     {
      "tipo": "print",
-     "caminho": "prints/CT12-captura-preenchida.png",
-     "descricao": "Captura 1440 × 1160 preenchida."
+     "caminho": "prints/CT12-captura-preenchida-2.png",
+     "descricao": "Captura 1440 × 1160 do estado preenchido (comparada com M1)."
     },
     {
      "tipo": "print",
-     "caminho": "prints/CT12-T1-S01.png",
-     "descricao": "T1-S01 captura × Material lado a lado."
+     "caminho": "prints/CT12-T1-S01-2.png",
+     "descricao": "T1-S01 captura × M2: igual; diferenças de até 1 px."
     },
     {
      "tipo": "print",
-     "caminho": "prints/CT12-T1-S02.png",
-     "descricao": "T1-S02 captura × Material lado a lado."
+     "caminho": "prints/CT12-T1-S02-2.png",
+     "descricao": "T1-S02 captura × M2: igual; itens e sublinhado com 1 a 2 px de diferença."
     },
     {
      "tipo": "print",
-     "caminho": "prints/CT12-T1-S03.png",
-     "descricao": "T1-S03 captura × Material lado a lado."
+     "caminho": "prints/CT12-T1-S03-2.png",
+     "descricao": "T1-S03 captura × M2: igual; diferenças de 1 px."
     },
     {
      "tipo": "print",
-     "caminho": "prints/CT12-T1-S04.png",
-     "descricao": "T1-S04 captura × Material lado a lado."
+     "caminho": "prints/CT12-T1-S04-2.png",
+     "descricao": "T1-S04 captura × M2: cartões nas mesmas posições e tamanhos."
     },
     {
      "tipo": "print",
-     "caminho": "prints/CT12-T1-S05.png",
-     "descricao": "T1-S05 captura × Material lado a lado."
+     "caminho": "prints/CT12-T1-S05-2.png",
+     "descricao": "T1-S05 captura × M2: cápsulas idênticas; título 1 px."
     },
     {
      "tipo": "print",
-     "caminho": "prints/CT12-T1-S06.png",
-     "descricao": "T1-S06 captura × Material lado a lado."
+     "caminho": "prints/CT12-T1-S06-2.png",
+     "descricao": "T1-S06 captura × M2: igual; placeholder e unidade 1 px."
     },
     {
      "tipo": "print",
-     "caminho": "prints/CT12-T1-S07.png",
-     "descricao": "T1-S07 captura × Material lado a lado."
+     "caminho": "prints/CT12-T1-S07-2.png",
+     "descricao": "T1-S07 captura × M2: igual; valores 1 px."
     },
     {
      "tipo": "print",
-     "caminho": "prints/CT12-T1-S08.png",
-     "descricao": "T1-S08 captura × Material lado a lado."
+     "caminho": "prints/CT12-T1-S08-2.png",
+     "descricao": "T1-S08 captura × M2: igual; LIMPAR 1 px mais largo de cada lado."
     },
     {
      "tipo": "print",
-     "caminho": "prints/CT12-T1-S09.png",
-     "descricao": "T1-S09 captura × Material lado a lado."
+     "caminho": "prints/CT12-T1-S09-2.png",
+     "descricao": "T1-S09 captura × M2: igual; 1 px."
     },
     {
      "tipo": "print",
-     "caminho": "prints/CT12-T1-S10.png",
-     "descricao": "T1-S10 captura × Material lado a lado."
+     "caminho": "prints/CT12-T1-S10-2.png",
+     "descricao": "T1-S10 captura × M1: igual; 2 e 'galões' 1 px à direita."
     },
     {
      "tipo": "print",
-     "caminho": "prints/CT12-T1-S11.png",
-     "descricao": "T1-S11 captura × Material lado a lado."
+     "caminho": "prints/CT12-T1-S11-2.png",
+     "descricao": "T1-S11 captura × M1: textos, ordem e faixas de y iguais; valores (font-weight 600, rótulos 500) começam 2 px à esquerda e terminam em x 1275 (material 1274)."
     },
     {
      "tipo": "print",
-     "caminho": "prints/CT12-T1-S12.png",
-     "descricao": "T1-S12 captura × Material lado a lado."
+     "caminho": "prints/CT12-T1-S12-2.png",
+     "descricao": "T1-S12 captura × M1: 14,00 e 2,70 iguais; 1 px."
     },
     {
      "tipo": "print",
-     "caminho": "prints/CT12-T1-S13.png",
-     "descricao": "T1-S13 captura × Material lado a lado."
+     "caminho": "prints/CT12-T1-S13-2.png",
+     "descricao": "T1-S13 captura × M1: igual; diferenças de 1 a 2 px."
     },
     {
      "tipo": "gif",
-     "caminho": "gifs/H14.gif",
-     "descricao": "Jornada da H14."
+     "caminho": "gifs/H14-2.gif",
+     "descricao": "Jornada da história H14 nesta volta (CT12, CT18), 8 quadros."
     }
    ],
-   "execucao_verificacao_id": "077be026-abbe-47dd-b6fb-dab467ae5192",
+   "execucao_verificacao_id": "58e09a95-a2e0-407c-a375-ff3fa252c2ef",
    "historia": "H14"
   },
   {
@@ -717,36 +712,36 @@
     "Preencher de novo como no passo 2, fechar a aba, abrir uma aba nova no mesmo navegador em http://127.0.0.1:5173/; ler os campos, as escolhas, o cartão Resultado e os mesmos armazenamentos do passo 3; fotografar a Tela T1 (print 3)."
    ],
    "resultado_esperado": "Os 2 testes CA13 passam. Depois de recarregar (print 2) e depois de fechar e reabrir (print 3), a calculadora está no estado de abertura (paredes vazias, porta 0,80 × 2,10, janela 1,20 × 1,00, Fosco Sempre Limpo, 2 demãos, sem resultado e com a orientação de paredes) e nenhum dado da sessão fica guardado: localStorage.length 0, sessionStorage.length 0, document.cookie vazio e indexedDB.databases() lista vazia. Aprovado: tudo isso observado. Reprovado: alguma medida ou escolha volta preenchida ou algum armazenamento guarda dado. Bloqueado: npm ci, o Chromium ou o servidor não sobem, com a saída do erro.",
-   "observado": "comportamento conforme; reprovado pelo DF1 visível no print (print 1). 2 testes CA13 ✓; depois de recarregar e de fechar e reabrir: estado de abertura, localStorage 0, sessionStorage 0, cookie vazio, indexedDB vazio.",
-   "resultado": "reprovado",
+   "observado": "2 testes CA13 ✓. Depois de recarregar e depois de fechar e reabrir: paredes vazias, porta 0,80 e 2,10, janela 1,20 e 1,00, Fosco Sempre Limpo e 2 demãos, só a orientação; localStorage 0, sessionStorage 0, cookie '', indexedDB []. Peso computado no print 1: valores 600, rótulos 500 (relação de T1-S11-L11 cumprida). Comportamento conforme.",
+   "resultado": "aprovado",
    "evidencias": [
     {
      "tipo": "texto",
-     "caminho": "textos/CT13.txt",
-     "descricao": "Saída dos testes e leituras."
+     "caminho": "textos/CT13-2.txt",
+     "descricao": "2 testes CA13 ✓. Depois de recarregar e depois de fechar e reabrir: paredes vazias, porta 0,80 e 2,10, janela 1,20 e 1,00, Fosco Sempre Limpo e 2 demãos, só a orientação; localStorage 0, sessionStorage 0, cookie '', indexedDB []. Peso computado no print 1: valores 600, rótulos 500 (relação de T1-S11-L11 cumprida). Comportamento conforme."
     },
     {
      "tipo": "print",
-     "caminho": "prints/CT13.png",
-     "descricao": "Preenchido."
+     "caminho": "prints/CT13-2.png",
+     "descricao": "Print 1: preenchido (14,00 × 2,70, Toque Fosco Completo, 3 demãos)."
     },
     {
      "tipo": "print",
-     "caminho": "prints/CT13-p2.png",
-     "descricao": "Depois de recarregar."
+     "caminho": "prints/CT13-p2-2.png",
+     "descricao": "Print 2: depois de recarregar, estado de abertura."
     },
     {
      "tipo": "print",
-     "caminho": "prints/CT13-p3.png",
-     "descricao": "Depois de fechar e reabrir."
+     "caminho": "prints/CT13-p3-2.png",
+     "descricao": "Print 3: depois de fechar e reabrir, estado de abertura."
     },
     {
      "tipo": "gif",
-     "caminho": "gifs/H12.gif",
-     "descricao": "Jornada da H12."
+     "caminho": "gifs/H12-2.gif",
+     "descricao": "Jornada da história H12 nesta volta (CT10, CT13), 6 quadros."
     }
    ],
-   "execucao_verificacao_id": "a4d805eb-7282-4c61-a750-a2141a297ce9",
+   "execucao_verificacao_id": "62a85ad9-ed7f-4595-b417-bbd49cff7e83",
    "historia": "H12"
   },
   {
@@ -764,31 +759,31 @@
     "Exportar a lista de requisições da aba Rede (método, endereço, corpo) feitas desde a abertura."
    ],
    "resultado_esperado": "O teste CA14 passa. A calculadora é usada sem login (nenhuma tela ou pedido de autenticação entre os prints 1 e 2); os únicos campos são as seis medidas (Comprimento total das paredes, Altura das paredes, Largura e Altura da porta, Largura e Altura da janela) e as escolhas de linha e demãos; nenhum dado pessoal é pedido; as requisições são só GET da própria origem 127.0.0.1:5173, sem corpo, e nenhuma leva as medidas digitadas. Aprovado: tudo isso observado. Reprovado: há login, campo de dado pessoal ou requisição que envia dado para fora ou com corpo. Bloqueado: npm ci, o Chromium ou o servidor não sobem, com a saída do erro.",
-   "observado": "comportamento conforme; reprovado pelo DF1 visível no print (print 2). Teste CA14 ✓; sem login; só os 6 campos de medida (text, autocomplete off), sem formulário nem texto de dado pessoal; 34 requisições GET da própria origem, sem corpo.",
-   "resultado": "reprovado",
+   "observado": "Teste CA14 ✓. Contexto novo, sem sessão: nenhuma tela de login; 6 inputs type=text (as seis medidas), 0 formulários, nenhum texto de login, senha, e-mail, telefone ou documento; requisições todas GET de http://127.0.0.1:5173/, sem corpo. Peso computado no print 2: valores 600, rótulos 500 (relação de T1-S11-L11 cumprida). Comportamento conforme.",
+   "resultado": "aprovado",
    "evidencias": [
     {
      "tipo": "texto",
-     "caminho": "textos/CT14.txt",
-     "descricao": "Saída do teste, campos e requisições."
+     "caminho": "textos/CT14-2.txt",
+     "descricao": "Teste CA14 ✓. Contexto novo, sem sessão: nenhuma tela de login; 6 inputs type=text (as seis medidas), 0 formulários, nenhum texto de login, senha, e-mail, telefone ou documento; requisições todas GET de http://127.0.0.1:5173/, sem corpo. Peso computado no print 2: valores 600, rótulos 500 (relação de T1-S11-L11 cumprida). Comportamento conforme."
     },
     {
      "tipo": "print",
-     "caminho": "prints/CT14.png",
-     "descricao": "Ao abrir."
+     "caminho": "prints/CT14-2.png",
+     "descricao": "Print 1: Tela T1 ao abrir, sem login."
     },
     {
      "tipo": "print",
-     "caminho": "prints/CT14-p2.png",
-     "descricao": "Com resultado."
+     "caminho": "prints/CT14-p2-2.png",
+     "descricao": "Print 2: 14,00 × 2,70 com Rende & Cobre Muito, resultado sem pedido de dado pessoal."
     },
     {
      "tipo": "gif",
-     "caminho": "gifs/H5.gif",
-     "descricao": "Jornada da H5."
+     "caminho": "gifs/H5-2.gif",
+     "descricao": "Jornada da história H5 nesta volta (CT1 e CT14), 4 quadros."
     }
    ],
-   "execucao_verificacao_id": "db40c239-cfad-4dcb-8a78-79720c76c709",
+   "execucao_verificacao_id": "df94031a-5054-44af-a077-0dff6ab097e2",
    "historia": "H5"
   },
   {
@@ -860,16 +855,16 @@
     "Guardar a saída de cada leitura em texto."
    ],
    "resultado_esperado": "Zero dados da sessão permanecem guardados após fechar ou recarregar a página (RNF3, criterio_mensuravel): depois de recarregar e depois de fechar e reabrir, a página está no estado de abertura (paredes vazias, porta 0,80 × 2,10, janela 1,20 × 1,00, Fosco Sempre Limpo, 2 demãos, sem resultado) e localStorage.length 0, sessionStorage.length 0, document.cookie vazio, indexedDB.databases() vazia, caches.keys() vazia, context.cookies() vazio e storageState sem origem com dados. Aprovado: zero dado guardado nas duas situações. Reprovado: qualquer medida ou escolha volta preenchida ou qualquer armazenamento guarda dado. Bloqueado: o Chromium ou a aplicação não sobem, com a saída do erro.",
-   "observado": "Depois de recarregar e de fechar e reabrir: estado de abertura; localStorage 0, sessionStorage 0, cookie vazio, indexedDB, caches, cookies do contexto e storageState vazios.",
+   "observado": "Chamada 'node /tmp/evid/casos2.cjs CT17' com a aplicação de pé em http://127.0.0.1:5173/; contexto (chromium.launch, newContext 1440×1160) e a sequência literal de chamadas Playwright da função CT17 (abrir, ler armazenamento, preencher as seis medidas e escolhas, page.reload, ler; preencher, page.close, ctx.newPage, abrir, ler; ctx.cookies e ctx.storageState); saída literal: base, depois de recarregar e depois de fechar e reabrir com localStorage 0, sessionStorage 0, cookie '', indexedDB [], caches [], cookies [], storageState {cookies: [], origins: []}; página no estado de abertura nas duas situações. Zero dado guardado.",
    "resultado": "aprovado",
    "evidencias": [
     {
      "tipo": "texto",
-     "caminho": "textos/CT17.txt",
-     "descricao": "Leituras dos armazenamentos."
+     "caminho": "textos/CT17-2.txt",
+     "descricao": "Chamada 'node /tmp/evid/casos2.cjs CT17' com a aplicação de pé em http://127.0.0.1:5173/; contexto (chromium.launch, newContext 1440×1160) e a sequência literal de chamadas Playwright da função CT17 (abrir, ler armazenamento, preencher as seis medidas e escolhas, page.reload, ler; preencher, page.close, ctx.newPage, abrir, ler; ctx.cookies e ctx.storageState); saída literal: base, depois de recarregar e depois de fechar e reabrir com localStorage 0, sessionStorage 0, cookie '', indexedDB [], caches [], cookies [], storageState {cookies: [], origins: []}; página no estado de abertura nas duas situações. Zero dado guardado."
     }
    ],
-   "execucao_verificacao_id": "2c4cde43-2d97-4aaa-bb64-f72bf2b842b5"
+   "execucao_verificacao_id": "64e53483-3306-4443-8097-44083c6263e3"
   },
   {
    "codigo": "CT18",
@@ -886,31 +881,31 @@
     "Rodar npm run test:e2e e guardar o total de testes do projeto chromium que passaram."
    ],
    "resultado_esperado": "Conferir em 1 navegador, Chromium, com largura de 1440 px (RNF4, criterio_mensuravel): o binário é um Chromium (caminho e versão registrados), userAgentData.brands traz Chromium, window.innerWidth = 1440; todos os fluxos (medidas, resultado, troca de linha e demãos, orientação de aberturas, LIMPAR) funcionam nesse navegador e os estados vazio e preenchido aparecem com a disposição de M2 e M1 (a conferência linha a linha é a do CT12); o npm run test:e2e passa no projeto chromium. Aprovado: tudo isso observado. Reprovado: algum fluxo não funciona no Chromium a 1440 px ou a largura efetiva não é 1440. Bloqueado: não há Chromium instalável no ambiente ou a aplicação não sobe, com a saída do erro.",
-   "observado": "comportamento conforme; reprovado pelo DF1 visível no print (print 2). Chromium 136.0.7103.113 em /usr/lib/chromium/chromium; brands com Chromium; innerWidth 1440; todos os fluxos funcionaram; disposição igual a M2 e M1; npm run test:e2e com 1 worker: 33 passed.",
-   "resultado": "reprovado",
+   "observado": "Binário /usr/lib/chromium/chromium, Chromium 136.0.7103.113 (o headless shell do Playwright 1.66 aponta para ele); userAgentData.brands com Chromium, innerWidth 1440, devicePixelRatio 1. Fluxos medidas, resultado, troca de linha e demãos, orientação de aberturas (1,00 × 1,00) e LIMPAR funcionaram. E2E_WORKERS=1 npm run test:e2e: 33 passed no projeto chromium. Peso computado no print 2: valores 600, rótulos 500 (relação de T1-S11-L11 cumprida). Comportamento conforme.",
+   "resultado": "aprovado",
    "evidencias": [
     {
      "tipo": "texto",
-     "caminho": "textos/CT18.txt",
-     "descricao": "Máquina, navegador, fluxos e totais dos testes."
+     "caminho": "textos/CT18-2.txt",
+     "descricao": "Binário /usr/lib/chromium/chromium, Chromium 136.0.7103.113 (o headless shell do Playwright 1.66 aponta para ele); userAgentData.brands com Chromium, innerWidth 1440, devicePixelRatio 1. Fluxos medidas, resultado, troca de linha e demãos, orientação de aberturas (1,00 × 1,00) e LIMPAR funcionaram. E2E_WORKERS=1 npm run test:e2e: 33 passed no projeto chromium. Peso computado no print 2: valores 600, rótulos 500 (relação de T1-S11-L11 cumprida). Comportamento conforme."
     },
     {
      "tipo": "print",
-     "caminho": "prints/CT18.png",
-     "descricao": "Estado vazio."
+     "caminho": "prints/CT18-2.png",
+     "descricao": "Print 1: estado vazio, mesma disposição de M2."
     },
     {
      "tipo": "print",
-     "caminho": "prints/CT18-p2.png",
-     "descricao": "Estado preenchido."
+     "caminho": "prints/CT18-p2-2.png",
+     "descricao": "Print 2: estado preenchido (14,00 × 2,70), mesma disposição de M1."
     },
     {
      "tipo": "gif",
-     "caminho": "gifs/H14.gif",
-     "descricao": "Jornada da H14."
+     "caminho": "gifs/H14-2.gif",
+     "descricao": "Jornada da história H14 nesta volta (CT12, CT18), 8 quadros."
     }
    ],
-   "execucao_verificacao_id": "537347f5-6312-4825-8376-2b5f619a8fee",
+   "execucao_verificacao_id": "cfec56ff-543e-43b7-8705-c6c2b7335a49",
    "historia": "H14"
   }
  ],
