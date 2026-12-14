@@ -71,10 +71,14 @@ input {
 
 .marca-nome {
   margin-left: 8px;
-  font-size: 28px;
-  line-height: 36px;
+  /* T1-S01-L6: maiúscula de 20 px (S de y 22 a 41); L9: de x 166 a 256. */
+  font-size: 28.5px;
+  line-height: 35px;
+  letter-spacing: -1px;
   font-weight: 800;
   color: #000000;
+  /* Sem o ajuste de altura do hinting, que arredonda o S para 19 ou 21 px. */
+  text-rendering: geometricPrecision;
 }
 
 .contato {
