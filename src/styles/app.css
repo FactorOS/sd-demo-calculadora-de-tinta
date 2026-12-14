@@ -429,17 +429,28 @@ input {
 }
 
 .detalhe-secundario {
-  margin-top: 2px;
+  /* T1-S11-L14: secundários 1 px mais abaixo, sem mudar a altura da linha. */
+  margin-top: 3px;
+  margin-bottom: -1px;
   font-size: 13px;
   line-height: 18px;
   color: #666666;
   font-weight: 500;
 }
 
+/* T1-S11-L14: linha 4 de y 706 a 741 (secundário 2 px mais abaixo, separador em y 758). */
+.detalhe:last-child .detalhe-secundario {
+  margin-top: 4px;
+  margin-bottom: -2px;
+}
+
 .detalhe-valor {
-  font-size: 16px;
+  /* T1-S11-L11: dígitos de 11 a 12 px (3 de y 514 a 525); L12: terminando em x 1274. */
+  font-size: 17px;
+  letter-spacing: -0.8px;
   line-height: 18px;
-  font-weight: 700;
+  /* L11: negrito, mais pesado que os rótulos (500). */
+  font-weight: 600;
   color: #000000;
 }
 
