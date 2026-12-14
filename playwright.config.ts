@@ -6,6 +6,9 @@ import { execFileSync } from 'node:child_process';
  * escolhida na hora, para não disputar a 5173 com a aplicação de pé
  * (QLD-7). A porta escolhida fica em E2E_PORT e vale também para os
  * workers, que herdam o ambiente. Para fixar uma porta: E2E_PORT=5199.
+ * --bypass-lock: o Vite 8 recusa um segundo servidor do mesmo projeto
+ * (trava de comando); os testes precisam do próprio, mesmo com a
+ * aplicação de pé em 5173.
  */
 function portaLivre(): string {
   return execFileSync(
@@ -27,6 +30,7 @@ const endereco = `http://127.0.0.1:${porta}`;
 export default defineConfig({
   testDir: './tests/e2e',
   fullyParallel: true,
+  workers: process.env.E2E_WORKERS ? Number(process.env.E2E_WORKERS) : 4,
   forbidOnly: !!process.env.CI,
   retries: 0,
   reporter: [['list']],
@@ -42,7 +46,7 @@ export default defineConfig({
     },
   ],
   webServer: {
-    command: `npx vite --host 127.0.0.1 --port ${porta} --strictPort`,
+    command: `npx vite --host 127.0.0.1 --port ${porta} --strictPort --bypass-lock`,
     url: endereco,
     reuseExistingServer: false,
     timeout: 120_000,
