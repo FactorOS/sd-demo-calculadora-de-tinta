@@ -10,8 +10,8 @@ Rodada 1 (primeira rodada) · pasta rodada-1
 - **Aprovados:** 18
 - **Reprovados:** 0
 - **Bloqueados:** 0
-- **Defeitos:** 1 (1 em aberto)
-- **Aceite do PM:** aguardando a decisão do PM
+- **Defeitos:** 1 (0 em aberto)
+- **Aceite do PM:** Aceito
 
 **Critério de aprovação:** Todos os casos de aceite aprovados e nenhum Defeito aberto de severidade média, alta ou crítica.
 
@@ -2524,11 +2524,14 @@ _O GIF da jornada aparece uma vez, em Jornadas por história._
 
 ## Defeitos
 
-- **DF1** · severidade Alta · Aberto · caso CT12: T1-S11-L11 pede os valores do detalhamento 'negrito, mais pesados que os rótulos' (negrito = 700 pela tabela do CSS). O computado dos quatro valores (37,80 m², 2,88 m², 34,92 m², 6,984 L) é font-weight 600 (seminegrito), font-size 17px, letter-spacing -0.8px; rótulos 500 (textos/CT12-estilo.json). A altura dos dígitos cumpre a linha (3 de 37,80 de y 514 a 525). Na captura os valores começam 2 px à esquerda do material (x 1210 contra 1212) e terminam em x 1275 contra 1274 (textos/CT12.txt; recorte lado a lado prints/CT12-T1-S11.png; captura prints/CT12-captura-preenchida.png).
+- **DF1** · severidade Alta · Encerrado · caso CT12: T1-S11-L11 pede os valores do detalhamento 'negrito, mais pesados que os rótulos' (negrito = 700 pela tabela do CSS). O computado dos quatro valores (37,80 m², 2,88 m², 34,92 m², 6,984 L) é font-weight 600 (seminegrito), font-size 17px, letter-spacing -0.8px; rótulos 500 (textos/CT12-estilo.json). A altura dos dígitos cumpre a linha (3 de 37,80 de y 514 a 525). Na captura os valores começam 2 px à esquerda do material (x 1210 contra 1212) e terminam em x 1275 contra 1274 (textos/CT12.txt; recorte lado a lado prints/CT12-T1-S11.png; captura prints/CT12-captura-preenchida.png).
 
 ## Aceite do PM
 
-Aguardando a decisão do PM.
+- **Resultado:** Aceito
+- **Avaliador:** Italo Domingues, Sponsor e PM da iniciativa
+- **Data:** 2026-12-14T12:42:54-03:00
+- **Observações:** Entrega aceita. O DF1 não é defeito: valores em 600 e rótulos em 500 cumprem 'mais pesados que os rótulos'. 'Negrito' vale como 700 ou mais onde o protótipo não fixa valor; Suvinil em 800 está certo. Aceito de forma explícita as 2 pendências do juiz (RNF1/CT15 e RNF2/CT16), faltas do pacote de evidências, não do software. O singular '1 galões' e '1 demãos' (A14) é aceito como está. A tela ficou no padrão do protótipo nos estados vazio e preenchido. Sem ressalvas.
 
 ---
 

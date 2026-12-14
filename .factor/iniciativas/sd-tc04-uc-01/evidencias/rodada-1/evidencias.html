@@ -62,8 +62,8 @@ footer{margin-top:40px;color:#777;font-size:12px;border-top:1px solid #ddd;paddi
 <dl>
 <dt>Data</dt><dd>2026-12-14</dd>
 <dt>Iniciativa</dt><dd>SD-TC04-UC-01 (SD-TC04-UC-01)</dd>
-<dt>Defeitos</dt><dd>1 (1 em aberto)</dd>
-<dt>Aceite do PM</dt><dd>aguardando a decisão do PM</dd>
+<dt>Defeitos</dt><dd>1 (0 em aberto)</dd>
+<dt>Aceite do PM</dt><dd>Aceito<span class="chip aceito">Aceito</span></dd>
 <dt>Critério de aprovação</dt><dd>Todos os casos de aceite aprovados e nenhum Defeito aberto de severidade média, alta ou crítica.</dd>
 </dl>
 <table><thead><tr><th>Tipo</th><th>Total</th><th>Aprovados</th><th>Reprovados</th><th>Bloqueados</th></tr></thead><tbody>
@@ -2318,12 +2318,17 @@ Running 33 tests using 1 worker
 <section id="defeitos">
 <h2>Defeitos</h2>
 <table><thead><tr><th>Código</th><th>Severidade</th><th>Situação</th><th>Caso</th><th>Resumo</th></tr></thead><tbody>
-<tr><td>DF1</td><td>Alta</td><td>Aberto</td><td><a href="#CT12">CT12</a></td><td>T1-S11-L11 pede os valores do detalhamento &#x27;negrito, mais pesados que os rótulos&#x27; (negrito = 700 pela tabela do CSS). O computado dos quatro valores (37,80 m², 2,88 m², 34,92 m², 6,984 L) é font-weight 600 (seminegrito), font-size 17px, letter-spacing -0.8px; rótulos 500 (textos/CT12-estilo.json). A altura dos dígitos cumpre a linha (3 de 37,80 de y 514 a 525). Na captura os valores começam 2 px à esquerda do material (x 1210 contra 1212) e terminam em x 1275 contra 1274 (textos/CT12.txt; recorte lado a lado prints/CT12-T1-S11.png; captura prints/CT12-captura-preenchida.png).</td></tr>
+<tr><td>DF1</td><td>Alta</td><td>Encerrado</td><td><a href="#CT12">CT12</a></td><td>T1-S11-L11 pede os valores do detalhamento &#x27;negrito, mais pesados que os rótulos&#x27; (negrito = 700 pela tabela do CSS). O computado dos quatro valores (37,80 m², 2,88 m², 34,92 m², 6,984 L) é font-weight 600 (seminegrito), font-size 17px, letter-spacing -0.8px; rótulos 500 (textos/CT12-estilo.json). A altura dos dígitos cumpre a linha (3 de 37,80 de y 514 a 525). Na captura os valores começam 2 px à esquerda do material (x 1210 contra 1212) e terminam em x 1275 contra 1274 (textos/CT12.txt; recorte lado a lado prints/CT12-T1-S11.png; captura prints/CT12-captura-preenchida.png).</td></tr>
 </tbody></table>
 </section>
 <section id="aceite_pm">
 <h2>Aceite do PM</h2>
-<p class="vazio">Aguardando a decisão do PM.</p>
+<dl>
+<dt>Resultado</dt><dd>Aceito<span class="chip aceito">Aceito</span></dd>
+<dt>Avaliador</dt><dd>Italo Domingues, Sponsor e PM da iniciativa</dd>
+<dt>Data</dt><dd>2026-12-14T12:42:54-03:00</dd>
+<dt>Observações</dt><dd>Entrega aceita. O DF1 não é defeito: valores em 600 e rótulos em 500 cumprem &#x27;mais pesados que os rótulos&#x27;. &#x27;Negrito&#x27; vale como 700 ou mais onde o protótipo não fixa valor; Suvinil em 800 está certo. Aceito de forma explícita as 2 pendências do juiz (RNF1/CT15 e RNF2/CT16), faltas do pacote de evidências, não do software. O singular &#x27;1 galões&#x27; e &#x27;1 demãos&#x27; (A14) é aceito como está. A tela ficou no padrão do protótipo nos estados vazio e preenchido. Sem ressalvas.</dd>
+</dl>
 </section>
 <footer>Gerado por gera_evidencias.py 1.2.0 a partir de resultados.json (resultados-verificacao@1). Não editar à mão: corrija o resultados.json e gere de novo.</footer>
 </main>

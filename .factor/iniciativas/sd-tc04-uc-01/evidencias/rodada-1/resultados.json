@@ -1,934 +1,940 @@
 {
- "formato": "resultados-verificacao@1",
- "iniciativa": {
-  "id": "SD-TC04-UC-01",
-  "nome": "SD-TC04-UC-01"
- },
- "rodada": {
-  "codigo": "rodada-1",
-  "numero": 1,
-  "tipo": "primeira",
-  "rodada_verificacao_id": "0a4c7dc9-dff9-49c1-a457-c5866a881328"
- },
- "data": "2026-12-14",
- "criterio_aprovacao": "Todos os casos de aceite aprovados e nenhum Defeito aberto de severidade média, alta ou crítica.",
- "versao_testada": [
-  {
-   "repositorio": "sd-demo-calculadora-de-tinta",
-   "branch": "factor/sd-tc04-uc-01-202612141044",
-   "commit": "ddc2e4cf7bc4d093246b9e878babd453223c4ec1",
-   "pr": 2
+  "formato": "resultados-verificacao@1",
+  "iniciativa": {
+    "id": "SD-TC04-UC-01",
+    "nome": "SD-TC04-UC-01"
+  },
+  "rodada": {
+    "codigo": "rodada-1",
+    "numero": 1,
+    "tipo": "primeira",
+    "rodada_verificacao_id": "0a4c7dc9-dff9-49c1-a457-c5866a881328"
+  },
+  "data": "2026-12-14",
+  "criterio_aprovacao": "Todos os casos de aceite aprovados e nenhum Defeito aberto de severidade média, alta ou crítica.",
+  "versao_testada": [
+    {
+      "repositorio": "sd-demo-calculadora-de-tinta",
+      "branch": "factor/sd-tc04-uc-01-202612141044",
+      "commit": "ddc2e4cf7bc4d093246b9e878babd453223c4ec1",
+      "pr": 2
+    }
+  ],
+  "historias": [
+    {
+      "codigo": "H5",
+      "titulo": "Como consumidor, quero informar as medidas das paredes, de uma porta e de uma janela para estimar a pintura de um cômodo. A entrada se limita a um cômodo, uma porta e uma janela.",
+      "gif": "gifs/H5-2.gif"
+    },
+    {
+      "codigo": "H6",
+      "titulo": "Como consumidor, quero escolher a linha de tinta e o número de demãos para obter a estimativa correspondente, dentro das opções e do catálogo do PRD.",
+      "gif": "gifs/H6.gif"
+    },
+    {
+      "codigo": "H7",
+      "titulo": "Como consumidor, quero ver as áreas das paredes, das aberturas e a área a pintar para conhecer a superfície considerada na estimativa do cômodo.",
+      "gif": "gifs/H7-2.gif"
+    },
+    {
+      "codigo": "H8",
+      "titulo": "Como consumidor, quero ver os litros necessários, a quantidade de galões, o custo e a sobra para estimar a compra. A versão considera somente galões de 3,6 L.",
+      "gif": "gifs/H8-2.gif"
+    },
+    {
+      "codigo": "H9",
+      "titulo": "Como consumidor, quero que o resultado seja atualizado automaticamente quando altero um campo para acompanhar a estimativa, com atualização em menos de 1 segundo.",
+      "gif": "gifs/H9-2.gif"
+    },
+    {
+      "codigo": "H10",
+      "titulo": "Como consumidor, quero receber orientação em vez de resultado quando faltarem as medidas necessárias das paredes, para saber que o cálculo ainda não está disponível.",
+      "gif": "gifs/H10.gif"
+    },
+    {
+      "codigo": "H11",
+      "titulo": "Como consumidor, quero receber orientação em vez de resultado quando as áreas da porta e da janela forem iguais ou superiores às das paredes, para não usar uma estimativa inviável.",
+      "gif": "gifs/H11-2.gif"
+    },
+    {
+      "codigo": "H12",
+      "titulo": "Como consumidor, quero usar Limpar para restaurar a tela ao estado de abertura e começar novamente dentro do escopo de um cômodo.",
+      "gif": "gifs/H12-2.gif"
+    },
+    {
+      "codigo": "H13",
+      "titulo": "Como consumidor, quero ver os números e unidades no formato brasileiro para compreender as medidas e os resultados da calculadora.",
+      "gif": "gifs/H13-2.gif"
+    },
+    {
+      "codigo": "H14",
+      "titulo": "Como consumidor, quero usar a calculadora em uma tela conforme os protótipos preenchido e vazio da iniciativa, para informar medidas e consultar a estimativa. Os números do protótipo são ilustrativos; a conferência é em 1440 px no Chromium.",
+      "gif": "gifs/H14-2.gif"
+    }
+  ],
+  "casos": [
+    {
+      "codigo": "CT1",
+      "tipo": "aceite",
+      "requisito": {
+        "codigo": "CA1",
+        "texto": "A tela permite informar as seis medidas de um único cômodo, com uma porta e uma janela; inicialmente as paredes estão vazias, a porta mede 0,80 × 2,10 m e a janela 1,20 × 1,00 m."
+      },
+      "passos": [
+        "No clone, rodar npm run test:e2e -- tests/e2e/medidas.spec.ts -g \"CA1:\" e guardar a saída (teste 'CA1: seis medidas de um único cômodo, com uma porta e uma janela, e valores de abertura').",
+        "Rodar npm test -- --run tests/unit/estado.test.ts e guardar a saída (RN1, RN2, RN6).",
+        "Com a aplicação de pé, abrir http://127.0.0.1:5173/ no Chromium a 1440 × 1160, sem digitar nada.",
+        "Contar os campos de medida e ler o valor de cada um: Comprimento total das paredes, Altura das paredes, Largura da porta, Altura da porta, Largura da janela, Altura da janela; contar os grupos Porta e Janela.",
+        "Fotografar a Tela T1 inteira no estado de abertura (print 1).",
+        "Digitar 14,00 em Comprimento total das paredes, 2,70 em Altura das paredes, 0,90 em Largura da porta, 2,00 em Altura da porta, 1,50 em Largura da janela e 1,20 em Altura da janela.",
+        "Fotografar a Tela T1 inteira com as seis medidas preenchidas (print 2)."
+      ],
+      "resultado_esperado": "O teste CA1 passa (1 passed) e o de unidade passa. Na tela há exatamente seis campos de medida de um único cômodo, com um grupo Porta e um grupo Janela; ao abrir, Comprimento total e Altura das paredes estão vazios, a porta mostra 0,80 × 2,10 e a janela 1,20 × 1,00; os seis campos aceitam 14,00, 2,70, 0,90, 2,00, 1,50 e 1,20 e mostram esses valores no print 2. Aprovado: tudo isso observado. Reprovado: o teste falha, falta ou sobra campo, há mais de uma porta ou janela, um valor inicial difere ou um campo não aceita a medida. Bloqueado: npm ci, o Chromium ou o servidor não sobem, com a saída do erro.",
+      "observado": "E2E_WORKERS=1 npm run test:e2e: 'CA1: seis medidas de um único cômodo...' ✓ (33 passed); npm test -- --run: estado.test.ts ✓. Navegador: 6 campos de medida (Paredes, Porta, Janela); ao abrir paredes vazias, porta 0,80 × 2,10, janela 1,20 × 1,00; os seis campos aceitaram 14,00, 2,70, 0,90, 2,00, 1,50 e 1,20. Peso computado no print 2: valores do detalhamento font-weight 600, rótulos 500 (relação de T1-S11-L11 cumprida; as Especificações de tela registram 'pesos cobrados por relação', sem valor absoluto escrito). Comportamento conforme.",
+      "resultado": "aprovado",
+      "evidencias": [
+        {
+          "tipo": "texto",
+          "caminho": "textos/CT1-2.txt",
+          "descricao": "E2E_WORKERS=1 npm run test:e2e: 'CA1: seis medidas de um único cômodo...' ✓ (33 passed); npm test -- --run: estado.test.ts ✓. Navegador: 6 campos de medida (Paredes, Porta, Janela); ao abrir paredes vazias, porta 0,80 × 2,10, janela 1,20 × 1,00; os seis campos aceitaram 14,00, 2,70, 0,90, 2,00, 1,50 e 1,20. Peso computado no print 2: valores do detalhamento font-weight 600, rótulos 500 (relação de T1-S11-L11 cumprida; as Especificações de tela registram 'pesos cobrados por relação', sem valor absoluto escrito). Comportamento conforme."
+        },
+        {
+          "tipo": "print",
+          "caminho": "prints/CT1-2.png",
+          "descricao": "Print 1: estado de abertura, seis campos, porta 0,80 × 2,10, janela 1,20 × 1,00, paredes vazias com 0,00."
+        },
+        {
+          "tipo": "print",
+          "caminho": "prints/CT1-p2-2.png",
+          "descricao": "Print 2: os seis campos com 14,00, 2,70, 0,90, 2,00, 1,50 e 1,20 e o resultado (37,80 m², 3,60 m², 34,20 m², 6,840 L, R$ 379,80)."
+        },
+        {
+          "tipo": "gif",
+          "caminho": "gifs/H5-2.gif",
+          "descricao": "Jornada da história H5 nesta volta (CT1 e CT14), 4 quadros."
+        }
+      ],
+      "execucao_verificacao_id": "1ed81eb4-7e55-4b59-8bb4-e53a39615827",
+      "historia": "H5"
+    },
+    {
+      "codigo": "CT2",
+      "tipo": "aceite",
+      "requisito": {
+        "codigo": "CA2",
+        "texto": "O campo aceita medidas de 0 a 99,99 m, apenas dígitos e uma vírgula, com até duas casas decimais; não aceita valores maiores, outros caracteres, outra vírgula ou mais casas."
+      },
+      "passos": [
+        "Rodar npm run test:e2e -- tests/e2e/medidas.spec.ts -g \"CA2:\" e guardar a saída (6 testes, um por campo).",
+        "Rodar npm test -- --run tests/unit/validacao.test.ts e guardar a saída (RN4, RN5).",
+        "Com a aplicação de pé, abrir http://127.0.0.1:5173/ no Chromium a 1440 × 1160.",
+        "Em Comprimento total das paredes (vazio), digitar 99,99 e ler o valor do campo.",
+        "Fotografar o campo Comprimento total das paredes com 99,99 (print 1).",
+        "Apagar o campo, digitar 0 e ler o valor; apagar e digitar 0,5 e ler o valor.",
+        "Apagar o campo e tentar cada entrada, apagando entre uma e outra e lendo o valor do campo depois de cada uma: 100 (digitado), 99,991 (digitado), 1a (digitado), 1,2,3 (digitado) e 1a colado (área de transferência).",
+        "Com o campo contendo 1 e a tentativa de digitar a, fotografar o campo (print 2).",
+        "Repetir o passo 7 em Largura da janela (após apagar o 1,20 inicial)."
+      ],
+      "resultado_esperado": "Os 6 testes CA2 passam e o de unidade passa. O campo aceita 99,99, 0 e 0,5 e passa a mostrá-los; nunca passa a conter 100, 99,991, um caractere que não seja dígito ou vírgula (a de 1a) nem uma segunda vírgula (1,2,3), digitando ou colando: o valor exibido fica só com a parte aceita (de 0 a 99,99, dígitos e uma vírgula com até duas casas). O mesmo vale em Largura da janela. Aprovado: tudo isso observado. Reprovado: algum teste falha ou um campo exibe valor fora da faixa, caractere inválido, segunda vírgula ou terceira casa decimal. Bloqueado: npm ci, o Chromium ou o servidor não sobem, com a saída do erro.",
+      "observado": "6 testes CA2 ✓ e validacao.test.ts ✓. Comprimento total: 99,99, 0 e 0,5 aceitos; 100 → 10; 99,991 → 99,99; 1a → 1; 1,2,3 → 1,23; 1a colado → campo vazio (a colagem é recusada inteira). Largura da janela: os mesmos resultados. Nenhum valor acima de 99,99, letra, segunda vírgula ou terceira casa exibido.",
+      "resultado": "aprovado",
+      "evidencias": [
+        {
+          "tipo": "texto",
+          "caminho": "textos/CT2.txt",
+          "descricao": "Saída dos testes CA2 e de unidade e cada entrada com o valor exibido."
+        },
+        {
+          "tipo": "print",
+          "caminho": "prints/CT2.png",
+          "descricao": "Campo com 99,99."
+        },
+        {
+          "tipo": "print",
+          "caminho": "prints/CT2-p2.png",
+          "descricao": "Campo com 1 depois de digitar 1a."
+        },
+        {
+          "tipo": "gif",
+          "caminho": "gifs/H5.gif",
+          "descricao": "Jornada da H5."
+        }
+      ],
+      "execucao_verificacao_id": "e3acc237-b608-4d7c-a274-90410ffcad5e",
+      "historia": "H5"
+    },
+    {
+      "codigo": "CT3",
+      "tipo": "aceite",
+      "requisito": {
+        "codigo": "CA3",
+        "texto": "A linha inicial é Fosco Sempre Limpo e há escolha única entre Rende & Cobre Muito, Fosco Sempre Limpo e Toque Fosco Completo; as opções de demãos são 1, 2 e 3, com 2 inicialmente."
+      },
+      "passos": [
+        "Rodar npm run test:e2e -- tests/e2e/escolhas.spec.ts -g \"CA3:\" e guardar a saída.",
+        "Rodar npm test -- --run tests/unit/catalogo.test.ts e guardar a saída (RN7, RN8).",
+        "Com a aplicação de pé, abrir http://127.0.0.1:5173/ no Chromium a 1440 × 1160, sem tocar em nada.",
+        "Ler quais opções de Linha de tinta existem e qual está selecionada; ler quais opções de Demãos existem e qual está selecionada (aria-checked ou destaque).",
+        "Fotografar o cartão Medidas do cômodo com as escolhas iniciais (print 1).",
+        "Clicar em Toque Fosco Completo e depois em Rende & Cobre Muito; depois de cada clique, contar quantas linhas estão selecionadas.",
+        "Clicar na demão 3 e depois na 1; depois de cada clique, contar quantas demãos estão selecionadas.",
+        "Com Rende & Cobre Muito e 1 demão selecionados, fotografar o cartão Medidas do cômodo (print 2)."
+      ],
+      "resultado_esperado": "O teste CA3 passa e o de unidade passa. As linhas são Rende & Cobre Muito, Fosco Sempre Limpo e Toque Fosco Completo, com Fosco Sempre Limpo selecionada ao abrir; as demãos são 1, 2 e 3, com 2 selecionada ao abrir; após cada clique há exatamente uma linha e uma demão selecionadas, a última clicada (print 2: Rende & Cobre Muito e 1). Aprovado: tudo isso observado. Reprovado: o teste falha, falta ou sobra opção, a seleção inicial difere ou ficam duas selecionadas. Bloqueado: npm ci, o Chromium ou o servidor não sobem, com a saída do erro.",
+      "observado": "Teste CA3 ✓ e catalogo.test.ts ✓. Linhas Rende & Cobre Muito, Fosco Sempre Limpo (selecionada ao abrir) e Toque Fosco Completo; demãos 1, 2 (selecionada ao abrir) e 3; após cada clique, uma linha e uma demão selecionadas, a última clicada.",
+      "resultado": "aprovado",
+      "evidencias": [
+        {
+          "tipo": "texto",
+          "caminho": "textos/CT3.txt",
+          "descricao": "Saída dos testes e seleção depois de cada clique."
+        },
+        {
+          "tipo": "print",
+          "caminho": "prints/CT3.png",
+          "descricao": "Escolhas iniciais."
+        },
+        {
+          "tipo": "print",
+          "caminho": "prints/CT3-p2.png",
+          "descricao": "Rende & Cobre Muito e 1 selecionados."
+        },
+        {
+          "tipo": "gif",
+          "caminho": "gifs/H6.gif",
+          "descricao": "Jornada da H6."
+        }
+      ],
+      "execucao_verificacao_id": "323de027-fc07-4877-88de-3c780949d6c0",
+      "historia": "H6"
+    },
+    {
+      "codigo": "CT4",
+      "tipo": "aceite",
+      "requisito": {
+        "codigo": "CA4",
+        "texto": "A tela apresenta paredes de 37,80 m², porta e janela somando 2,88 m² e área a pintar de 34,92 m²: comprimento × altura menos as áreas da porta e da janela."
+      },
+      "passos": [
+        "Rodar npm run test:e2e -- tests/e2e/resultado.spec.ts -g \"CA4:\" e guardar a saída.",
+        "Rodar npm test -- --run tests/unit/calculo.test.ts e guardar a saída (RN10, RN11, RN12).",
+        "Com a aplicação de pé, abrir http://127.0.0.1:5173/ no Chromium a 1440 × 1160.",
+        "Digitar 14,00 em Comprimento total das paredes e 2,70 em Altura das paredes.",
+        "Ler, no cartão Resultado, os valores de Área das paredes, Porta e janela e Área a pintar.",
+        "Fotografar a Tela T1 com o cartão Resultado preenchido (print)."
+      ],
+      "resultado_esperado": "O teste CA4 passa e o de unidade passa. O cartão Resultado mostra Área das paredes 37,80 m² (14,00 × 2,70), Porta e janela 2,88 m² (0,80 × 2,10 + 1,20 × 1,00) e Área a pintar 34,92 m² (37,80 − 2,88). Aprovado: os três valores observados. Reprovado: o teste falha ou algum valor difere. Bloqueado: npm ci, o Chromium ou o servidor não sobem, com a saída do erro.",
+      "observado": "Teste CA4 ✓ e calculo.test.ts ✓. Cartão Resultado: Área das paredes 37,80 m², Porta e janela 2,88 m², Área a pintar 34,92 m². Peso computado no print: valores 600, rótulos 500 (relação de T1-S11-L11 cumprida). Comportamento conforme.",
+      "resultado": "aprovado",
+      "evidencias": [
+        {
+          "tipo": "texto",
+          "caminho": "textos/CT4-2.txt",
+          "descricao": "Teste CA4 ✓ e calculo.test.ts ✓. Cartão Resultado: Área das paredes 37,80 m², Porta e janela 2,88 m², Área a pintar 34,92 m². Peso computado no print: valores 600, rótulos 500 (relação de T1-S11-L11 cumprida). Comportamento conforme."
+        },
+        {
+          "tipo": "print",
+          "caminho": "prints/CT4-2.png",
+          "descricao": "Cartão Resultado com 37,80 m², 2,88 m² e 34,92 m²."
+        },
+        {
+          "tipo": "gif",
+          "caminho": "gifs/H7-2.gif",
+          "descricao": "Jornada da história H7 nesta volta (CT4, CT5), 6 quadros."
+        }
+      ],
+      "execucao_verificacao_id": "c735385d-ccd8-41a2-8e77-b7aed23d9637",
+      "historia": "H7"
+    },
+    {
+      "codigo": "CT5",
+      "tipo": "aceite",
+      "requisito": {
+        "codigo": "CA5",
+        "texto": "A abertura cuja medida foi zerada tem área zero e não é descontada da área das paredes; a outra abertura continua sendo descontada."
+      },
+      "passos": [
+        "Abrir http://127.0.0.1:5173/ no Chromium a 1440 × 1160 e digitar 14,00 em Comprimento total das paredes e 2,70 em Altura das paredes; ler Área das paredes, Porta e janela e Área a pintar.",
+        "Trocar Largura da porta de 0,80 para 0; ler Porta e janela e Área a pintar e fotografar a Tela T1 (print 1).",
+        "Voltar Largura da porta para 0,80; trocar Altura da janela de 1,00 para 0; ler Porta e janela e Área a pintar e fotografar a Tela T1 (print 2).",
+        "Voltar Altura da janela para 1,00; apagar todo o conteúdo de Largura da porta, deixando-o vazio; ler Porta e janela, Área a pintar, o valor do campo Largura da porta e se aparece algum aviso; fotografar a Tela T1 (print 3).",
+        "Voltar Largura da porta para 0,80; apagar todo o conteúdo de Altura da janela, deixando-o vazio; ler Porta e janela, Área a pintar, o valor do campo e se aparece algum aviso; fotografar a Tela T1 (print 4).",
+        "Como apoio, rodar npm run test:e2e -- tests/e2e/resultado.spec.ts -g \"CA5:\" e guardar a saída."
+      ],
+      "resultado_esperado": "Passo 1: 37,80 m², 2,88 m² e 34,92 m². Porta zerada (print 1): Porta e janela 1,20 m² (só a janela descontada) e Área a pintar 36,60 m². Janela zerada (print 2): Porta e janela 1,68 m² (só a porta) e Área a pintar 36,12 m². Largura da porta vazia (print 3, D1): Porta e janela 1,20 m², Área a pintar 36,60 m², resultado completo exibido, campo Largura da porta continua vazio e nenhum aviso aparece. Altura da janela vazia (print 4, D1): 1,68 m² e 36,12 m², campo vazio, sem aviso. Os testes CA5 passam. Aprovado: todos esses valores e comportamentos observados. Reprovado: a abertura zerada ou vazia é descontada, a outra deixa de ser descontada, o resultado some, aparece aviso ou o campo vazio é preenchido sozinho. Bloqueado: npm ci, o Chromium ou o servidor não sobem, com a saída do erro.",
+      "observado": "Partida 2,88 m² / 34,92 m²; largura da porta 0: 1,20 m² / 36,60 m²; altura da janela 0: 1,68 m² / 36,12 m²; largura da porta vazia: 1,20 m² / 36,60 m², campo vazio, sem aviso; altura da janela vazia: 1,68 m² / 36,12 m², campo vazio, sem aviso. Apoio: 2 testes CA5 ✓. Peso computado nos quatro prints: valores 600, rótulos 500 (relação de T1-S11-L11 cumprida). Comportamento conforme.",
+      "resultado": "aprovado",
+      "evidencias": [
+        {
+          "tipo": "texto",
+          "caminho": "textos/CT5-2.txt",
+          "descricao": "Partida 2,88 m² / 34,92 m²; largura da porta 0: 1,20 m² / 36,60 m²; altura da janela 0: 1,68 m² / 36,12 m²; largura da porta vazia: 1,20 m² / 36,60 m², campo vazio, sem aviso; altura da janela vazia: 1,68 m² / 36,12 m², campo vazio, sem aviso. Apoio: 2 testes CA5 ✓. Peso computado nos quatro prints: valores 600, rótulos 500 (relação de T1-S11-L11 cumprida). Comportamento conforme."
+        },
+        {
+          "tipo": "print",
+          "caminho": "prints/CT5-2.png",
+          "descricao": "Print 1: largura da porta 0, Porta e janela 1,20 m², Área a pintar 36,60 m²."
+        },
+        {
+          "tipo": "print",
+          "caminho": "prints/CT5-p2-2.png",
+          "descricao": "Print 2: altura da janela 0, 1,68 m² e 36,12 m²."
+        },
+        {
+          "tipo": "print",
+          "caminho": "prints/CT5-p3-2.png",
+          "descricao": "Print 3: largura da porta vazia (campo vazio), 1,20 m² e 36,60 m², sem aviso."
+        },
+        {
+          "tipo": "print",
+          "caminho": "prints/CT5-p4-2.png",
+          "descricao": "Print 4: altura da janela vazia (campo vazio), 1,68 m² e 36,12 m², sem aviso."
+        },
+        {
+          "tipo": "gif",
+          "caminho": "gifs/H7-2.gif",
+          "descricao": "Jornada da história H7 nesta volta (CT4, CT5), 6 quadros."
+        }
+      ],
+      "execucao_verificacao_id": "3a3a6316-da2c-4e0d-888c-00602025de82",
+      "historia": "H7"
+    },
+    {
+      "codigo": "CT6",
+      "tipo": "aceite",
+      "requisito": {
+        "codigo": "CA6",
+        "texto": "A tela mostra 6,984 L, 2 galões de 3,6 L, R$ 379,80 e sobra de 0,216 L. Para cada linha, litros = área × demãos ÷ rendimento; galões = litros ÷ 3,6 arredondado para cima; custo = galões × preço e sobra = galões × 3,6 − litros. O catálogo usa rendimento e preço respectivamente 12 e R$ 159,90 para Rende & Cobre Muito, 10 e R$ 189,90 para Fosco Sempre Limpo e 9 e R$ 219,90 para Toque Fosco Completo."
+      },
+      "passos": [
+        "Rodar npm run test:e2e -- tests/e2e/resultado.spec.ts -g \"CA6:\" e guardar a saída (3 testes).",
+        "Rodar npm test -- --run tests/unit/calculo.test.ts tests/unit/catalogo.test.ts e guardar a saída (RN9, RN13 a RN16).",
+        "Com a aplicação de pé, abrir http://127.0.0.1:5173/ no Chromium a 1440 × 1160 e digitar 14,00 e 2,70 nas paredes.",
+        "Com Fosco Sempre Limpo e 2 demãos, ler o destaque de galões, Tinta necessária, Custo estimado e o rodapé (preço e sobra); fotografar o cartão Resultado (print 1).",
+        "Selecionar Rende & Cobre Muito (2 demãos); ler os mesmos valores e o rendimento exibido; fotografar o cartão Resultado (print 2).",
+        "Selecionar Toque Fosco Completo (2 demãos); ler os mesmos valores e o rendimento exibido; fotografar o cartão Resultado (print 3)."
+      ],
+      "resultado_esperado": "Os 3 testes CA6 passam e os de unidade passam. Pelas fórmulas do CA6 (litros = área × demãos ÷ rendimento; galões = litros ÷ 3,6 arredondado para cima; custo = galões × preço; sobra = galões × 3,6 − litros) e o catálogo do CA6: Fosco Sempre Limpo (10 m²/L, R$ 189,90) mostra 6,984 L, 2 galões de 3,6 L, R$ 379,80 e sobra 0,216 L; Rende & Cobre Muito (12, R$ 159,90) mostra 5,820 L, 2 galões de 3,6 L, R$ 319,80 e sobra 1,380 L; Toque Fosco Completo (9, R$ 219,90) mostra 7,760 L, 3 galões de 3,6 L, R$ 659,70 e sobra 3,040 L. Aprovado: todos os valores observados. Reprovado: o teste falha ou algum litro, galão, custo, sobra, rendimento ou preço difere. Bloqueado: npm ci, o Chromium ou o servidor não sobem, com a saída do erro.",
+      "observado": "3 testes CA6 ✓; calculo.test.ts e catalogo.test.ts ✓. Fosco Sempre Limpo: 2 galões de 3,6 L, 10 m² por litro, 6,984 L, R$ 379,80, sobra 0,216 L; Rende & Cobre Muito: 2 galões, 12 m² por litro, 5,820 L, R$ 319,80, sobra 1,380 L; Toque Fosco Completo: 3 galões, 9 m² por litro, 7,760 L, R$ 659,70, sobra 3,040 L. Peso computado nos três prints: valores 600, rótulos 500 (relação de T1-S11-L11 cumprida). Comportamento conforme.",
+      "resultado": "aprovado",
+      "evidencias": [
+        {
+          "tipo": "texto",
+          "caminho": "textos/CT6-2.txt",
+          "descricao": "3 testes CA6 ✓; calculo.test.ts e catalogo.test.ts ✓. Fosco Sempre Limpo: 2 galões de 3,6 L, 10 m² por litro, 6,984 L, R$ 379,80, sobra 0,216 L; Rende & Cobre Muito: 2 galões, 12 m² por litro, 5,820 L, R$ 319,80, sobra 1,380 L; Toque Fosco Completo: 3 galões, 9 m² por litro, 7,760 L, R$ 659,70, sobra 3,040 L. Peso computado nos três prints: valores 600, rótulos 500 (relação de T1-S11-L11 cumprida). Comportamento conforme."
+        },
+        {
+          "tipo": "print",
+          "caminho": "prints/CT6-2.png",
+          "descricao": "Print 1: Fosco Sempre Limpo, 2 demãos, 6,984 L, R$ 379,80."
+        },
+        {
+          "tipo": "print",
+          "caminho": "prints/CT6-p2-2.png",
+          "descricao": "Print 2: Rende & Cobre Muito, 5,820 L, R$ 319,80."
+        },
+        {
+          "tipo": "print",
+          "caminho": "prints/CT6-p3-2.png",
+          "descricao": "Print 3: Toque Fosco Completo, 7,760 L, 3 galões, R$ 659,70."
+        },
+        {
+          "tipo": "gif",
+          "caminho": "gifs/H8-2.gif",
+          "descricao": "Jornada da história H8 nesta volta (CT6), 4 quadros."
+        }
+      ],
+      "execucao_verificacao_id": "40206148-ab8f-4503-a98a-7c15157645bb",
+      "historia": "H8"
+    },
+    {
+      "codigo": "CT7",
+      "tipo": "aceite",
+      "requisito": {
+        "codigo": "CA7",
+        "texto": "O resultado correspondente à alteração é atualizado automaticamente em menos de 1 segundo, sem botão de calcular."
+      },
+      "passos": [
+        "Registrar a máquina e o navegador: uname -a; nproc; grep -m1 'model name' /proc/cpuinfo; head -2 /etc/os-release; e a versão do Chromium usada pelo Playwright (npx playwright --version e browser.version()).",
+        "Rodar npm run test:e2e -- tests/e2e/desempenho.spec.ts -g \"CA7:\" e guardar a saída (3 testes: sem botão de calcular, cada campo em menos de 1 s, linha e demãos em menos de 1 s, incluindo Toque Fosco Completo e 3 demãos), com os tempos medidos que o teste imprimir.",
+        "Com a aplicação de pé, abrir http://127.0.0.1:5173/ no Chromium a 1440 × 1160, digitar 14,00 e 2,70 nas paredes e fotografar o cartão Resultado (print 1).",
+        "Listar os botões da página (texto e papel) e conferir se algum é de calcular.",
+        "Trocar Altura das paredes de 2,70 para 3,00, sem clicar em nada; fotografar o cartão Resultado (print 2).",
+        "Selecionar Toque Fosco Completo e a demão 3; fotografar o cartão Resultado (print 3)."
+      ],
+      "resultado_esperado": "Os 3 testes passam, com cada tempo medido abaixo de 1000 ms, na máquina e no Chromium registrados no passo 1. Não existe botão de calcular: os botões são só as opções de linha, de demãos e LIMPAR. Sem clique, o resultado muda sozinho: print 1 com 34,92 m², 6,984 L, 2 galões e R$ 379,80; print 2 (14,00 × 3,00) com Área das paredes 42,00 m², Área a pintar 39,12 m², 7,824 L, 3 galões de 3,6 L e R$ 569,70; print 3 (Toque Fosco Completo, 3 demãos, 39,12 m²) com 13,040 L, 4 galões de 3,6 L e R$ 879,60. Aprovado: tudo isso observado. Reprovado: algum tempo ≥ 1000 ms, existe botão de calcular ou o resultado não muda sozinho ou muda para outro valor. Bloqueado: npm ci, o Chromium ou o servidor não sobem, ou a máquina não pôde ser identificada, com a saída do erro.",
+      "observado": "Máquina (Linux x86_64, 48 CPUs AMD EPYC 9254, Alpine Linux v3.21) e Chromium 136.0.7103.113; E2E_WORKERS=1 npm run test:e2e: 3 testes CA7 ✓ (cada ação abaixo de 1000 ms pela asserção do teste; 33 passed). Sem clique em botão: 14,00 × 2,70 → 34,92 m², 6,984 L, R$ 379,80; altura 3,00 → 42,00 m², 39,12 m², 7,824 L, 3 galões, R$ 569,70; Toque Fosco Completo e 3 demãos → 13,040 L, 4 galões, R$ 879,60. Peso computado nos três prints: valores 600, rótulos 500 (relação de T1-S11-L11 cumprida). Comportamento conforme.",
+      "resultado": "aprovado",
+      "evidencias": [
+        {
+          "tipo": "texto",
+          "caminho": "textos/CT7-3.txt",
+          "descricao": "Máquina (Linux x86_64, 48 CPUs AMD EPYC 9254, Alpine Linux v3.21) e Chromium 136.0.7103.113; E2E_WORKERS=1 npm run test:e2e: 3 testes CA7 ✓ (cada ação abaixo de 1000 ms pela asserção do teste; 33 passed). Sem clique em botão: 14,00 × 2,70 → 34,92 m², 6,984 L, R$ 379,80; altura 3,00 → 42,00 m², 39,12 m², 7,824 L, 3 galões, R$ 569,70; Toque Fosco Completo e 3 demãos → 13,040 L, 4 galões, R$ 879,60. Peso computado nos três prints: valores 600, rótulos 500 (relação de T1-S11-L11 cumprida). Comportamento conforme."
+        },
+        {
+          "tipo": "print",
+          "caminho": "prints/CT7-2.png",
+          "descricao": "Print 1: 14,00 × 2,70, 34,92 m², 6,984 L, R$ 379,80."
+        },
+        {
+          "tipo": "print",
+          "caminho": "prints/CT7-p2-2.png",
+          "descricao": "Print 2: altura 3,00, 42,00 m², 39,12 m², 7,824 L, R$ 569,70."
+        },
+        {
+          "tipo": "print",
+          "caminho": "prints/CT7-p3-2.png",
+          "descricao": "Print 3: Toque Fosco Completo e 3 demãos, 13,040 L, 4 galões, R$ 879,60."
+        },
+        {
+          "tipo": "gif",
+          "caminho": "gifs/H9-2.gif",
+          "descricao": "Jornada da história H9 nesta volta (CT7), 3 quadros."
+        }
+      ],
+      "execucao_verificacao_id": "358f4e81-4c31-4344-b0dd-3aa5286a89fb",
+      "historia": "H9"
+    },
+    {
+      "codigo": "CT8",
+      "tipo": "aceite",
+      "requisito": {
+        "codigo": "CA8",
+        "texto": "Não há resultado e aparece exatamente: \"Informe o comprimento total e a altura das paredes para ver o resultado.\""
+      },
+      "passos": [
+        "Rodar npm run test:e2e -- tests/e2e/resultado.spec.ts -g \"CA8:\" e guardar a saída (5 testes: ao abrir, comprimento vazio, altura vazia, comprimento 0, altura 0).",
+        "Com a aplicação de pé, abrir http://127.0.0.1:5173/ no Chromium a 1440 × 1160, sem digitar nada; ler o conteúdo do cartão Resultado e fotografar a Tela T1 (print 1).",
+        "Digitar 14,00 em Comprimento total das paredes, com Altura vazia; ler o cartão Resultado.",
+        "Digitar 0 em Altura das paredes (comprimento 14,00); ler o cartão Resultado e fotografar o cartão (print 2).",
+        "Trocar para Comprimento 0 e Altura 2,70; ler o cartão Resultado.",
+        "Apagar o Comprimento (vazio) com Altura 2,70; ler o cartão Resultado."
+      ],
+      "resultado_esperado": "Os 5 testes CA8 passam. Nas cinco situações (ao abrir; altura vazia; altura 0; comprimento 0; comprimento vazio) o cartão Resultado não mostra área, litros, galões, custo nem sobra e mostra exatamente: \"Informe o comprimento total e a altura das paredes para ver o resultado.\" Aprovado: tudo isso observado. Reprovado: algum número de resultado aparece, o texto difere em qualquer caractere ou não aparece. Bloqueado: npm ci, o Chromium ou o servidor não sobem, com a saída do erro.",
+      "observado": "5 testes CA8 ✓. Nas cinco situações o cartão mostra só \"Informe o comprimento total e a altura das paredes para ver o resultado.\", sem números.",
+      "resultado": "aprovado",
+      "evidencias": [
+        {
+          "tipo": "texto",
+          "caminho": "textos/CT8.txt",
+          "descricao": "Saída dos testes e cartão em cada situação."
+        },
+        {
+          "tipo": "print",
+          "caminho": "prints/CT8.png",
+          "descricao": "Ao abrir."
+        },
+        {
+          "tipo": "print",
+          "caminho": "prints/CT8-p2.png",
+          "descricao": "14,00 e altura 0."
+        },
+        {
+          "tipo": "gif",
+          "caminho": "gifs/H10.gif",
+          "descricao": "Jornada da H10."
+        }
+      ],
+      "execucao_verificacao_id": "8edd793b-945e-4ca2-98ca-410d97137648",
+      "historia": "H10"
+    },
+    {
+      "codigo": "CT9",
+      "tipo": "aceite",
+      "requisito": {
+        "codigo": "CA9",
+        "texto": "Não há resultado e aparece exatamente: \"A porta e a janela somam mais que as paredes. Revise as medidas.\""
+      },
+      "passos": [
+        "Abrir http://127.0.0.1:5173/ no Chromium a 1440 × 1160 e digitar 1,00 em Comprimento total das paredes e 1,00 em Altura das paredes (paredes 1,00 m² contra aberturas 2,88 m²).",
+        "Ler o conteúdo inteiro do cartão Resultado e fotografar a Tela T1 inteira no estado de erro (print 1).",
+        "Trocar para 2,88 no comprimento e 1,00 na altura (paredes 2,88 m², igual às aberturas); ler o cartão Resultado e fotografar o cartão (print 2).",
+        "Trocar o comprimento para 2,89 (paredes 2,89 m², maior que 2,88 m²); ler o cartão Resultado e fotografar o cartão (print 3).",
+        "Como apoio, rodar npm run test:e2e -- tests/e2e/resultado.spec.ts -g \"CA9:\" e guardar a saída."
+      ],
+      "resultado_esperado": "Prints 1 e 2 (1,00 × 1,00 e 2,88 × 1,00): o cartão Resultado não mostra área, litros, galões, custo nem sobra e mostra exatamente: \"A porta e a janela somam mais que as paredes. Revise as medidas.\" Print 3 (2,89 × 1,00): a mensagem some e o resultado aparece, com Área a pintar 0,01 m². O teste CA9 passa. A aparência do estado de erro (posição, cor, tamanho do texto) não tem linha da Especificação: o print 1 vai ao PM sem comparação. Aprovado: tudo isso observado. Reprovado: algum número de resultado aparece nos prints 1 ou 2, o texto difere em qualquer caractere ou não aparece, ou a mensagem persiste no print 3. Bloqueado: npm ci, o Chromium ou o servidor não sobem, com a saída do erro.",
+      "observado": "1,00 × 1,00 e 2,88 × 1,00: cartão só com 'A porta e a janela somam mais que as paredes. Revise as medidas.', sem números; 2,89 × 1,00: a mensagem some e aparece o resultado com Área a pintar 0,01 m² (mostra '1 galões de 3,6 L', ressalva A14 não testada). Apoio: teste CA9 ✓. Peso computado no print 3: valores 600, rótulos 500 (relação de T1-S11-L11 cumprida); prints 1 e 2 sem detalhamento. Comportamento conforme.",
+      "resultado": "aprovado",
+      "evidencias": [
+        {
+          "tipo": "texto",
+          "caminho": "textos/CT9-2.txt",
+          "descricao": "1,00 × 1,00 e 2,88 × 1,00: cartão só com 'A porta e a janela somam mais que as paredes. Revise as medidas.', sem números; 2,89 × 1,00: a mensagem some e aparece o resultado com Área a pintar 0,01 m² (mostra '1 galões de 3,6 L', ressalva A14 não testada). Apoio: teste CA9 ✓. Peso computado no print 3: valores 600, rótulos 500 (relação de T1-S11-L11 cumprida); prints 1 e 2 sem detalhamento. Comportamento conforme."
+        },
+        {
+          "tipo": "print",
+          "caminho": "prints/CT9-2.png",
+          "descricao": "Print 1: estado de erro (1,00 × 1,00), para o PM ver no aceite; sem linha da Especificação para comparar."
+        },
+        {
+          "tipo": "print",
+          "caminho": "prints/CT9-p2-2.png",
+          "descricao": "Print 2: 2,88 × 1,00, mesma mensagem, sem números."
+        },
+        {
+          "tipo": "print",
+          "caminho": "prints/CT9-p3-2.png",
+          "descricao": "Print 3: 2,89 × 1,00, Área a pintar 0,01 m²."
+        },
+        {
+          "tipo": "gif",
+          "caminho": "gifs/H11-2.gif",
+          "descricao": "Jornada da história H11 nesta volta (CT9), 4 quadros."
+        }
+      ],
+      "execucao_verificacao_id": "52a2c334-1e7f-40e8-88c6-8af4ef4b6a39",
+      "historia": "H11"
+    },
+    {
+      "codigo": "CT10",
+      "tipo": "aceite",
+      "requisito": {
+        "codigo": "CA10",
+        "texto": "A tela volta ao estado de abertura: comprimento e altura das paredes vazios; porta 0,80 × 2,10 m; janela 1,20 × 1,00 m; Fosco Sempre Limpo e 2 demãos; sem resultado e com orientação para informar as paredes."
+      },
+      "passos": [
+        "Rodar npm run test:e2e -- tests/e2e/medidas.spec.ts -g \"CA10:\" e guardar a saída.",
+        "Com a aplicação de pé, abrir http://127.0.0.1:5173/ no Chromium a 1440 × 1160.",
+        "Digitar 14,00 e 2,70 nas paredes, 0,90 e 2,00 na porta, 1,50 e 1,20 na janela.",
+        "Selecionar Toque Fosco Completo e a demão 3; fotografar a Tela T1 inteira antes de limpar (print 1).",
+        "Clicar em LIMPAR.",
+        "Ler o valor dos seis campos, a linha e a demão selecionadas e o conteúdo do cartão Resultado; fotografar a Tela T1 inteira depois de limpar (print 2)."
+      ],
+      "resultado_esperado": "O teste CA10 passa. Depois de LIMPAR a tela volta ao estado de abertura: Comprimento total e Altura das paredes vazios; porta 0,80 × 2,10; janela 1,20 × 1,00; Fosco Sempre Limpo e 2 demãos selecionados; sem resultado e com a orientação \"Informe o comprimento total e a altura das paredes para ver o resultado.\" Aprovado: tudo isso observado no print 2. Reprovado: o teste falha ou algum campo, escolha ou o cartão Resultado não volta ao estado de abertura. Bloqueado: npm ci, o Chromium ou o servidor não sobem, com a saída do erro.",
+      "observado": "Teste CA10 ✓. Antes: 14,00, 2,70, 0,90, 2,00, 1,50, 1,20, Toque Fosco Completo e 3 demãos. Depois de LIMPAR: paredes vazias, porta 0,80 e 2,10, janela 1,20 e 1,00, Fosco Sempre Limpo e 2 demãos selecionados, cartão só com a orientação. Peso computado no print 1: valores 600, rótulos 500 (relação de T1-S11-L11 cumprida). Comportamento conforme.",
+      "resultado": "aprovado",
+      "evidencias": [
+        {
+          "tipo": "texto",
+          "caminho": "textos/CT10-2.txt",
+          "descricao": "Teste CA10 ✓. Antes: 14,00, 2,70, 0,90, 2,00, 1,50, 1,20, Toque Fosco Completo e 3 demãos. Depois de LIMPAR: paredes vazias, porta 0,80 e 2,10, janela 1,20 e 1,00, Fosco Sempre Limpo e 2 demãos selecionados, cartão só com a orientação. Peso computado no print 1: valores 600, rótulos 500 (relação de T1-S11-L11 cumprida). Comportamento conforme."
+        },
+        {
+          "tipo": "print",
+          "caminho": "prints/CT10-2.png",
+          "descricao": "Print 1: antes de limpar (Toque Fosco Completo, 3 demãos, 4 galões, R$ 879,60)."
+        },
+        {
+          "tipo": "print",
+          "caminho": "prints/CT10-p2-2.png",
+          "descricao": "Print 2: depois de LIMPAR, estado de abertura."
+        },
+        {
+          "tipo": "gif",
+          "caminho": "gifs/H12-2.gif",
+          "descricao": "Jornada da história H12 nesta volta (CT10, CT13), 6 quadros."
+        }
+      ],
+      "execucao_verificacao_id": "9c3e36ed-b1d3-4638-8edf-4546bd6f859f",
+      "historia": "H12"
+    },
+    {
+      "codigo": "CT11",
+      "tipo": "aceite",
+      "requisito": {
+        "codigo": "CA11",
+        "texto": "Os números usam vírgula decimal; áreas são exibidas com duas casas e m², litros com três casas e L, e custo em R$ com duas casas."
+      },
+      "passos": [
+        "Rodar npm run test:e2e -- tests/e2e/resultado.spec.ts -g \"CA11:\" e guardar a saída.",
+        "Rodar npm test -- --run tests/unit/formato.test.ts e guardar a saída.",
+        "Com a aplicação de pé, abrir http://127.0.0.1:5173/ no Chromium a 1440 × 1160 e digitar 14,00 e 2,70 nas paredes.",
+        "Ler o texto exibido de Área das paredes, Porta e janela, Área a pintar, Tinta necessária, Custo estimado e do rodapé (preço e sobra).",
+        "Fotografar o cartão Resultado (print)."
+      ],
+      "resultado_esperado": "Os testes CA11 e de formato passam. Todos os números usam vírgula decimal, nunca ponto decimal: áreas com duas casas e m² (37,80 m², 2,88 m², 34,92 m²); litros com três casas e L (6,984 L e sobra 0,216 L); custo em R$ com duas casas (R$ 379,80 e R$ 189,90 no rodapé). Aprovado: todos os textos com esse formato. Reprovado: algum número com ponto decimal, número de casas diferente ou unidade ausente ou trocada. Bloqueado: npm ci, o Chromium ou o servidor não sobem, com a saída do erro.",
+      "observado": "Teste CA11 ✓ e formato.test.ts ✓. Textos: 37,80 m², 2,88 m², 34,92 m², 6,984 L, R$ 379,80 e '2 galões de R$ 189,90. Sobram 0,216 L.': vírgula decimal, duas casas nas áreas e no custo, três nos litros, unidades m², L e R$. Peso computado no print: valores 600, rótulos 500 (relação de T1-S11-L11 cumprida). Comportamento conforme.",
+      "resultado": "aprovado",
+      "evidencias": [
+        {
+          "tipo": "texto",
+          "caminho": "textos/CT11-2.txt",
+          "descricao": "Teste CA11 ✓ e formato.test.ts ✓. Textos: 37,80 m², 2,88 m², 34,92 m², 6,984 L, R$ 379,80 e '2 galões de R$ 189,90. Sobram 0,216 L.': vírgula decimal, duas casas nas áreas e no custo, três nos litros, unidades m², L e R$. Peso computado no print: valores 600, rótulos 500 (relação de T1-S11-L11 cumprida). Comportamento conforme."
+        },
+        {
+          "tipo": "print",
+          "caminho": "prints/CT11-2.png",
+          "descricao": "Cartão Resultado com os números no formato brasileiro."
+        },
+        {
+          "tipo": "gif",
+          "caminho": "gifs/H13-2.gif",
+          "descricao": "Jornada da história H13 nesta volta (CT11), 3 quadros."
+        }
+      ],
+      "execucao_verificacao_id": "20907568-d50a-4045-a0ff-4cb892a95705",
+      "historia": "H13"
+    },
+    {
+      "codigo": "CT12",
+      "tipo": "aceite",
+      "requisito": {
+        "codigo": "CA12",
+        "texto": "A tela segue os protótipos vazio e preenchido da pasta da iniciativa; os números das imagens são ilustrativos e os resultados exibidos seguem as regras de cálculo."
+      },
+      "passos": [
+        "Registrar a máquina e o navegador: uname -a; nproc; grep -m1 'model name' /proc/cpuinfo; head -2 /etc/os-release; binário e versão do Chromium (browser.version()).",
+        "No clone, extrair os Materiais do commit 51c73629191d4892eaa68f496a696feb28500ea3: git show 51c73629191d4892eaa68f496a696feb28500ea3:.factor/iniciativas/sd-tc04-uc-01/prototipo/tela-calculadora-vazia.png > M2.png e o mesmo para tela-calculadora-preenchida.png > M1.png; conferir que medem 1440 × 1160.",
+        "Com a aplicação de pé, abrir http://127.0.0.1:5173/ no Chromium, viewport 1440 × 1160, deviceScaleFactor 1, sem digitar nada, e gravar a captura da página (captura-vazia.png, print 1).",
+        "Para cada linha das seções T1-S01 a T1-S09 da Especificação 2bd2565a, medir o aspecto que a linha cobra: texto pelo conteúdo; cor, fonte (tamanho, peso, espaçamento entre letras, altura de linha), borda, raio e sombra por getComputedStyle; posição e tamanho por getBoundingClientRect e pela caixa de tinta na captura contra M2.png; registrar, por linha, o esperado, o obtido e ok ou diferença.",
+        "Nas linhas das ressalvas, registrar a medida exata: T1-S01-L6, L9 e L13; T1-S02-L5 e L10; T1-S03-L7, L9 e L12; T1-S05-L3 e L15; T1-S06-L12; T1-S07-L7; T1-S08 (largura de LIMPAR e início de 1,20 e 1,00); T1-S09-L3 e L8.",
+        "Digitar 14,00 em Comprimento total das paredes e 2,70 em Altura das paredes (resto como abre: porta 0,80 × 2,10, janela 1,20 × 1,00, Fosco Sempre Limpo, 2 demãos) e gravar a captura (captura-preenchida.png, print 2).",
+        "Para cada linha das seções T1-S10 a T1-S13 da Especificação b47d2ba2, medir como no passo 4, contra M1.png; registrar a medida exata de T1-S10-L6, L8 e L11; T1-S11-L11, L12 e L14 (com font-size e letter-spacing computados de .detalhe-valor); T1-S12-L3; T1-S13-L4, L6 e L7.",
+        "Para T1-S12-L4, fazer a diferença de pixels entre captura-vazia.png e captura-preenchida.png fora de x 821 a 1303 / y 312 a 895 e de x 178 a 513 / y 670 a 683, e contar os pixels diferentes.",
+        "Registrar o font-weight computado de cada texto das 13 seções; para cada linha que cobra peso por relação (mesmo peso, mais pesado, mais leve), conferir a relação pelos valores computados (normal 400, médio 500, seminegrito 600, negrito 700); para as linhas sem valor de peso escrito, registrar o computado e a falta (Especificação de interface b62cf36e, faltas), sem comparar espessura de traço entre o print e a captura.",
+        "Montar um recorte lado a lado captura × Material por seção (13 recortes: T1-S01 a T1-S09 com M2, T1-S10 a T1-S13 com M1) e fotografar cada um (prints 3 a 15).",
+        "Como apoio, rodar npm run test:e2e -- tests/e2e/prototipo.spec.ts e guardar a saída."
+      ],
+      "resultado_esperado": "Cada seção igual às linhas da Especificação de tela e ao print do Material: T1-S01, T1-S02, T1-S03, T1-S04, T1-S05, T1-S06, T1-S07, T1-S08 e T1-S09 (estado vazio) iguais às 117 linhas da Especificação 2bd2565a e a M2; T1-S10, T1-S11, T1-S12 e T1-S13 (estado sucesso) iguais às 43 linhas da Especificação b47d2ba2 e a M1, com os valores das regras e não os da imagem (2 galões de 3,6 L; Fosco Sempre Limpo · 2 demãos; 37,80 m²; 2,88 m²; 34,92 m²; 6,984 L; R$ 379,80; 2 galões de R$ 189,90. Sobram 0,216 L.); T1-S12-L4 com zero pixels diferentes fora das caixas; toda relação de peso escrita cumprida pelo valor computado. Aprovado: nenhuma linha com diferença visível lado a lado e nenhum valor computado diferente do escrito na linha; diferença medida que não se distingue a olho com captura e Material lado a lado fica registrada com a linha e a medida e vai ao PM (tolerância dos itens TEL-T1-S01 a TEL-T1-S13 da Lista de conferência 9785f6dc). Reprovado: alguma linha com diferença visível (seção, ordem, texto, componente, disposição, alinhamento, cor, destaque, borda, largura) ou com valor computado diferente do escrito, citando o código da linha. Bloqueado: o Chromium não abre a 1440 × 1160, a aplicação não sobe ou os Materiais não se extraem do commit, com a saída do erro.",
+      "observado": "Comportamento e aparência conformes. 115 conferências de valor escrito (cores, bordas, raios, sombras, tamanhos e relações de peso), 0 diferentes. T1-S11-L11: valores do detalhamento font-weight 600, rótulos 500: a relação escrita \"mais pesados que os rótulos\" se cumpre; \"negrito\" não tem valor absoluto escrito (Especificações 2bd2565a e b47d2ba2, faltas: \"pesos cobrados por relação\"), e o computado fica registrado sem comparar espessura de traço. T1-S01-L7: Suvinil 800, mais pesado que todos os outros (cumprida). Posições e caixas de tinta das 13 seções com 0 a 2 px de diferença do Material, sem diferença visível lado a lado (ressalvas A4 a A12, A18 e A21 medidas no commit entregue). T1-S12-L4: 0 pixels diferentes. Esta execução não confirma o DF1 (registrado na primeira execução do CT12 com a leitura negrito = 700).",
+      "resultado": "aprovado",
+      "evidencias": [
+        {
+          "tipo": "texto",
+          "caminho": "textos/CT12-2.txt",
+          "descricao": "Máquina e Chromium 136.0.7103.113; M1 e M2 extraídos do commit 51c73629 (1440 × 1160); caixas de tinta captura × material das 73 linhas medidas (diferenças de 0 a 2 px, as mesmas da primeira execução, nenhuma visível lado a lado), pixels de bordas e fundos iguais ao material, T1-S12-L4 com 0 pixels diferentes; relações de peso com o computado; apoio: os 3 testes CA12 de prototipo.spec.ts ✓."
+        },
+        {
+          "tipo": "texto",
+          "caminho": "textos/CT12-estilo-2.json",
+          "descricao": "getComputedStyle e document.fonts (Work Sans 300, 500, 600, 700, 800 carregadas): 115 conferências contra valores escritos, 0 diferentes. Pesos conferidos só pelas relações escritas: as Especificações 2bd2565a e b47d2ba2 registram em faltas 'Família tipográfica e pesos numéricos: sem fonte escrita; pesos cobrados por relação.'. T1-S11-L11: valores 600 > rótulos 500 (cumprida); T1-S01-L7: Suvinil 800 > todos os outros (cumprida); T1-S06-L3: Paredes 700 > rótulo 500; T1-S13-L6: valor do custo 700 > Custo estimado 600. 'Negrito' sem valor absoluto escrito: o computado fica registrado (fonte_computada_por_texto), sem comparação de espessura de traço."
+        },
+        {
+          "tipo": "texto",
+          "caminho": "textos/CT12-medidas-2.json",
+          "descricao": "Medidas brutas: caixas de tinta, faixas de caracteres, pixels e a diferença T1-S12-L4."
+        },
+        {
+          "tipo": "print",
+          "caminho": "prints/CT12-2.png",
+          "descricao": "Janela 1440 × 720 do estado vazio."
+        },
+        {
+          "tipo": "print",
+          "caminho": "prints/CT12-p2-2.png",
+          "descricao": "Janela 1440 × 720 do estado preenchido (14,00 × 2,70)."
+        },
+        {
+          "tipo": "print",
+          "caminho": "prints/CT12-captura-vazia-2.png",
+          "descricao": "Captura 1440 × 1160 do estado vazio (comparada com M2)."
+        },
+        {
+          "tipo": "print",
+          "caminho": "prints/CT12-captura-preenchida-2.png",
+          "descricao": "Captura 1440 × 1160 do estado preenchido (comparada com M1)."
+        },
+        {
+          "tipo": "print",
+          "caminho": "prints/CT12-T1-S01-2.png",
+          "descricao": "T1-S01 captura × M2: igual; diferenças de até 1 px."
+        },
+        {
+          "tipo": "print",
+          "caminho": "prints/CT12-T1-S02-2.png",
+          "descricao": "T1-S02 captura × M2: igual; itens e sublinhado com 1 a 2 px de diferença."
+        },
+        {
+          "tipo": "print",
+          "caminho": "prints/CT12-T1-S03-2.png",
+          "descricao": "T1-S03 captura × M2: igual; diferenças de 1 px."
+        },
+        {
+          "tipo": "print",
+          "caminho": "prints/CT12-T1-S04-2.png",
+          "descricao": "T1-S04 captura × M2: cartões nas mesmas posições e tamanhos."
+        },
+        {
+          "tipo": "print",
+          "caminho": "prints/CT12-T1-S05-2.png",
+          "descricao": "T1-S05 captura × M2: cápsulas idênticas; título 1 px."
+        },
+        {
+          "tipo": "print",
+          "caminho": "prints/CT12-T1-S06-2.png",
+          "descricao": "T1-S06 captura × M2: igual; placeholder e unidade 1 px."
+        },
+        {
+          "tipo": "print",
+          "caminho": "prints/CT12-T1-S07-2.png",
+          "descricao": "T1-S07 captura × M2: igual; valores 1 px."
+        },
+        {
+          "tipo": "print",
+          "caminho": "prints/CT12-T1-S08-2.png",
+          "descricao": "T1-S08 captura × M2: igual; LIMPAR 1 px mais largo de cada lado."
+        },
+        {
+          "tipo": "print",
+          "caminho": "prints/CT12-T1-S09-2.png",
+          "descricao": "T1-S09 captura × M2: igual; 1 px."
+        },
+        {
+          "tipo": "print",
+          "caminho": "prints/CT12-T1-S10-2.png",
+          "descricao": "T1-S10 captura × M1: igual; 2 e 'galões' 1 px à direita."
+        },
+        {
+          "tipo": "print",
+          "caminho": "prints/CT12-T1-S11-2.png",
+          "descricao": "T1-S11 captura × M1: textos, ordem e faixas de y iguais; valores (font-weight 600, rótulos 500) começam 2 px à esquerda e terminam em x 1275 (material 1274)."
+        },
+        {
+          "tipo": "print",
+          "caminho": "prints/CT12-T1-S12-2.png",
+          "descricao": "T1-S12 captura × M1: 14,00 e 2,70 iguais; 1 px."
+        },
+        {
+          "tipo": "print",
+          "caminho": "prints/CT12-T1-S13-2.png",
+          "descricao": "T1-S13 captura × M1: igual; diferenças de 1 a 2 px."
+        },
+        {
+          "tipo": "gif",
+          "caminho": "gifs/H14-2.gif",
+          "descricao": "Jornada da história H14 nesta volta (CT12, CT18), 8 quadros."
+        }
+      ],
+      "execucao_verificacao_id": "58e09a95-a2e0-407c-a375-ff3fa252c2ef",
+      "historia": "H14"
+    },
+    {
+      "codigo": "CT13",
+      "tipo": "aceite",
+      "requisito": {
+        "codigo": "CA13",
+        "texto": "A calculadora volta ao estado de abertura e nenhum dado da sessão permanece guardado após recarregar ou fechar a página."
+      },
+      "passos": [
+        "Rodar npm run test:e2e -- tests/e2e/privacidade.spec.ts -g \"CA13:\" e guardar a saída (2 testes: recarregar; fechar e reabrir).",
+        "Com a aplicação de pé, abrir http://127.0.0.1:5173/ no Chromium a 1440 × 1160; digitar 14,00 e 2,70 nas paredes; selecionar Toque Fosco Completo e a demão 3; fotografar a Tela T1 (print 1).",
+        "Recarregar a página (F5); ler os seis campos, as escolhas e o cartão Resultado; no console, ler localStorage.length, sessionStorage.length, document.cookie e await indexedDB.databases(); fotografar a Tela T1 (print 2).",
+        "Preencher de novo como no passo 2, fechar a aba, abrir uma aba nova no mesmo navegador em http://127.0.0.1:5173/; ler os campos, as escolhas, o cartão Resultado e os mesmos armazenamentos do passo 3; fotografar a Tela T1 (print 3)."
+      ],
+      "resultado_esperado": "Os 2 testes CA13 passam. Depois de recarregar (print 2) e depois de fechar e reabrir (print 3), a calculadora está no estado de abertura (paredes vazias, porta 0,80 × 2,10, janela 1,20 × 1,00, Fosco Sempre Limpo, 2 demãos, sem resultado e com a orientação de paredes) e nenhum dado da sessão fica guardado: localStorage.length 0, sessionStorage.length 0, document.cookie vazio e indexedDB.databases() lista vazia. Aprovado: tudo isso observado. Reprovado: alguma medida ou escolha volta preenchida ou algum armazenamento guarda dado. Bloqueado: npm ci, o Chromium ou o servidor não sobem, com a saída do erro.",
+      "observado": "2 testes CA13 ✓. Depois de recarregar e depois de fechar e reabrir: paredes vazias, porta 0,80 e 2,10, janela 1,20 e 1,00, Fosco Sempre Limpo e 2 demãos, só a orientação; localStorage 0, sessionStorage 0, cookie '', indexedDB []. Peso computado no print 1: valores 600, rótulos 500 (relação de T1-S11-L11 cumprida). Comportamento conforme.",
+      "resultado": "aprovado",
+      "evidencias": [
+        {
+          "tipo": "texto",
+          "caminho": "textos/CT13-2.txt",
+          "descricao": "2 testes CA13 ✓. Depois de recarregar e depois de fechar e reabrir: paredes vazias, porta 0,80 e 2,10, janela 1,20 e 1,00, Fosco Sempre Limpo e 2 demãos, só a orientação; localStorage 0, sessionStorage 0, cookie '', indexedDB []. Peso computado no print 1: valores 600, rótulos 500 (relação de T1-S11-L11 cumprida). Comportamento conforme."
+        },
+        {
+          "tipo": "print",
+          "caminho": "prints/CT13-2.png",
+          "descricao": "Print 1: preenchido (14,00 × 2,70, Toque Fosco Completo, 3 demãos)."
+        },
+        {
+          "tipo": "print",
+          "caminho": "prints/CT13-p2-2.png",
+          "descricao": "Print 2: depois de recarregar, estado de abertura."
+        },
+        {
+          "tipo": "print",
+          "caminho": "prints/CT13-p3-2.png",
+          "descricao": "Print 3: depois de fechar e reabrir, estado de abertura."
+        },
+        {
+          "tipo": "gif",
+          "caminho": "gifs/H12-2.gif",
+          "descricao": "Jornada da história H12 nesta volta (CT10, CT13), 6 quadros."
+        }
+      ],
+      "execucao_verificacao_id": "62a85ad9-ed7f-4595-b417-bbd49cff7e83",
+      "historia": "H12"
+    },
+    {
+      "codigo": "CT14",
+      "tipo": "aceite",
+      "requisito": {
+        "codigo": "CA14",
+        "texto": "A calculadora pode ser usada sem login e nenhum dado pessoal é solicitado ou tratado durante seu uso."
+      },
+      "passos": [
+        "Rodar npm run test:e2e -- tests/e2e/privacidade.spec.ts -g \"CA14:\" e guardar a saída.",
+        "Com a aplicação de pé, abrir http://127.0.0.1:5173/ no Chromium a 1440 × 1160 numa janela anônima, com a aba Rede do DevTools gravando; fotografar a Tela T1 ao abrir (print 1).",
+        "Listar todos os campos de entrada da página (input, select, textarea, com tipo, rótulo e autocomplete) e procurar formulário de login, senha, e-mail, nome, telefone ou documento.",
+        "Digitar 14,00 e 2,70 nas paredes e trocar a linha para Rende & Cobre Muito; fotografar a Tela T1 com o resultado (print 2).",
+        "Exportar a lista de requisições da aba Rede (método, endereço, corpo) feitas desde a abertura."
+      ],
+      "resultado_esperado": "O teste CA14 passa. A calculadora é usada sem login (nenhuma tela ou pedido de autenticação entre os prints 1 e 2); os únicos campos são as seis medidas (Comprimento total das paredes, Altura das paredes, Largura e Altura da porta, Largura e Altura da janela) e as escolhas de linha e demãos; nenhum dado pessoal é pedido; as requisições são só GET da própria origem 127.0.0.1:5173, sem corpo, e nenhuma leva as medidas digitadas. Aprovado: tudo isso observado. Reprovado: há login, campo de dado pessoal ou requisição que envia dado para fora ou com corpo. Bloqueado: npm ci, o Chromium ou o servidor não sobem, com a saída do erro.",
+      "observado": "Teste CA14 ✓. Contexto novo, sem sessão: nenhuma tela de login; 6 inputs type=text (as seis medidas), 0 formulários, nenhum texto de login, senha, e-mail, telefone ou documento; requisições todas GET de http://127.0.0.1:5173/, sem corpo. Peso computado no print 2: valores 600, rótulos 500 (relação de T1-S11-L11 cumprida). Comportamento conforme.",
+      "resultado": "aprovado",
+      "evidencias": [
+        {
+          "tipo": "texto",
+          "caminho": "textos/CT14-2.txt",
+          "descricao": "Teste CA14 ✓. Contexto novo, sem sessão: nenhuma tela de login; 6 inputs type=text (as seis medidas), 0 formulários, nenhum texto de login, senha, e-mail, telefone ou documento; requisições todas GET de http://127.0.0.1:5173/, sem corpo. Peso computado no print 2: valores 600, rótulos 500 (relação de T1-S11-L11 cumprida). Comportamento conforme."
+        },
+        {
+          "tipo": "print",
+          "caminho": "prints/CT14-2.png",
+          "descricao": "Print 1: Tela T1 ao abrir, sem login."
+        },
+        {
+          "tipo": "print",
+          "caminho": "prints/CT14-p2-2.png",
+          "descricao": "Print 2: 14,00 × 2,70 com Rende & Cobre Muito, resultado sem pedido de dado pessoal."
+        },
+        {
+          "tipo": "gif",
+          "caminho": "gifs/H5-2.gif",
+          "descricao": "Jornada da história H5 nesta volta (CT1 e CT14), 4 quadros."
+        }
+      ],
+      "execucao_verificacao_id": "df94031a-5054-44af-a077-0dff6ab097e2",
+      "historia": "H5"
+    },
+    {
+      "codigo": "CT15",
+      "tipo": "nao_funcional",
+      "requisito": {
+        "codigo": "RNF1",
+        "texto": "Menos de 1 segundo entre a mudança de qualquer campo e a atualização do resultado; a fonte não especifica carga adicional."
+      },
+      "passos": [
+        "Registrar a máquina e o navegador: uname -a; nproc; grep -m1 'model name' /proc/cpuinfo; head -2 /etc/os-release; binário e versão do Chromium (browser.version()).",
+        "Com a aplicação de pé (npm run dev -- --host 127.0.0.1 --port 5173), abrir http://127.0.0.1:5173/ no Chromium por Playwright, viewport 1440 × 1160, e digitar 14,00 e 2,70 nas paredes.",
+        "Instalar na página um MutationObserver no cartão Resultado que grava performance.now() na primeira mudança de texto depois de cada ação; antes de cada ação, gravar t0 = performance.now() na página; tempo da ação = t1 − t0.",
+        "Medir, uma a uma, sem clicar em nada além da própria ação: Comprimento total 14,00 → 15,00; Altura das paredes 2,70 → 2,80; Largura da porta 0,80 → 0,90; Altura da porta 2,10 → 2,00; Largura da janela 1,20 → 1,50; Altura da janela 1,00 → 1,20.",
+        "Voltar às medidas 14,00 × 2,70, porta 0,80 × 2,10 e janela 1,20 × 1,00; medir a troca de linha para Toque Fosco Completo e depois a troca de demãos para 3.",
+        "Repetir os passos 4 e 5 mais duas vezes (3 medidas por ação) e gravar a tabela ação × tempo (ms) e o texto do resultado depois de cada ação.",
+        "Ler o resultado final com Toque Fosco Completo e 3 demãos."
+      ],
+      "resultado_esperado": "Menos de 1 segundo entre a mudança de qualquer campo e a atualização do resultado (RNF1, criterio_mensuravel): cada uma das 24 medidas (6 campos, linha e demãos, 3 vezes) abaixo de 1000 ms, na máquina e no Chromium do passo 1, e o resultado muda sem clique em botão; com Toque Fosco Completo e 3 demãos o resultado final é 11,640 L, 4 galões de 3,6 L e R$ 879,60 (34,92 × 3 ÷ 9). Aprovado: todas abaixo de 1000 ms. Reprovado: alguma medida ≥ 1000 ms ou o resultado não muda depois da ação. Bloqueado: o Chromium ou a aplicação não sobem, ou a máquina não pôde ser identificada, com a saída do erro.",
+      "observado": "24 medidas, todas abaixo de 1000 ms (maior 32 ms), sem clique em botão; final Toque Fosco Completo e 3 demãos: 11,640 L, 4 galões de 3,6 L, R$ 879,60. Máquina Linux x86_64, 48 CPUs AMD EPYC 9254, Alpine; Chromium 136.0.7103.113.",
+      "resultado": "aprovado",
+      "evidencias": [
+        {
+          "tipo": "texto",
+          "caminho": "textos/CT15.txt",
+          "descricao": "Máquina e tabela ação × tempo."
+        }
+      ],
+      "execucao_verificacao_id": "c847a642-122a-4b3c-9295-5318e571f213"
+    },
+    {
+      "codigo": "CT16",
+      "tipo": "nao_funcional",
+      "requisito": {
+        "codigo": "RNF2",
+        "texto": "Zero dados pessoais solicitados ou tratados durante o uso da calculadora."
+      },
+      "passos": [
+        "No clone, rodar grep -rnE \"<input|<textarea|<select|<form|type=\\\"(email|password|tel)\\\"|autocomplete\" src e guardar a saída.",
+        "No clone, rodar grep -rnE \"fetch\\(|XMLHttpRequest|sendBeacon|WebSocket|axios|navigator\\.(geolocation|contacts)\" src e guardar a saída.",
+        "Com a aplicação de pé, abrir http://127.0.0.1:5173/ no Chromium a 1440 × 1160 com a gravação de rede ligada (Playwright page.on('request') ou aba Rede do DevTools).",
+        "Preencher as seis medidas (14,00; 2,70; 0,80; 2,10; 1,20; 1,00), trocar a linha para Toque Fosco Completo e as demãos para 3, e clicar em LIMPAR.",
+        "Listar os campos de entrada da página (tipo e rótulo) e exportar todas as requisições feitas desde a abertura (método, endereço, corpo)."
+      ],
+      "resultado_esperado": "Zero dados pessoais solicitados ou tratados durante o uso da calculadora (RNF2, criterio_mensuravel): o código e a página só têm os seis campos de medida e as escolhas de linha e demãos, sem campo de nome, e-mail, senha, telefone, documento ou localização e sem formulário de login; não há chamada de envio de dados (fetch, XMLHttpRequest, sendBeacon, WebSocket); as requisições são só GET dos arquivos da própria origem 127.0.0.1:5173, sem corpo. Aprovado: zero dado pessoal pedido ou enviado. Reprovado: qualquer campo de dado pessoal, login ou requisição que envie dado. Bloqueado: o clone, o Chromium ou a aplicação não sobem, com a saída do erro.",
+      "observado": "Código: só o input de CampoMedida.tsx; nenhuma chamada de envio de dados. Página: 6 campos de medida; 34 requisições GET da própria origem, sem corpo. Zero dado pessoal.",
+      "resultado": "aprovado",
+      "evidencias": [
+        {
+          "tipo": "texto",
+          "caminho": "textos/CT16.txt",
+          "descricao": "Grep no código, campos e requisições."
+        }
+      ],
+      "execucao_verificacao_id": "bb2b245c-a77a-4b56-bf83-903e1c6664d0"
+    },
+    {
+      "codigo": "CT17",
+      "tipo": "nao_funcional",
+      "requisito": {
+        "codigo": "RNF3",
+        "texto": "Zero dados da sessão permanecem guardados após fechar ou recarregar a página."
+      },
+      "passos": [
+        "Abrir http://127.0.0.1:5173/ no Chromium por Playwright, viewport 1440 × 1160; ler localStorage.length, sessionStorage.length, document.cookie, await indexedDB.databases() e caches.keys() (linha de base).",
+        "Preencher 14,00 e 2,70 nas paredes, 0,90 e 2,00 na porta, 1,50 e 1,20 na janela; selecionar Toque Fosco Completo e a demão 3.",
+        "Recarregar a página; ler os seis campos, a linha, as demãos e o cartão Resultado, e de novo os armazenamentos do passo 1; listar também context.cookies() e context.storageState().",
+        "Preencher de novo como no passo 2; fechar a página (page.close()), abrir uma página nova no mesmo contexto em http://127.0.0.1:5173/ e repetir as leituras do passo 3.",
+        "Guardar a saída de cada leitura em texto."
+      ],
+      "resultado_esperado": "Zero dados da sessão permanecem guardados após fechar ou recarregar a página (RNF3, criterio_mensuravel): depois de recarregar e depois de fechar e reabrir, a página está no estado de abertura (paredes vazias, porta 0,80 × 2,10, janela 1,20 × 1,00, Fosco Sempre Limpo, 2 demãos, sem resultado) e localStorage.length 0, sessionStorage.length 0, document.cookie vazio, indexedDB.databases() vazia, caches.keys() vazia, context.cookies() vazio e storageState sem origem com dados. Aprovado: zero dado guardado nas duas situações. Reprovado: qualquer medida ou escolha volta preenchida ou qualquer armazenamento guarda dado. Bloqueado: o Chromium ou a aplicação não sobem, com a saída do erro.",
+      "observado": "Chamada 'node /tmp/evid/casos2.cjs CT17' com a aplicação de pé em http://127.0.0.1:5173/; contexto (chromium.launch, newContext 1440×1160) e a sequência literal de chamadas Playwright da função CT17 (abrir, ler armazenamento, preencher as seis medidas e escolhas, page.reload, ler; preencher, page.close, ctx.newPage, abrir, ler; ctx.cookies e ctx.storageState); saída literal: base, depois de recarregar e depois de fechar e reabrir com localStorage 0, sessionStorage 0, cookie '', indexedDB [], caches [], cookies [], storageState {cookies: [], origins: []}; página no estado de abertura nas duas situações. Zero dado guardado.",
+      "resultado": "aprovado",
+      "evidencias": [
+        {
+          "tipo": "texto",
+          "caminho": "textos/CT17-2.txt",
+          "descricao": "Chamada 'node /tmp/evid/casos2.cjs CT17' com a aplicação de pé em http://127.0.0.1:5173/; contexto (chromium.launch, newContext 1440×1160) e a sequência literal de chamadas Playwright da função CT17 (abrir, ler armazenamento, preencher as seis medidas e escolhas, page.reload, ler; preencher, page.close, ctx.newPage, abrir, ler; ctx.cookies e ctx.storageState); saída literal: base, depois de recarregar e depois de fechar e reabrir com localStorage 0, sessionStorage 0, cookie '', indexedDB [], caches [], cookies [], storageState {cookies: [], origins: []}; página no estado de abertura nas duas situações. Zero dado guardado."
+        }
+      ],
+      "execucao_verificacao_id": "64e53483-3306-4443-8097-44083c6263e3"
+    },
+    {
+      "codigo": "CT18",
+      "tipo": "nao_funcional",
+      "requisito": {
+        "codigo": "RNF4",
+        "texto": "Conferir em 1 navegador, Chromium, com largura de 1440 px; outros navegadores e larguras menores não são exigidos nesta entrega."
+      },
+      "passos": [
+        "Registrar a máquina e o navegador: uname -a; nproc; grep -m1 'model name' /proc/cpuinfo; head -2 /etc/os-release; o caminho do binário do Chromium (browserType.executablePath()) e a versão (browser.version()).",
+        "Abrir http://127.0.0.1:5173/ no Chromium com viewport 1440 × 1160, sem emulação de dispositivo de outro navegador; ler navigator.userAgent, navigator.userAgentData.brands, window.innerWidth e window.devicePixelRatio.",
+        "Fotografar a Tela T1 no estado vazio (print 1) e comparar, de olho, com o Material M2 (.factor/iniciativas/sd-tc04-uc-01/prototipo/tela-calculadora-vazia.png, commit 51c73629191d4892eaa68f496a696feb28500ea3).",
+        "Percorrer os fluxos: digitar 14,00 e 2,70 nas paredes; fotografar o estado preenchido (print 2) e comparar, de olho, com o Material M1 (tela-calculadora-preenchida.png, mesmo commit); trocar a linha para Rende & Cobre Muito e as demãos para 3; digitar 1,00 × 1,00 nas paredes; clicar em LIMPAR; anotar se algum passo não pôde ser feito.",
+        "Rodar npm run test:e2e e guardar o total de testes do projeto chromium que passaram."
+      ],
+      "resultado_esperado": "Conferir em 1 navegador, Chromium, com largura de 1440 px (RNF4, criterio_mensuravel): o binário é um Chromium (caminho e versão registrados), userAgentData.brands traz Chromium, window.innerWidth = 1440; todos os fluxos (medidas, resultado, troca de linha e demãos, orientação de aberturas, LIMPAR) funcionam nesse navegador e os estados vazio e preenchido aparecem com a disposição de M2 e M1 (a conferência linha a linha é a do CT12); o npm run test:e2e passa no projeto chromium. Aprovado: tudo isso observado. Reprovado: algum fluxo não funciona no Chromium a 1440 px ou a largura efetiva não é 1440. Bloqueado: não há Chromium instalável no ambiente ou a aplicação não sobe, com a saída do erro.",
+      "observado": "Binário /usr/lib/chromium/chromium, Chromium 136.0.7103.113 (o headless shell do Playwright 1.66 aponta para ele); userAgentData.brands com Chromium, innerWidth 1440, devicePixelRatio 1. Fluxos medidas, resultado, troca de linha e demãos, orientação de aberturas (1,00 × 1,00) e LIMPAR funcionaram. E2E_WORKERS=1 npm run test:e2e: 33 passed no projeto chromium. Peso computado no print 2: valores 600, rótulos 500 (relação de T1-S11-L11 cumprida). Comportamento conforme.",
+      "resultado": "aprovado",
+      "evidencias": [
+        {
+          "tipo": "texto",
+          "caminho": "textos/CT18-2.txt",
+          "descricao": "Binário /usr/lib/chromium/chromium, Chromium 136.0.7103.113 (o headless shell do Playwright 1.66 aponta para ele); userAgentData.brands com Chromium, innerWidth 1440, devicePixelRatio 1. Fluxos medidas, resultado, troca de linha e demãos, orientação de aberturas (1,00 × 1,00) e LIMPAR funcionaram. E2E_WORKERS=1 npm run test:e2e: 33 passed no projeto chromium. Peso computado no print 2: valores 600, rótulos 500 (relação de T1-S11-L11 cumprida). Comportamento conforme."
+        },
+        {
+          "tipo": "print",
+          "caminho": "prints/CT18-2.png",
+          "descricao": "Print 1: estado vazio, mesma disposição de M2."
+        },
+        {
+          "tipo": "print",
+          "caminho": "prints/CT18-p2-2.png",
+          "descricao": "Print 2: estado preenchido (14,00 × 2,70), mesma disposição de M1."
+        },
+        {
+          "tipo": "gif",
+          "caminho": "gifs/H14-2.gif",
+          "descricao": "Jornada da história H14 nesta volta (CT12, CT18), 8 quadros."
+        }
+      ],
+      "execucao_verificacao_id": "cfec56ff-543e-43b7-8705-c6c2b7335a49",
+      "historia": "H14"
+    }
+  ],
+  "defeitos": [
+    {
+      "codigo": "DF1",
+      "severidade": "alta",
+      "status": "encerrado",
+      "caso_teste_codigo": "CT12",
+      "resumo": "T1-S11-L11 pede os valores do detalhamento 'negrito, mais pesados que os rótulos' (negrito = 700 pela tabela do CSS). O computado dos quatro valores (37,80 m², 2,88 m², 34,92 m², 6,984 L) é font-weight 600 (seminegrito), font-size 17px, letter-spacing -0.8px; rótulos 500 (textos/CT12-estilo.json). A altura dos dígitos cumpre a linha (3 de 37,80 de y 514 a 525). Na captura os valores começam 2 px à esquerda do material (x 1210 contra 1212) e terminam em x 1275 contra 1274 (textos/CT12.txt; recorte lado a lado prints/CT12-T1-S11.png; captura prints/CT12-captura-preenchida.png).",
+      "casos_ligados": [
+        "CT1",
+        "CT4",
+        "CT5",
+        "CT6",
+        "CT7",
+        "CT9",
+        "CT10",
+        "CT11",
+        "CT13",
+        "CT14",
+        "CT18"
+      ]
+    }
+  ],
+  "aceite_pm": {
+    "resultado": "aceito",
+    "avaliador": "Italo Domingues, Sponsor e PM da iniciativa",
+    "observacoes": "Entrega aceita. O DF1 não é defeito: valores em 600 e rótulos em 500 cumprem 'mais pesados que os rótulos'. 'Negrito' vale como 700 ou mais onde o protótipo não fixa valor; Suvinil em 800 está certo. Aceito de forma explícita as 2 pendências do juiz (RNF1/CT15 e RNF2/CT16), faltas do pacote de evidências, não do software. O singular '1 galões' e '1 demãos' (A14) é aceito como está. A tela ficou no padrão do protótipo nos estados vazio e preenchido. Sem ressalvas.",
+    "data": "2026-12-14T12:42:54-03:00"
   }
- ],
- "historias": [
-  {
-   "codigo": "H5",
-   "titulo": "Como consumidor, quero informar as medidas das paredes, de uma porta e de uma janela para estimar a pintura de um cômodo. A entrada se limita a um cômodo, uma porta e uma janela.",
-   "gif": "gifs/H5-2.gif"
-  },
-  {
-   "codigo": "H6",
-   "titulo": "Como consumidor, quero escolher a linha de tinta e o número de demãos para obter a estimativa correspondente, dentro das opções e do catálogo do PRD.",
-   "gif": "gifs/H6.gif"
-  },
-  {
-   "codigo": "H7",
-   "titulo": "Como consumidor, quero ver as áreas das paredes, das aberturas e a área a pintar para conhecer a superfície considerada na estimativa do cômodo.",
-   "gif": "gifs/H7-2.gif"
-  },
-  {
-   "codigo": "H8",
-   "titulo": "Como consumidor, quero ver os litros necessários, a quantidade de galões, o custo e a sobra para estimar a compra. A versão considera somente galões de 3,6 L.",
-   "gif": "gifs/H8-2.gif"
-  },
-  {
-   "codigo": "H9",
-   "titulo": "Como consumidor, quero que o resultado seja atualizado automaticamente quando altero um campo para acompanhar a estimativa, com atualização em menos de 1 segundo.",
-   "gif": "gifs/H9-2.gif"
-  },
-  {
-   "codigo": "H10",
-   "titulo": "Como consumidor, quero receber orientação em vez de resultado quando faltarem as medidas necessárias das paredes, para saber que o cálculo ainda não está disponível.",
-   "gif": "gifs/H10.gif"
-  },
-  {
-   "codigo": "H11",
-   "titulo": "Como consumidor, quero receber orientação em vez de resultado quando as áreas da porta e da janela forem iguais ou superiores às das paredes, para não usar uma estimativa inviável.",
-   "gif": "gifs/H11-2.gif"
-  },
-  {
-   "codigo": "H12",
-   "titulo": "Como consumidor, quero usar Limpar para restaurar a tela ao estado de abertura e começar novamente dentro do escopo de um cômodo.",
-   "gif": "gifs/H12-2.gif"
-  },
-  {
-   "codigo": "H13",
-   "titulo": "Como consumidor, quero ver os números e unidades no formato brasileiro para compreender as medidas e os resultados da calculadora.",
-   "gif": "gifs/H13-2.gif"
-  },
-  {
-   "codigo": "H14",
-   "titulo": "Como consumidor, quero usar a calculadora em uma tela conforme os protótipos preenchido e vazio da iniciativa, para informar medidas e consultar a estimativa. Os números do protótipo são ilustrativos; a conferência é em 1440 px no Chromium.",
-   "gif": "gifs/H14-2.gif"
-  }
- ],
- "casos": [
-  {
-   "codigo": "CT1",
-   "tipo": "aceite",
-   "requisito": {
-    "codigo": "CA1",
-    "texto": "A tela permite informar as seis medidas de um único cômodo, com uma porta e uma janela; inicialmente as paredes estão vazias, a porta mede 0,80 × 2,10 m e a janela 1,20 × 1,00 m."
-   },
-   "passos": [
-    "No clone, rodar npm run test:e2e -- tests/e2e/medidas.spec.ts -g \"CA1:\" e guardar a saída (teste 'CA1: seis medidas de um único cômodo, com uma porta e uma janela, e valores de abertura').",
-    "Rodar npm test -- --run tests/unit/estado.test.ts e guardar a saída (RN1, RN2, RN6).",
-    "Com a aplicação de pé, abrir http://127.0.0.1:5173/ no Chromium a 1440 × 1160, sem digitar nada.",
-    "Contar os campos de medida e ler o valor de cada um: Comprimento total das paredes, Altura das paredes, Largura da porta, Altura da porta, Largura da janela, Altura da janela; contar os grupos Porta e Janela.",
-    "Fotografar a Tela T1 inteira no estado de abertura (print 1).",
-    "Digitar 14,00 em Comprimento total das paredes, 2,70 em Altura das paredes, 0,90 em Largura da porta, 2,00 em Altura da porta, 1,50 em Largura da janela e 1,20 em Altura da janela.",
-    "Fotografar a Tela T1 inteira com as seis medidas preenchidas (print 2)."
-   ],
-   "resultado_esperado": "O teste CA1 passa (1 passed) e o de unidade passa. Na tela há exatamente seis campos de medida de um único cômodo, com um grupo Porta e um grupo Janela; ao abrir, Comprimento total e Altura das paredes estão vazios, a porta mostra 0,80 × 2,10 e a janela 1,20 × 1,00; os seis campos aceitam 14,00, 2,70, 0,90, 2,00, 1,50 e 1,20 e mostram esses valores no print 2. Aprovado: tudo isso observado. Reprovado: o teste falha, falta ou sobra campo, há mais de uma porta ou janela, um valor inicial difere ou um campo não aceita a medida. Bloqueado: npm ci, o Chromium ou o servidor não sobem, com a saída do erro.",
-   "observado": "E2E_WORKERS=1 npm run test:e2e: 'CA1: seis medidas de um único cômodo...' ✓ (33 passed); npm test -- --run: estado.test.ts ✓. Navegador: 6 campos de medida (Paredes, Porta, Janela); ao abrir paredes vazias, porta 0,80 × 2,10, janela 1,20 × 1,00; os seis campos aceitaram 14,00, 2,70, 0,90, 2,00, 1,50 e 1,20. Peso computado no print 2: valores do detalhamento font-weight 600, rótulos 500 (relação de T1-S11-L11 cumprida; as Especificações de tela registram 'pesos cobrados por relação', sem valor absoluto escrito). Comportamento conforme.",
-   "resultado": "aprovado",
-   "evidencias": [
-    {
-     "tipo": "texto",
-     "caminho": "textos/CT1-2.txt",
-     "descricao": "E2E_WORKERS=1 npm run test:e2e: 'CA1: seis medidas de um único cômodo...' ✓ (33 passed); npm test -- --run: estado.test.ts ✓. Navegador: 6 campos de medida (Paredes, Porta, Janela); ao abrir paredes vazias, porta 0,80 × 2,10, janela 1,20 × 1,00; os seis campos aceitaram 14,00, 2,70, 0,90, 2,00, 1,50 e 1,20. Peso computado no print 2: valores do detalhamento font-weight 600, rótulos 500 (relação de T1-S11-L11 cumprida; as Especificações de tela registram 'pesos cobrados por relação', sem valor absoluto escrito). Comportamento conforme."
-    },
-    {
-     "tipo": "print",
-     "caminho": "prints/CT1-2.png",
-     "descricao": "Print 1: estado de abertura, seis campos, porta 0,80 × 2,10, janela 1,20 × 1,00, paredes vazias com 0,00."
-    },
-    {
-     "tipo": "print",
-     "caminho": "prints/CT1-p2-2.png",
-     "descricao": "Print 2: os seis campos com 14,00, 2,70, 0,90, 2,00, 1,50 e 1,20 e o resultado (37,80 m², 3,60 m², 34,20 m², 6,840 L, R$ 379,80)."
-    },
-    {
-     "tipo": "gif",
-     "caminho": "gifs/H5-2.gif",
-     "descricao": "Jornada da história H5 nesta volta (CT1 e CT14), 4 quadros."
-    }
-   ],
-   "execucao_verificacao_id": "1ed81eb4-7e55-4b59-8bb4-e53a39615827",
-   "historia": "H5"
-  },
-  {
-   "codigo": "CT2",
-   "tipo": "aceite",
-   "requisito": {
-    "codigo": "CA2",
-    "texto": "O campo aceita medidas de 0 a 99,99 m, apenas dígitos e uma vírgula, com até duas casas decimais; não aceita valores maiores, outros caracteres, outra vírgula ou mais casas."
-   },
-   "passos": [
-    "Rodar npm run test:e2e -- tests/e2e/medidas.spec.ts -g \"CA2:\" e guardar a saída (6 testes, um por campo).",
-    "Rodar npm test -- --run tests/unit/validacao.test.ts e guardar a saída (RN4, RN5).",
-    "Com a aplicação de pé, abrir http://127.0.0.1:5173/ no Chromium a 1440 × 1160.",
-    "Em Comprimento total das paredes (vazio), digitar 99,99 e ler o valor do campo.",
-    "Fotografar o campo Comprimento total das paredes com 99,99 (print 1).",
-    "Apagar o campo, digitar 0 e ler o valor; apagar e digitar 0,5 e ler o valor.",
-    "Apagar o campo e tentar cada entrada, apagando entre uma e outra e lendo o valor do campo depois de cada uma: 100 (digitado), 99,991 (digitado), 1a (digitado), 1,2,3 (digitado) e 1a colado (área de transferência).",
-    "Com o campo contendo 1 e a tentativa de digitar a, fotografar o campo (print 2).",
-    "Repetir o passo 7 em Largura da janela (após apagar o 1,20 inicial)."
-   ],
-   "resultado_esperado": "Os 6 testes CA2 passam e o de unidade passa. O campo aceita 99,99, 0 e 0,5 e passa a mostrá-los; nunca passa a conter 100, 99,991, um caractere que não seja dígito ou vírgula (a de 1a) nem uma segunda vírgula (1,2,3), digitando ou colando: o valor exibido fica só com a parte aceita (de 0 a 99,99, dígitos e uma vírgula com até duas casas). O mesmo vale em Largura da janela. Aprovado: tudo isso observado. Reprovado: algum teste falha ou um campo exibe valor fora da faixa, caractere inválido, segunda vírgula ou terceira casa decimal. Bloqueado: npm ci, o Chromium ou o servidor não sobem, com a saída do erro.",
-   "observado": "6 testes CA2 ✓ e validacao.test.ts ✓. Comprimento total: 99,99, 0 e 0,5 aceitos; 100 → 10; 99,991 → 99,99; 1a → 1; 1,2,3 → 1,23; 1a colado → campo vazio (a colagem é recusada inteira). Largura da janela: os mesmos resultados. Nenhum valor acima de 99,99, letra, segunda vírgula ou terceira casa exibido.",
-   "resultado": "aprovado",
-   "evidencias": [
-    {
-     "tipo": "texto",
-     "caminho": "textos/CT2.txt",
-     "descricao": "Saída dos testes CA2 e de unidade e cada entrada com o valor exibido."
-    },
-    {
-     "tipo": "print",
-     "caminho": "prints/CT2.png",
-     "descricao": "Campo com 99,99."
-    },
-    {
-     "tipo": "print",
-     "caminho": "prints/CT2-p2.png",
-     "descricao": "Campo com 1 depois de digitar 1a."
-    },
-    {
-     "tipo": "gif",
-     "caminho": "gifs/H5.gif",
-     "descricao": "Jornada da H5."
-    }
-   ],
-   "execucao_verificacao_id": "e3acc237-b608-4d7c-a274-90410ffcad5e",
-   "historia": "H5"
-  },
-  {
-   "codigo": "CT3",
-   "tipo": "aceite",
-   "requisito": {
-    "codigo": "CA3",
-    "texto": "A linha inicial é Fosco Sempre Limpo e há escolha única entre Rende & Cobre Muito, Fosco Sempre Limpo e Toque Fosco Completo; as opções de demãos são 1, 2 e 3, com 2 inicialmente."
-   },
-   "passos": [
-    "Rodar npm run test:e2e -- tests/e2e/escolhas.spec.ts -g \"CA3:\" e guardar a saída.",
-    "Rodar npm test -- --run tests/unit/catalogo.test.ts e guardar a saída (RN7, RN8).",
-    "Com a aplicação de pé, abrir http://127.0.0.1:5173/ no Chromium a 1440 × 1160, sem tocar em nada.",
-    "Ler quais opções de Linha de tinta existem e qual está selecionada; ler quais opções de Demãos existem e qual está selecionada (aria-checked ou destaque).",
-    "Fotografar o cartão Medidas do cômodo com as escolhas iniciais (print 1).",
-    "Clicar em Toque Fosco Completo e depois em Rende & Cobre Muito; depois de cada clique, contar quantas linhas estão selecionadas.",
-    "Clicar na demão 3 e depois na 1; depois de cada clique, contar quantas demãos estão selecionadas.",
-    "Com Rende & Cobre Muito e 1 demão selecionados, fotografar o cartão Medidas do cômodo (print 2)."
-   ],
-   "resultado_esperado": "O teste CA3 passa e o de unidade passa. As linhas são Rende & Cobre Muito, Fosco Sempre Limpo e Toque Fosco Completo, com Fosco Sempre Limpo selecionada ao abrir; as demãos são 1, 2 e 3, com 2 selecionada ao abrir; após cada clique há exatamente uma linha e uma demão selecionadas, a última clicada (print 2: Rende & Cobre Muito e 1). Aprovado: tudo isso observado. Reprovado: o teste falha, falta ou sobra opção, a seleção inicial difere ou ficam duas selecionadas. Bloqueado: npm ci, o Chromium ou o servidor não sobem, com a saída do erro.",
-   "observado": "Teste CA3 ✓ e catalogo.test.ts ✓. Linhas Rende & Cobre Muito, Fosco Sempre Limpo (selecionada ao abrir) e Toque Fosco Completo; demãos 1, 2 (selecionada ao abrir) e 3; após cada clique, uma linha e uma demão selecionadas, a última clicada.",
-   "resultado": "aprovado",
-   "evidencias": [
-    {
-     "tipo": "texto",
-     "caminho": "textos/CT3.txt",
-     "descricao": "Saída dos testes e seleção depois de cada clique."
-    },
-    {
-     "tipo": "print",
-     "caminho": "prints/CT3.png",
-     "descricao": "Escolhas iniciais."
-    },
-    {
-     "tipo": "print",
-     "caminho": "prints/CT3-p2.png",
-     "descricao": "Rende & Cobre Muito e 1 selecionados."
-    },
-    {
-     "tipo": "gif",
-     "caminho": "gifs/H6.gif",
-     "descricao": "Jornada da H6."
-    }
-   ],
-   "execucao_verificacao_id": "323de027-fc07-4877-88de-3c780949d6c0",
-   "historia": "H6"
-  },
-  {
-   "codigo": "CT4",
-   "tipo": "aceite",
-   "requisito": {
-    "codigo": "CA4",
-    "texto": "A tela apresenta paredes de 37,80 m², porta e janela somando 2,88 m² e área a pintar de 34,92 m²: comprimento × altura menos as áreas da porta e da janela."
-   },
-   "passos": [
-    "Rodar npm run test:e2e -- tests/e2e/resultado.spec.ts -g \"CA4:\" e guardar a saída.",
-    "Rodar npm test -- --run tests/unit/calculo.test.ts e guardar a saída (RN10, RN11, RN12).",
-    "Com a aplicação de pé, abrir http://127.0.0.1:5173/ no Chromium a 1440 × 1160.",
-    "Digitar 14,00 em Comprimento total das paredes e 2,70 em Altura das paredes.",
-    "Ler, no cartão Resultado, os valores de Área das paredes, Porta e janela e Área a pintar.",
-    "Fotografar a Tela T1 com o cartão Resultado preenchido (print)."
-   ],
-   "resultado_esperado": "O teste CA4 passa e o de unidade passa. O cartão Resultado mostra Área das paredes 37,80 m² (14,00 × 2,70), Porta e janela 2,88 m² (0,80 × 2,10 + 1,20 × 1,00) e Área a pintar 34,92 m² (37,80 − 2,88). Aprovado: os três valores observados. Reprovado: o teste falha ou algum valor difere. Bloqueado: npm ci, o Chromium ou o servidor não sobem, com a saída do erro.",
-   "observado": "Teste CA4 ✓ e calculo.test.ts ✓. Cartão Resultado: Área das paredes 37,80 m², Porta e janela 2,88 m², Área a pintar 34,92 m². Peso computado no print: valores 600, rótulos 500 (relação de T1-S11-L11 cumprida). Comportamento conforme.",
-   "resultado": "aprovado",
-   "evidencias": [
-    {
-     "tipo": "texto",
-     "caminho": "textos/CT4-2.txt",
-     "descricao": "Teste CA4 ✓ e calculo.test.ts ✓. Cartão Resultado: Área das paredes 37,80 m², Porta e janela 2,88 m², Área a pintar 34,92 m². Peso computado no print: valores 600, rótulos 500 (relação de T1-S11-L11 cumprida). Comportamento conforme."
-    },
-    {
-     "tipo": "print",
-     "caminho": "prints/CT4-2.png",
-     "descricao": "Cartão Resultado com 37,80 m², 2,88 m² e 34,92 m²."
-    },
-    {
-     "tipo": "gif",
-     "caminho": "gifs/H7-2.gif",
-     "descricao": "Jornada da história H7 nesta volta (CT4, CT5), 6 quadros."
-    }
-   ],
-   "execucao_verificacao_id": "c735385d-ccd8-41a2-8e77-b7aed23d9637",
-   "historia": "H7"
-  },
-  {
-   "codigo": "CT5",
-   "tipo": "aceite",
-   "requisito": {
-    "codigo": "CA5",
-    "texto": "A abertura cuja medida foi zerada tem área zero e não é descontada da área das paredes; a outra abertura continua sendo descontada."
-   },
-   "passos": [
-    "Abrir http://127.0.0.1:5173/ no Chromium a 1440 × 1160 e digitar 14,00 em Comprimento total das paredes e 2,70 em Altura das paredes; ler Área das paredes, Porta e janela e Área a pintar.",
-    "Trocar Largura da porta de 0,80 para 0; ler Porta e janela e Área a pintar e fotografar a Tela T1 (print 1).",
-    "Voltar Largura da porta para 0,80; trocar Altura da janela de 1,00 para 0; ler Porta e janela e Área a pintar e fotografar a Tela T1 (print 2).",
-    "Voltar Altura da janela para 1,00; apagar todo o conteúdo de Largura da porta, deixando-o vazio; ler Porta e janela, Área a pintar, o valor do campo Largura da porta e se aparece algum aviso; fotografar a Tela T1 (print 3).",
-    "Voltar Largura da porta para 0,80; apagar todo o conteúdo de Altura da janela, deixando-o vazio; ler Porta e janela, Área a pintar, o valor do campo e se aparece algum aviso; fotografar a Tela T1 (print 4).",
-    "Como apoio, rodar npm run test:e2e -- tests/e2e/resultado.spec.ts -g \"CA5:\" e guardar a saída."
-   ],
-   "resultado_esperado": "Passo 1: 37,80 m², 2,88 m² e 34,92 m². Porta zerada (print 1): Porta e janela 1,20 m² (só a janela descontada) e Área a pintar 36,60 m². Janela zerada (print 2): Porta e janela 1,68 m² (só a porta) e Área a pintar 36,12 m². Largura da porta vazia (print 3, D1): Porta e janela 1,20 m², Área a pintar 36,60 m², resultado completo exibido, campo Largura da porta continua vazio e nenhum aviso aparece. Altura da janela vazia (print 4, D1): 1,68 m² e 36,12 m², campo vazio, sem aviso. Os testes CA5 passam. Aprovado: todos esses valores e comportamentos observados. Reprovado: a abertura zerada ou vazia é descontada, a outra deixa de ser descontada, o resultado some, aparece aviso ou o campo vazio é preenchido sozinho. Bloqueado: npm ci, o Chromium ou o servidor não sobem, com a saída do erro.",
-   "observado": "Partida 2,88 m² / 34,92 m²; largura da porta 0: 1,20 m² / 36,60 m²; altura da janela 0: 1,68 m² / 36,12 m²; largura da porta vazia: 1,20 m² / 36,60 m², campo vazio, sem aviso; altura da janela vazia: 1,68 m² / 36,12 m², campo vazio, sem aviso. Apoio: 2 testes CA5 ✓. Peso computado nos quatro prints: valores 600, rótulos 500 (relação de T1-S11-L11 cumprida). Comportamento conforme.",
-   "resultado": "aprovado",
-   "evidencias": [
-    {
-     "tipo": "texto",
-     "caminho": "textos/CT5-2.txt",
-     "descricao": "Partida 2,88 m² / 34,92 m²; largura da porta 0: 1,20 m² / 36,60 m²; altura da janela 0: 1,68 m² / 36,12 m²; largura da porta vazia: 1,20 m² / 36,60 m², campo vazio, sem aviso; altura da janela vazia: 1,68 m² / 36,12 m², campo vazio, sem aviso. Apoio: 2 testes CA5 ✓. Peso computado nos quatro prints: valores 600, rótulos 500 (relação de T1-S11-L11 cumprida). Comportamento conforme."
-    },
-    {
-     "tipo": "print",
-     "caminho": "prints/CT5-2.png",
-     "descricao": "Print 1: largura da porta 0, Porta e janela 1,20 m², Área a pintar 36,60 m²."
-    },
-    {
-     "tipo": "print",
-     "caminho": "prints/CT5-p2-2.png",
-     "descricao": "Print 2: altura da janela 0, 1,68 m² e 36,12 m²."
-    },
-    {
-     "tipo": "print",
-     "caminho": "prints/CT5-p3-2.png",
-     "descricao": "Print 3: largura da porta vazia (campo vazio), 1,20 m² e 36,60 m², sem aviso."
-    },
-    {
-     "tipo": "print",
-     "caminho": "prints/CT5-p4-2.png",
-     "descricao": "Print 4: altura da janela vazia (campo vazio), 1,68 m² e 36,12 m², sem aviso."
-    },
-    {
-     "tipo": "gif",
-     "caminho": "gifs/H7-2.gif",
-     "descricao": "Jornada da história H7 nesta volta (CT4, CT5), 6 quadros."
-    }
-   ],
-   "execucao_verificacao_id": "3a3a6316-da2c-4e0d-888c-00602025de82",
-   "historia": "H7"
-  },
-  {
-   "codigo": "CT6",
-   "tipo": "aceite",
-   "requisito": {
-    "codigo": "CA6",
-    "texto": "A tela mostra 6,984 L, 2 galões de 3,6 L, R$ 379,80 e sobra de 0,216 L. Para cada linha, litros = área × demãos ÷ rendimento; galões = litros ÷ 3,6 arredondado para cima; custo = galões × preço e sobra = galões × 3,6 − litros. O catálogo usa rendimento e preço respectivamente 12 e R$ 159,90 para Rende & Cobre Muito, 10 e R$ 189,90 para Fosco Sempre Limpo e 9 e R$ 219,90 para Toque Fosco Completo."
-   },
-   "passos": [
-    "Rodar npm run test:e2e -- tests/e2e/resultado.spec.ts -g \"CA6:\" e guardar a saída (3 testes).",
-    "Rodar npm test -- --run tests/unit/calculo.test.ts tests/unit/catalogo.test.ts e guardar a saída (RN9, RN13 a RN16).",
-    "Com a aplicação de pé, abrir http://127.0.0.1:5173/ no Chromium a 1440 × 1160 e digitar 14,00 e 2,70 nas paredes.",
-    "Com Fosco Sempre Limpo e 2 demãos, ler o destaque de galões, Tinta necessária, Custo estimado e o rodapé (preço e sobra); fotografar o cartão Resultado (print 1).",
-    "Selecionar Rende & Cobre Muito (2 demãos); ler os mesmos valores e o rendimento exibido; fotografar o cartão Resultado (print 2).",
-    "Selecionar Toque Fosco Completo (2 demãos); ler os mesmos valores e o rendimento exibido; fotografar o cartão Resultado (print 3)."
-   ],
-   "resultado_esperado": "Os 3 testes CA6 passam e os de unidade passam. Pelas fórmulas do CA6 (litros = área × demãos ÷ rendimento; galões = litros ÷ 3,6 arredondado para cima; custo = galões × preço; sobra = galões × 3,6 − litros) e o catálogo do CA6: Fosco Sempre Limpo (10 m²/L, R$ 189,90) mostra 6,984 L, 2 galões de 3,6 L, R$ 379,80 e sobra 0,216 L; Rende & Cobre Muito (12, R$ 159,90) mostra 5,820 L, 2 galões de 3,6 L, R$ 319,80 e sobra 1,380 L; Toque Fosco Completo (9, R$ 219,90) mostra 7,760 L, 3 galões de 3,6 L, R$ 659,70 e sobra 3,040 L. Aprovado: todos os valores observados. Reprovado: o teste falha ou algum litro, galão, custo, sobra, rendimento ou preço difere. Bloqueado: npm ci, o Chromium ou o servidor não sobem, com a saída do erro.",
-   "observado": "3 testes CA6 ✓; calculo.test.ts e catalogo.test.ts ✓. Fosco Sempre Limpo: 2 galões de 3,6 L, 10 m² por litro, 6,984 L, R$ 379,80, sobra 0,216 L; Rende & Cobre Muito: 2 galões, 12 m² por litro, 5,820 L, R$ 319,80, sobra 1,380 L; Toque Fosco Completo: 3 galões, 9 m² por litro, 7,760 L, R$ 659,70, sobra 3,040 L. Peso computado nos três prints: valores 600, rótulos 500 (relação de T1-S11-L11 cumprida). Comportamento conforme.",
-   "resultado": "aprovado",
-   "evidencias": [
-    {
-     "tipo": "texto",
-     "caminho": "textos/CT6-2.txt",
-     "descricao": "3 testes CA6 ✓; calculo.test.ts e catalogo.test.ts ✓. Fosco Sempre Limpo: 2 galões de 3,6 L, 10 m² por litro, 6,984 L, R$ 379,80, sobra 0,216 L; Rende & Cobre Muito: 2 galões, 12 m² por litro, 5,820 L, R$ 319,80, sobra 1,380 L; Toque Fosco Completo: 3 galões, 9 m² por litro, 7,760 L, R$ 659,70, sobra 3,040 L. Peso computado nos três prints: valores 600, rótulos 500 (relação de T1-S11-L11 cumprida). Comportamento conforme."
-    },
-    {
-     "tipo": "print",
-     "caminho": "prints/CT6-2.png",
-     "descricao": "Print 1: Fosco Sempre Limpo, 2 demãos, 6,984 L, R$ 379,80."
-    },
-    {
-     "tipo": "print",
-     "caminho": "prints/CT6-p2-2.png",
-     "descricao": "Print 2: Rende & Cobre Muito, 5,820 L, R$ 319,80."
-    },
-    {
-     "tipo": "print",
-     "caminho": "prints/CT6-p3-2.png",
-     "descricao": "Print 3: Toque Fosco Completo, 7,760 L, 3 galões, R$ 659,70."
-    },
-    {
-     "tipo": "gif",
-     "caminho": "gifs/H8-2.gif",
-     "descricao": "Jornada da história H8 nesta volta (CT6), 4 quadros."
-    }
-   ],
-   "execucao_verificacao_id": "40206148-ab8f-4503-a98a-7c15157645bb",
-   "historia": "H8"
-  },
-  {
-   "codigo": "CT7",
-   "tipo": "aceite",
-   "requisito": {
-    "codigo": "CA7",
-    "texto": "O resultado correspondente à alteração é atualizado automaticamente em menos de 1 segundo, sem botão de calcular."
-   },
-   "passos": [
-    "Registrar a máquina e o navegador: uname -a; nproc; grep -m1 'model name' /proc/cpuinfo; head -2 /etc/os-release; e a versão do Chromium usada pelo Playwright (npx playwright --version e browser.version()).",
-    "Rodar npm run test:e2e -- tests/e2e/desempenho.spec.ts -g \"CA7:\" e guardar a saída (3 testes: sem botão de calcular, cada campo em menos de 1 s, linha e demãos em menos de 1 s, incluindo Toque Fosco Completo e 3 demãos), com os tempos medidos que o teste imprimir.",
-    "Com a aplicação de pé, abrir http://127.0.0.1:5173/ no Chromium a 1440 × 1160, digitar 14,00 e 2,70 nas paredes e fotografar o cartão Resultado (print 1).",
-    "Listar os botões da página (texto e papel) e conferir se algum é de calcular.",
-    "Trocar Altura das paredes de 2,70 para 3,00, sem clicar em nada; fotografar o cartão Resultado (print 2).",
-    "Selecionar Toque Fosco Completo e a demão 3; fotografar o cartão Resultado (print 3)."
-   ],
-   "resultado_esperado": "Os 3 testes passam, com cada tempo medido abaixo de 1000 ms, na máquina e no Chromium registrados no passo 1. Não existe botão de calcular: os botões são só as opções de linha, de demãos e LIMPAR. Sem clique, o resultado muda sozinho: print 1 com 34,92 m², 6,984 L, 2 galões e R$ 379,80; print 2 (14,00 × 3,00) com Área das paredes 42,00 m², Área a pintar 39,12 m², 7,824 L, 3 galões de 3,6 L e R$ 569,70; print 3 (Toque Fosco Completo, 3 demãos, 39,12 m²) com 13,040 L, 4 galões de 3,6 L e R$ 879,60. Aprovado: tudo isso observado. Reprovado: algum tempo ≥ 1000 ms, existe botão de calcular ou o resultado não muda sozinho ou muda para outro valor. Bloqueado: npm ci, o Chromium ou o servidor não sobem, ou a máquina não pôde ser identificada, com a saída do erro.",
-   "observado": "Máquina (Linux x86_64, 48 CPUs AMD EPYC 9254, Alpine Linux v3.21) e Chromium 136.0.7103.113; E2E_WORKERS=1 npm run test:e2e: 3 testes CA7 ✓ (cada ação abaixo de 1000 ms pela asserção do teste; 33 passed). Sem clique em botão: 14,00 × 2,70 → 34,92 m², 6,984 L, R$ 379,80; altura 3,00 → 42,00 m², 39,12 m², 7,824 L, 3 galões, R$ 569,70; Toque Fosco Completo e 3 demãos → 13,040 L, 4 galões, R$ 879,60. Peso computado nos três prints: valores 600, rótulos 500 (relação de T1-S11-L11 cumprida). Comportamento conforme.",
-   "resultado": "aprovado",
-   "evidencias": [
-    {
-     "tipo": "texto",
-     "caminho": "textos/CT7-3.txt",
-     "descricao": "Máquina (Linux x86_64, 48 CPUs AMD EPYC 9254, Alpine Linux v3.21) e Chromium 136.0.7103.113; E2E_WORKERS=1 npm run test:e2e: 3 testes CA7 ✓ (cada ação abaixo de 1000 ms pela asserção do teste; 33 passed). Sem clique em botão: 14,00 × 2,70 → 34,92 m², 6,984 L, R$ 379,80; altura 3,00 → 42,00 m², 39,12 m², 7,824 L, 3 galões, R$ 569,70; Toque Fosco Completo e 3 demãos → 13,040 L, 4 galões, R$ 879,60. Peso computado nos três prints: valores 600, rótulos 500 (relação de T1-S11-L11 cumprida). Comportamento conforme."
-    },
-    {
-     "tipo": "print",
-     "caminho": "prints/CT7-2.png",
-     "descricao": "Print 1: 14,00 × 2,70, 34,92 m², 6,984 L, R$ 379,80."
-    },
-    {
-     "tipo": "print",
-     "caminho": "prints/CT7-p2-2.png",
-     "descricao": "Print 2: altura 3,00, 42,00 m², 39,12 m², 7,824 L, R$ 569,70."
-    },
-    {
-     "tipo": "print",
-     "caminho": "prints/CT7-p3-2.png",
-     "descricao": "Print 3: Toque Fosco Completo e 3 demãos, 13,040 L, 4 galões, R$ 879,60."
-    },
-    {
-     "tipo": "gif",
-     "caminho": "gifs/H9-2.gif",
-     "descricao": "Jornada da história H9 nesta volta (CT7), 3 quadros."
-    }
-   ],
-   "execucao_verificacao_id": "358f4e81-4c31-4344-b0dd-3aa5286a89fb",
-   "historia": "H9"
-  },
-  {
-   "codigo": "CT8",
-   "tipo": "aceite",
-   "requisito": {
-    "codigo": "CA8",
-    "texto": "Não há resultado e aparece exatamente: \"Informe o comprimento total e a altura das paredes para ver o resultado.\""
-   },
-   "passos": [
-    "Rodar npm run test:e2e -- tests/e2e/resultado.spec.ts -g \"CA8:\" e guardar a saída (5 testes: ao abrir, comprimento vazio, altura vazia, comprimento 0, altura 0).",
-    "Com a aplicação de pé, abrir http://127.0.0.1:5173/ no Chromium a 1440 × 1160, sem digitar nada; ler o conteúdo do cartão Resultado e fotografar a Tela T1 (print 1).",
-    "Digitar 14,00 em Comprimento total das paredes, com Altura vazia; ler o cartão Resultado.",
-    "Digitar 0 em Altura das paredes (comprimento 14,00); ler o cartão Resultado e fotografar o cartão (print 2).",
-    "Trocar para Comprimento 0 e Altura 2,70; ler o cartão Resultado.",
-    "Apagar o Comprimento (vazio) com Altura 2,70; ler o cartão Resultado."
-   ],
-   "resultado_esperado": "Os 5 testes CA8 passam. Nas cinco situações (ao abrir; altura vazia; altura 0; comprimento 0; comprimento vazio) o cartão Resultado não mostra área, litros, galões, custo nem sobra e mostra exatamente: \"Informe o comprimento total e a altura das paredes para ver o resultado.\" Aprovado: tudo isso observado. Reprovado: algum número de resultado aparece, o texto difere em qualquer caractere ou não aparece. Bloqueado: npm ci, o Chromium ou o servidor não sobem, com a saída do erro.",
-   "observado": "5 testes CA8 ✓. Nas cinco situações o cartão mostra só \"Informe o comprimento total e a altura das paredes para ver o resultado.\", sem números.",
-   "resultado": "aprovado",
-   "evidencias": [
-    {
-     "tipo": "texto",
-     "caminho": "textos/CT8.txt",
-     "descricao": "Saída dos testes e cartão em cada situação."
-    },
-    {
-     "tipo": "print",
-     "caminho": "prints/CT8.png",
-     "descricao": "Ao abrir."
-    },
-    {
-     "tipo": "print",
-     "caminho": "prints/CT8-p2.png",
-     "descricao": "14,00 e altura 0."
-    },
-    {
-     "tipo": "gif",
-     "caminho": "gifs/H10.gif",
-     "descricao": "Jornada da H10."
-    }
-   ],
-   "execucao_verificacao_id": "8edd793b-945e-4ca2-98ca-410d97137648",
-   "historia": "H10"
-  },
-  {
-   "codigo": "CT9",
-   "tipo": "aceite",
-   "requisito": {
-    "codigo": "CA9",
-    "texto": "Não há resultado e aparece exatamente: \"A porta e a janela somam mais que as paredes. Revise as medidas.\""
-   },
-   "passos": [
-    "Abrir http://127.0.0.1:5173/ no Chromium a 1440 × 1160 e digitar 1,00 em Comprimento total das paredes e 1,00 em Altura das paredes (paredes 1,00 m² contra aberturas 2,88 m²).",
-    "Ler o conteúdo inteiro do cartão Resultado e fotografar a Tela T1 inteira no estado de erro (print 1).",
-    "Trocar para 2,88 no comprimento e 1,00 na altura (paredes 2,88 m², igual às aberturas); ler o cartão Resultado e fotografar o cartão (print 2).",
-    "Trocar o comprimento para 2,89 (paredes 2,89 m², maior que 2,88 m²); ler o cartão Resultado e fotografar o cartão (print 3).",
-    "Como apoio, rodar npm run test:e2e -- tests/e2e/resultado.spec.ts -g \"CA9:\" e guardar a saída."
-   ],
-   "resultado_esperado": "Prints 1 e 2 (1,00 × 1,00 e 2,88 × 1,00): o cartão Resultado não mostra área, litros, galões, custo nem sobra e mostra exatamente: \"A porta e a janela somam mais que as paredes. Revise as medidas.\" Print 3 (2,89 × 1,00): a mensagem some e o resultado aparece, com Área a pintar 0,01 m². O teste CA9 passa. A aparência do estado de erro (posição, cor, tamanho do texto) não tem linha da Especificação: o print 1 vai ao PM sem comparação. Aprovado: tudo isso observado. Reprovado: algum número de resultado aparece nos prints 1 ou 2, o texto difere em qualquer caractere ou não aparece, ou a mensagem persiste no print 3. Bloqueado: npm ci, o Chromium ou o servidor não sobem, com a saída do erro.",
-   "observado": "1,00 × 1,00 e 2,88 × 1,00: cartão só com 'A porta e a janela somam mais que as paredes. Revise as medidas.', sem números; 2,89 × 1,00: a mensagem some e aparece o resultado com Área a pintar 0,01 m² (mostra '1 galões de 3,6 L', ressalva A14 não testada). Apoio: teste CA9 ✓. Peso computado no print 3: valores 600, rótulos 500 (relação de T1-S11-L11 cumprida); prints 1 e 2 sem detalhamento. Comportamento conforme.",
-   "resultado": "aprovado",
-   "evidencias": [
-    {
-     "tipo": "texto",
-     "caminho": "textos/CT9-2.txt",
-     "descricao": "1,00 × 1,00 e 2,88 × 1,00: cartão só com 'A porta e a janela somam mais que as paredes. Revise as medidas.', sem números; 2,89 × 1,00: a mensagem some e aparece o resultado com Área a pintar 0,01 m² (mostra '1 galões de 3,6 L', ressalva A14 não testada). Apoio: teste CA9 ✓. Peso computado no print 3: valores 600, rótulos 500 (relação de T1-S11-L11 cumprida); prints 1 e 2 sem detalhamento. Comportamento conforme."
-    },
-    {
-     "tipo": "print",
-     "caminho": "prints/CT9-2.png",
-     "descricao": "Print 1: estado de erro (1,00 × 1,00), para o PM ver no aceite; sem linha da Especificação para comparar."
-    },
-    {
-     "tipo": "print",
-     "caminho": "prints/CT9-p2-2.png",
-     "descricao": "Print 2: 2,88 × 1,00, mesma mensagem, sem números."
-    },
-    {
-     "tipo": "print",
-     "caminho": "prints/CT9-p3-2.png",
-     "descricao": "Print 3: 2,89 × 1,00, Área a pintar 0,01 m²."
-    },
-    {
-     "tipo": "gif",
-     "caminho": "gifs/H11-2.gif",
-     "descricao": "Jornada da história H11 nesta volta (CT9), 4 quadros."
-    }
-   ],
-   "execucao_verificacao_id": "52a2c334-1e7f-40e8-88c6-8af4ef4b6a39",
-   "historia": "H11"
-  },
-  {
-   "codigo": "CT10",
-   "tipo": "aceite",
-   "requisito": {
-    "codigo": "CA10",
-    "texto": "A tela volta ao estado de abertura: comprimento e altura das paredes vazios; porta 0,80 × 2,10 m; janela 1,20 × 1,00 m; Fosco Sempre Limpo e 2 demãos; sem resultado e com orientação para informar as paredes."
-   },
-   "passos": [
-    "Rodar npm run test:e2e -- tests/e2e/medidas.spec.ts -g \"CA10:\" e guardar a saída.",
-    "Com a aplicação de pé, abrir http://127.0.0.1:5173/ no Chromium a 1440 × 1160.",
-    "Digitar 14,00 e 2,70 nas paredes, 0,90 e 2,00 na porta, 1,50 e 1,20 na janela.",
-    "Selecionar Toque Fosco Completo e a demão 3; fotografar a Tela T1 inteira antes de limpar (print 1).",
-    "Clicar em LIMPAR.",
-    "Ler o valor dos seis campos, a linha e a demão selecionadas e o conteúdo do cartão Resultado; fotografar a Tela T1 inteira depois de limpar (print 2)."
-   ],
-   "resultado_esperado": "O teste CA10 passa. Depois de LIMPAR a tela volta ao estado de abertura: Comprimento total e Altura das paredes vazios; porta 0,80 × 2,10; janela 1,20 × 1,00; Fosco Sempre Limpo e 2 demãos selecionados; sem resultado e com a orientação \"Informe o comprimento total e a altura das paredes para ver o resultado.\" Aprovado: tudo isso observado no print 2. Reprovado: o teste falha ou algum campo, escolha ou o cartão Resultado não volta ao estado de abertura. Bloqueado: npm ci, o Chromium ou o servidor não sobem, com a saída do erro.",
-   "observado": "Teste CA10 ✓. Antes: 14,00, 2,70, 0,90, 2,00, 1,50, 1,20, Toque Fosco Completo e 3 demãos. Depois de LIMPAR: paredes vazias, porta 0,80 e 2,10, janela 1,20 e 1,00, Fosco Sempre Limpo e 2 demãos selecionados, cartão só com a orientação. Peso computado no print 1: valores 600, rótulos 500 (relação de T1-S11-L11 cumprida). Comportamento conforme.",
-   "resultado": "aprovado",
-   "evidencias": [
-    {
-     "tipo": "texto",
-     "caminho": "textos/CT10-2.txt",
-     "descricao": "Teste CA10 ✓. Antes: 14,00, 2,70, 0,90, 2,00, 1,50, 1,20, Toque Fosco Completo e 3 demãos. Depois de LIMPAR: paredes vazias, porta 0,80 e 2,10, janela 1,20 e 1,00, Fosco Sempre Limpo e 2 demãos selecionados, cartão só com a orientação. Peso computado no print 1: valores 600, rótulos 500 (relação de T1-S11-L11 cumprida). Comportamento conforme."
-    },
-    {
-     "tipo": "print",
-     "caminho": "prints/CT10-2.png",
-     "descricao": "Print 1: antes de limpar (Toque Fosco Completo, 3 demãos, 4 galões, R$ 879,60)."
-    },
-    {
-     "tipo": "print",
-     "caminho": "prints/CT10-p2-2.png",
-     "descricao": "Print 2: depois de LIMPAR, estado de abertura."
-    },
-    {
-     "tipo": "gif",
-     "caminho": "gifs/H12-2.gif",
-     "descricao": "Jornada da história H12 nesta volta (CT10, CT13), 6 quadros."
-    }
-   ],
-   "execucao_verificacao_id": "9c3e36ed-b1d3-4638-8edf-4546bd6f859f",
-   "historia": "H12"
-  },
-  {
-   "codigo": "CT11",
-   "tipo": "aceite",
-   "requisito": {
-    "codigo": "CA11",
-    "texto": "Os números usam vírgula decimal; áreas são exibidas com duas casas e m², litros com três casas e L, e custo em R$ com duas casas."
-   },
-   "passos": [
-    "Rodar npm run test:e2e -- tests/e2e/resultado.spec.ts -g \"CA11:\" e guardar a saída.",
-    "Rodar npm test -- --run tests/unit/formato.test.ts e guardar a saída.",
-    "Com a aplicação de pé, abrir http://127.0.0.1:5173/ no Chromium a 1440 × 1160 e digitar 14,00 e 2,70 nas paredes.",
-    "Ler o texto exibido de Área das paredes, Porta e janela, Área a pintar, Tinta necessária, Custo estimado e do rodapé (preço e sobra).",
-    "Fotografar o cartão Resultado (print)."
-   ],
-   "resultado_esperado": "Os testes CA11 e de formato passam. Todos os números usam vírgula decimal, nunca ponto decimal: áreas com duas casas e m² (37,80 m², 2,88 m², 34,92 m²); litros com três casas e L (6,984 L e sobra 0,216 L); custo em R$ com duas casas (R$ 379,80 e R$ 189,90 no rodapé). Aprovado: todos os textos com esse formato. Reprovado: algum número com ponto decimal, número de casas diferente ou unidade ausente ou trocada. Bloqueado: npm ci, o Chromium ou o servidor não sobem, com a saída do erro.",
-   "observado": "Teste CA11 ✓ e formato.test.ts ✓. Textos: 37,80 m², 2,88 m², 34,92 m², 6,984 L, R$ 379,80 e '2 galões de R$ 189,90. Sobram 0,216 L.': vírgula decimal, duas casas nas áreas e no custo, três nos litros, unidades m², L e R$. Peso computado no print: valores 600, rótulos 500 (relação de T1-S11-L11 cumprida). Comportamento conforme.",
-   "resultado": "aprovado",
-   "evidencias": [
-    {
-     "tipo": "texto",
-     "caminho": "textos/CT11-2.txt",
-     "descricao": "Teste CA11 ✓ e formato.test.ts ✓. Textos: 37,80 m², 2,88 m², 34,92 m², 6,984 L, R$ 379,80 e '2 galões de R$ 189,90. Sobram 0,216 L.': vírgula decimal, duas casas nas áreas e no custo, três nos litros, unidades m², L e R$. Peso computado no print: valores 600, rótulos 500 (relação de T1-S11-L11 cumprida). Comportamento conforme."
-    },
-    {
-     "tipo": "print",
-     "caminho": "prints/CT11-2.png",
-     "descricao": "Cartão Resultado com os números no formato brasileiro."
-    },
-    {
-     "tipo": "gif",
-     "caminho": "gifs/H13-2.gif",
-     "descricao": "Jornada da história H13 nesta volta (CT11), 3 quadros."
-    }
-   ],
-   "execucao_verificacao_id": "20907568-d50a-4045-a0ff-4cb892a95705",
-   "historia": "H13"
-  },
-  {
-   "codigo": "CT12",
-   "tipo": "aceite",
-   "requisito": {
-    "codigo": "CA12",
-    "texto": "A tela segue os protótipos vazio e preenchido da pasta da iniciativa; os números das imagens são ilustrativos e os resultados exibidos seguem as regras de cálculo."
-   },
-   "passos": [
-    "Registrar a máquina e o navegador: uname -a; nproc; grep -m1 'model name' /proc/cpuinfo; head -2 /etc/os-release; binário e versão do Chromium (browser.version()).",
-    "No clone, extrair os Materiais do commit 51c73629191d4892eaa68f496a696feb28500ea3: git show 51c73629191d4892eaa68f496a696feb28500ea3:.factor/iniciativas/sd-tc04-uc-01/prototipo/tela-calculadora-vazia.png > M2.png e o mesmo para tela-calculadora-preenchida.png > M1.png; conferir que medem 1440 × 1160.",
-    "Com a aplicação de pé, abrir http://127.0.0.1:5173/ no Chromium, viewport 1440 × 1160, deviceScaleFactor 1, sem digitar nada, e gravar a captura da página (captura-vazia.png, print 1).",
-    "Para cada linha das seções T1-S01 a T1-S09 da Especificação 2bd2565a, medir o aspecto que a linha cobra: texto pelo conteúdo; cor, fonte (tamanho, peso, espaçamento entre letras, altura de linha), borda, raio e sombra por getComputedStyle; posição e tamanho por getBoundingClientRect e pela caixa de tinta na captura contra M2.png; registrar, por linha, o esperado, o obtido e ok ou diferença.",
-    "Nas linhas das ressalvas, registrar a medida exata: T1-S01-L6, L9 e L13; T1-S02-L5 e L10; T1-S03-L7, L9 e L12; T1-S05-L3 e L15; T1-S06-L12; T1-S07-L7; T1-S08 (largura de LIMPAR e início de 1,20 e 1,00); T1-S09-L3 e L8.",
-    "Digitar 14,00 em Comprimento total das paredes e 2,70 em Altura das paredes (resto como abre: porta 0,80 × 2,10, janela 1,20 × 1,00, Fosco Sempre Limpo, 2 demãos) e gravar a captura (captura-preenchida.png, print 2).",
-    "Para cada linha das seções T1-S10 a T1-S13 da Especificação b47d2ba2, medir como no passo 4, contra M1.png; registrar a medida exata de T1-S10-L6, L8 e L11; T1-S11-L11, L12 e L14 (com font-size e letter-spacing computados de .detalhe-valor); T1-S12-L3; T1-S13-L4, L6 e L7.",
-    "Para T1-S12-L4, fazer a diferença de pixels entre captura-vazia.png e captura-preenchida.png fora de x 821 a 1303 / y 312 a 895 e de x 178 a 513 / y 670 a 683, e contar os pixels diferentes.",
-    "Registrar o font-weight computado de cada texto das 13 seções; para cada linha que cobra peso por relação (mesmo peso, mais pesado, mais leve), conferir a relação pelos valores computados (normal 400, médio 500, seminegrito 600, negrito 700); para as linhas sem valor de peso escrito, registrar o computado e a falta (Especificação de interface b62cf36e, faltas), sem comparar espessura de traço entre o print e a captura.",
-    "Montar um recorte lado a lado captura × Material por seção (13 recortes: T1-S01 a T1-S09 com M2, T1-S10 a T1-S13 com M1) e fotografar cada um (prints 3 a 15).",
-    "Como apoio, rodar npm run test:e2e -- tests/e2e/prototipo.spec.ts e guardar a saída."
-   ],
-   "resultado_esperado": "Cada seção igual às linhas da Especificação de tela e ao print do Material: T1-S01, T1-S02, T1-S03, T1-S04, T1-S05, T1-S06, T1-S07, T1-S08 e T1-S09 (estado vazio) iguais às 117 linhas da Especificação 2bd2565a e a M2; T1-S10, T1-S11, T1-S12 e T1-S13 (estado sucesso) iguais às 43 linhas da Especificação b47d2ba2 e a M1, com os valores das regras e não os da imagem (2 galões de 3,6 L; Fosco Sempre Limpo · 2 demãos; 37,80 m²; 2,88 m²; 34,92 m²; 6,984 L; R$ 379,80; 2 galões de R$ 189,90. Sobram 0,216 L.); T1-S12-L4 com zero pixels diferentes fora das caixas; toda relação de peso escrita cumprida pelo valor computado. Aprovado: nenhuma linha com diferença visível lado a lado e nenhum valor computado diferente do escrito na linha; diferença medida que não se distingue a olho com captura e Material lado a lado fica registrada com a linha e a medida e vai ao PM (tolerância dos itens TEL-T1-S01 a TEL-T1-S13 da Lista de conferência 9785f6dc). Reprovado: alguma linha com diferença visível (seção, ordem, texto, componente, disposição, alinhamento, cor, destaque, borda, largura) ou com valor computado diferente do escrito, citando o código da linha. Bloqueado: o Chromium não abre a 1440 × 1160, a aplicação não sobe ou os Materiais não se extraem do commit, com a saída do erro.",
-   "observado": "Comportamento e aparência conformes. 115 conferências de valor escrito (cores, bordas, raios, sombras, tamanhos e relações de peso), 0 diferentes. T1-S11-L11: valores do detalhamento font-weight 600, rótulos 500: a relação escrita \"mais pesados que os rótulos\" se cumpre; \"negrito\" não tem valor absoluto escrito (Especificações 2bd2565a e b47d2ba2, faltas: \"pesos cobrados por relação\"), e o computado fica registrado sem comparar espessura de traço. T1-S01-L7: Suvinil 800, mais pesado que todos os outros (cumprida). Posições e caixas de tinta das 13 seções com 0 a 2 px de diferença do Material, sem diferença visível lado a lado (ressalvas A4 a A12, A18 e A21 medidas no commit entregue). T1-S12-L4: 0 pixels diferentes. Esta execução não confirma o DF1 (registrado na primeira execução do CT12 com a leitura negrito = 700).",
-   "resultado": "aprovado",
-   "evidencias": [
-    {
-     "tipo": "texto",
-     "caminho": "textos/CT12-2.txt",
-     "descricao": "Máquina e Chromium 136.0.7103.113; M1 e M2 extraídos do commit 51c73629 (1440 × 1160); caixas de tinta captura × material das 73 linhas medidas (diferenças de 0 a 2 px, as mesmas da primeira execução, nenhuma visível lado a lado), pixels de bordas e fundos iguais ao material, T1-S12-L4 com 0 pixels diferentes; relações de peso com o computado; apoio: os 3 testes CA12 de prototipo.spec.ts ✓."
-    },
-    {
-     "tipo": "texto",
-     "caminho": "textos/CT12-estilo-2.json",
-     "descricao": "getComputedStyle e document.fonts (Work Sans 300, 500, 600, 700, 800 carregadas): 115 conferências contra valores escritos, 0 diferentes. Pesos conferidos só pelas relações escritas: as Especificações 2bd2565a e b47d2ba2 registram em faltas 'Família tipográfica e pesos numéricos: sem fonte escrita; pesos cobrados por relação.'. T1-S11-L11: valores 600 > rótulos 500 (cumprida); T1-S01-L7: Suvinil 800 > todos os outros (cumprida); T1-S06-L3: Paredes 700 > rótulo 500; T1-S13-L6: valor do custo 700 > Custo estimado 600. 'Negrito' sem valor absoluto escrito: o computado fica registrado (fonte_computada_por_texto), sem comparação de espessura de traço."
-    },
-    {
-     "tipo": "texto",
-     "caminho": "textos/CT12-medidas-2.json",
-     "descricao": "Medidas brutas: caixas de tinta, faixas de caracteres, pixels e a diferença T1-S12-L4."
-    },
-    {
-     "tipo": "print",
-     "caminho": "prints/CT12-2.png",
-     "descricao": "Janela 1440 × 720 do estado vazio."
-    },
-    {
-     "tipo": "print",
-     "caminho": "prints/CT12-p2-2.png",
-     "descricao": "Janela 1440 × 720 do estado preenchido (14,00 × 2,70)."
-    },
-    {
-     "tipo": "print",
-     "caminho": "prints/CT12-captura-vazia-2.png",
-     "descricao": "Captura 1440 × 1160 do estado vazio (comparada com M2)."
-    },
-    {
-     "tipo": "print",
-     "caminho": "prints/CT12-captura-preenchida-2.png",
-     "descricao": "Captura 1440 × 1160 do estado preenchido (comparada com M1)."
-    },
-    {
-     "tipo": "print",
-     "caminho": "prints/CT12-T1-S01-2.png",
-     "descricao": "T1-S01 captura × M2: igual; diferenças de até 1 px."
-    },
-    {
-     "tipo": "print",
-     "caminho": "prints/CT12-T1-S02-2.png",
-     "descricao": "T1-S02 captura × M2: igual; itens e sublinhado com 1 a 2 px de diferença."
-    },
-    {
-     "tipo": "print",
-     "caminho": "prints/CT12-T1-S03-2.png",
-     "descricao": "T1-S03 captura × M2: igual; diferenças de 1 px."
-    },
-    {
-     "tipo": "print",
-     "caminho": "prints/CT12-T1-S04-2.png",
-     "descricao": "T1-S04 captura × M2: cartões nas mesmas posições e tamanhos."
-    },
-    {
-     "tipo": "print",
-     "caminho": "prints/CT12-T1-S05-2.png",
-     "descricao": "T1-S05 captura × M2: cápsulas idênticas; título 1 px."
-    },
-    {
-     "tipo": "print",
-     "caminho": "prints/CT12-T1-S06-2.png",
-     "descricao": "T1-S06 captura × M2: igual; placeholder e unidade 1 px."
-    },
-    {
-     "tipo": "print",
-     "caminho": "prints/CT12-T1-S07-2.png",
-     "descricao": "T1-S07 captura × M2: igual; valores 1 px."
-    },
-    {
-     "tipo": "print",
-     "caminho": "prints/CT12-T1-S08-2.png",
-     "descricao": "T1-S08 captura × M2: igual; LIMPAR 1 px mais largo de cada lado."
-    },
-    {
-     "tipo": "print",
-     "caminho": "prints/CT12-T1-S09-2.png",
-     "descricao": "T1-S09 captura × M2: igual; 1 px."
-    },
-    {
-     "tipo": "print",
-     "caminho": "prints/CT12-T1-S10-2.png",
-     "descricao": "T1-S10 captura × M1: igual; 2 e 'galões' 1 px à direita."
-    },
-    {
-     "tipo": "print",
-     "caminho": "prints/CT12-T1-S11-2.png",
-     "descricao": "T1-S11 captura × M1: textos, ordem e faixas de y iguais; valores (font-weight 600, rótulos 500) começam 2 px à esquerda e terminam em x 1275 (material 1274)."
-    },
-    {
-     "tipo": "print",
-     "caminho": "prints/CT12-T1-S12-2.png",
-     "descricao": "T1-S12 captura × M1: 14,00 e 2,70 iguais; 1 px."
-    },
-    {
-     "tipo": "print",
-     "caminho": "prints/CT12-T1-S13-2.png",
-     "descricao": "T1-S13 captura × M1: igual; diferenças de 1 a 2 px."
-    },
-    {
-     "tipo": "gif",
-     "caminho": "gifs/H14-2.gif",
-     "descricao": "Jornada da história H14 nesta volta (CT12, CT18), 8 quadros."
-    }
-   ],
-   "execucao_verificacao_id": "58e09a95-a2e0-407c-a375-ff3fa252c2ef",
-   "historia": "H14"
-  },
-  {
-   "codigo": "CT13",
-   "tipo": "aceite",
-   "requisito": {
-    "codigo": "CA13",
-    "texto": "A calculadora volta ao estado de abertura e nenhum dado da sessão permanece guardado após recarregar ou fechar a página."
-   },
-   "passos": [
-    "Rodar npm run test:e2e -- tests/e2e/privacidade.spec.ts -g \"CA13:\" e guardar a saída (2 testes: recarregar; fechar e reabrir).",
-    "Com a aplicação de pé, abrir http://127.0.0.1:5173/ no Chromium a 1440 × 1160; digitar 14,00 e 2,70 nas paredes; selecionar Toque Fosco Completo e a demão 3; fotografar a Tela T1 (print 1).",
-    "Recarregar a página (F5); ler os seis campos, as escolhas e o cartão Resultado; no console, ler localStorage.length, sessionStorage.length, document.cookie e await indexedDB.databases(); fotografar a Tela T1 (print 2).",
-    "Preencher de novo como no passo 2, fechar a aba, abrir uma aba nova no mesmo navegador em http://127.0.0.1:5173/; ler os campos, as escolhas, o cartão Resultado e os mesmos armazenamentos do passo 3; fotografar a Tela T1 (print 3)."
-   ],
-   "resultado_esperado": "Os 2 testes CA13 passam. Depois de recarregar (print 2) e depois de fechar e reabrir (print 3), a calculadora está no estado de abertura (paredes vazias, porta 0,80 × 2,10, janela 1,20 × 1,00, Fosco Sempre Limpo, 2 demãos, sem resultado e com a orientação de paredes) e nenhum dado da sessão fica guardado: localStorage.length 0, sessionStorage.length 0, document.cookie vazio e indexedDB.databases() lista vazia. Aprovado: tudo isso observado. Reprovado: alguma medida ou escolha volta preenchida ou algum armazenamento guarda dado. Bloqueado: npm ci, o Chromium ou o servidor não sobem, com a saída do erro.",
-   "observado": "2 testes CA13 ✓. Depois de recarregar e depois de fechar e reabrir: paredes vazias, porta 0,80 e 2,10, janela 1,20 e 1,00, Fosco Sempre Limpo e 2 demãos, só a orientação; localStorage 0, sessionStorage 0, cookie '', indexedDB []. Peso computado no print 1: valores 600, rótulos 500 (relação de T1-S11-L11 cumprida). Comportamento conforme.",
-   "resultado": "aprovado",
-   "evidencias": [
-    {
-     "tipo": "texto",
-     "caminho": "textos/CT13-2.txt",
-     "descricao": "2 testes CA13 ✓. Depois de recarregar e depois de fechar e reabrir: paredes vazias, porta 0,80 e 2,10, janela 1,20 e 1,00, Fosco Sempre Limpo e 2 demãos, só a orientação; localStorage 0, sessionStorage 0, cookie '', indexedDB []. Peso computado no print 1: valores 600, rótulos 500 (relação de T1-S11-L11 cumprida). Comportamento conforme."
-    },
-    {
-     "tipo": "print",
-     "caminho": "prints/CT13-2.png",
-     "descricao": "Print 1: preenchido (14,00 × 2,70, Toque Fosco Completo, 3 demãos)."
-    },
-    {
-     "tipo": "print",
-     "caminho": "prints/CT13-p2-2.png",
-     "descricao": "Print 2: depois de recarregar, estado de abertura."
-    },
-    {
-     "tipo": "print",
-     "caminho": "prints/CT13-p3-2.png",
-     "descricao": "Print 3: depois de fechar e reabrir, estado de abertura."
-    },
-    {
-     "tipo": "gif",
-     "caminho": "gifs/H12-2.gif",
-     "descricao": "Jornada da história H12 nesta volta (CT10, CT13), 6 quadros."
-    }
-   ],
-   "execucao_verificacao_id": "62a85ad9-ed7f-4595-b417-bbd49cff7e83",
-   "historia": "H12"
-  },
-  {
-   "codigo": "CT14",
-   "tipo": "aceite",
-   "requisito": {
-    "codigo": "CA14",
-    "texto": "A calculadora pode ser usada sem login e nenhum dado pessoal é solicitado ou tratado durante seu uso."
-   },
-   "passos": [
-    "Rodar npm run test:e2e -- tests/e2e/privacidade.spec.ts -g \"CA14:\" e guardar a saída.",
-    "Com a aplicação de pé, abrir http://127.0.0.1:5173/ no Chromium a 1440 × 1160 numa janela anônima, com a aba Rede do DevTools gravando; fotografar a Tela T1 ao abrir (print 1).",
-    "Listar todos os campos de entrada da página (input, select, textarea, com tipo, rótulo e autocomplete) e procurar formulário de login, senha, e-mail, nome, telefone ou documento.",
-    "Digitar 14,00 e 2,70 nas paredes e trocar a linha para Rende & Cobre Muito; fotografar a Tela T1 com o resultado (print 2).",
-    "Exportar a lista de requisições da aba Rede (método, endereço, corpo) feitas desde a abertura."
-   ],
-   "resultado_esperado": "O teste CA14 passa. A calculadora é usada sem login (nenhuma tela ou pedido de autenticação entre os prints 1 e 2); os únicos campos são as seis medidas (Comprimento total das paredes, Altura das paredes, Largura e Altura da porta, Largura e Altura da janela) e as escolhas de linha e demãos; nenhum dado pessoal é pedido; as requisições são só GET da própria origem 127.0.0.1:5173, sem corpo, e nenhuma leva as medidas digitadas. Aprovado: tudo isso observado. Reprovado: há login, campo de dado pessoal ou requisição que envia dado para fora ou com corpo. Bloqueado: npm ci, o Chromium ou o servidor não sobem, com a saída do erro.",
-   "observado": "Teste CA14 ✓. Contexto novo, sem sessão: nenhuma tela de login; 6 inputs type=text (as seis medidas), 0 formulários, nenhum texto de login, senha, e-mail, telefone ou documento; requisições todas GET de http://127.0.0.1:5173/, sem corpo. Peso computado no print 2: valores 600, rótulos 500 (relação de T1-S11-L11 cumprida). Comportamento conforme.",
-   "resultado": "aprovado",
-   "evidencias": [
-    {
-     "tipo": "texto",
-     "caminho": "textos/CT14-2.txt",
-     "descricao": "Teste CA14 ✓. Contexto novo, sem sessão: nenhuma tela de login; 6 inputs type=text (as seis medidas), 0 formulários, nenhum texto de login, senha, e-mail, telefone ou documento; requisições todas GET de http://127.0.0.1:5173/, sem corpo. Peso computado no print 2: valores 600, rótulos 500 (relação de T1-S11-L11 cumprida). Comportamento conforme."
-    },
-    {
-     "tipo": "print",
-     "caminho": "prints/CT14-2.png",
-     "descricao": "Print 1: Tela T1 ao abrir, sem login."
-    },
-    {
-     "tipo": "print",
-     "caminho": "prints/CT14-p2-2.png",
-     "descricao": "Print 2: 14,00 × 2,70 com Rende & Cobre Muito, resultado sem pedido de dado pessoal."
-    },
-    {
-     "tipo": "gif",
-     "caminho": "gifs/H5-2.gif",
-     "descricao": "Jornada da história H5 nesta volta (CT1 e CT14), 4 quadros."
-    }
-   ],
-   "execucao_verificacao_id": "df94031a-5054-44af-a077-0dff6ab097e2",
-   "historia": "H5"
-  },
-  {
-   "codigo": "CT15",
-   "tipo": "nao_funcional",
-   "requisito": {
-    "codigo": "RNF1",
-    "texto": "Menos de 1 segundo entre a mudança de qualquer campo e a atualização do resultado; a fonte não especifica carga adicional."
-   },
-   "passos": [
-    "Registrar a máquina e o navegador: uname -a; nproc; grep -m1 'model name' /proc/cpuinfo; head -2 /etc/os-release; binário e versão do Chromium (browser.version()).",
-    "Com a aplicação de pé (npm run dev -- --host 127.0.0.1 --port 5173), abrir http://127.0.0.1:5173/ no Chromium por Playwright, viewport 1440 × 1160, e digitar 14,00 e 2,70 nas paredes.",
-    "Instalar na página um MutationObserver no cartão Resultado que grava performance.now() na primeira mudança de texto depois de cada ação; antes de cada ação, gravar t0 = performance.now() na página; tempo da ação = t1 − t0.",
-    "Medir, uma a uma, sem clicar em nada além da própria ação: Comprimento total 14,00 → 15,00; Altura das paredes 2,70 → 2,80; Largura da porta 0,80 → 0,90; Altura da porta 2,10 → 2,00; Largura da janela 1,20 → 1,50; Altura da janela 1,00 → 1,20.",
-    "Voltar às medidas 14,00 × 2,70, porta 0,80 × 2,10 e janela 1,20 × 1,00; medir a troca de linha para Toque Fosco Completo e depois a troca de demãos para 3.",
-    "Repetir os passos 4 e 5 mais duas vezes (3 medidas por ação) e gravar a tabela ação × tempo (ms) e o texto do resultado depois de cada ação.",
-    "Ler o resultado final com Toque Fosco Completo e 3 demãos."
-   ],
-   "resultado_esperado": "Menos de 1 segundo entre a mudança de qualquer campo e a atualização do resultado (RNF1, criterio_mensuravel): cada uma das 24 medidas (6 campos, linha e demãos, 3 vezes) abaixo de 1000 ms, na máquina e no Chromium do passo 1, e o resultado muda sem clique em botão; com Toque Fosco Completo e 3 demãos o resultado final é 11,640 L, 4 galões de 3,6 L e R$ 879,60 (34,92 × 3 ÷ 9). Aprovado: todas abaixo de 1000 ms. Reprovado: alguma medida ≥ 1000 ms ou o resultado não muda depois da ação. Bloqueado: o Chromium ou a aplicação não sobem, ou a máquina não pôde ser identificada, com a saída do erro.",
-   "observado": "24 medidas, todas abaixo de 1000 ms (maior 32 ms), sem clique em botão; final Toque Fosco Completo e 3 demãos: 11,640 L, 4 galões de 3,6 L, R$ 879,60. Máquina Linux x86_64, 48 CPUs AMD EPYC 9254, Alpine; Chromium 136.0.7103.113.",
-   "resultado": "aprovado",
-   "evidencias": [
-    {
-     "tipo": "texto",
-     "caminho": "textos/CT15.txt",
-     "descricao": "Máquina e tabela ação × tempo."
-    }
-   ],
-   "execucao_verificacao_id": "c847a642-122a-4b3c-9295-5318e571f213"
-  },
-  {
-   "codigo": "CT16",
-   "tipo": "nao_funcional",
-   "requisito": {
-    "codigo": "RNF2",
-    "texto": "Zero dados pessoais solicitados ou tratados durante o uso da calculadora."
-   },
-   "passos": [
-    "No clone, rodar grep -rnE \"<input|<textarea|<select|<form|type=\\\"(email|password|tel)\\\"|autocomplete\" src e guardar a saída.",
-    "No clone, rodar grep -rnE \"fetch\\(|XMLHttpRequest|sendBeacon|WebSocket|axios|navigator\\.(geolocation|contacts)\" src e guardar a saída.",
-    "Com a aplicação de pé, abrir http://127.0.0.1:5173/ no Chromium a 1440 × 1160 com a gravação de rede ligada (Playwright page.on('request') ou aba Rede do DevTools).",
-    "Preencher as seis medidas (14,00; 2,70; 0,80; 2,10; 1,20; 1,00), trocar a linha para Toque Fosco Completo e as demãos para 3, e clicar em LIMPAR.",
-    "Listar os campos de entrada da página (tipo e rótulo) e exportar todas as requisições feitas desde a abertura (método, endereço, corpo)."
-   ],
-   "resultado_esperado": "Zero dados pessoais solicitados ou tratados durante o uso da calculadora (RNF2, criterio_mensuravel): o código e a página só têm os seis campos de medida e as escolhas de linha e demãos, sem campo de nome, e-mail, senha, telefone, documento ou localização e sem formulário de login; não há chamada de envio de dados (fetch, XMLHttpRequest, sendBeacon, WebSocket); as requisições são só GET dos arquivos da própria origem 127.0.0.1:5173, sem corpo. Aprovado: zero dado pessoal pedido ou enviado. Reprovado: qualquer campo de dado pessoal, login ou requisição que envie dado. Bloqueado: o clone, o Chromium ou a aplicação não sobem, com a saída do erro.",
-   "observado": "Código: só o input de CampoMedida.tsx; nenhuma chamada de envio de dados. Página: 6 campos de medida; 34 requisições GET da própria origem, sem corpo. Zero dado pessoal.",
-   "resultado": "aprovado",
-   "evidencias": [
-    {
-     "tipo": "texto",
-     "caminho": "textos/CT16.txt",
-     "descricao": "Grep no código, campos e requisições."
-    }
-   ],
-   "execucao_verificacao_id": "bb2b245c-a77a-4b56-bf83-903e1c6664d0"
-  },
-  {
-   "codigo": "CT17",
-   "tipo": "nao_funcional",
-   "requisito": {
-    "codigo": "RNF3",
-    "texto": "Zero dados da sessão permanecem guardados após fechar ou recarregar a página."
-   },
-   "passos": [
-    "Abrir http://127.0.0.1:5173/ no Chromium por Playwright, viewport 1440 × 1160; ler localStorage.length, sessionStorage.length, document.cookie, await indexedDB.databases() e caches.keys() (linha de base).",
-    "Preencher 14,00 e 2,70 nas paredes, 0,90 e 2,00 na porta, 1,50 e 1,20 na janela; selecionar Toque Fosco Completo e a demão 3.",
-    "Recarregar a página; ler os seis campos, a linha, as demãos e o cartão Resultado, e de novo os armazenamentos do passo 1; listar também context.cookies() e context.storageState().",
-    "Preencher de novo como no passo 2; fechar a página (page.close()), abrir uma página nova no mesmo contexto em http://127.0.0.1:5173/ e repetir as leituras do passo 3.",
-    "Guardar a saída de cada leitura em texto."
-   ],
-   "resultado_esperado": "Zero dados da sessão permanecem guardados após fechar ou recarregar a página (RNF3, criterio_mensuravel): depois de recarregar e depois de fechar e reabrir, a página está no estado de abertura (paredes vazias, porta 0,80 × 2,10, janela 1,20 × 1,00, Fosco Sempre Limpo, 2 demãos, sem resultado) e localStorage.length 0, sessionStorage.length 0, document.cookie vazio, indexedDB.databases() vazia, caches.keys() vazia, context.cookies() vazio e storageState sem origem com dados. Aprovado: zero dado guardado nas duas situações. Reprovado: qualquer medida ou escolha volta preenchida ou qualquer armazenamento guarda dado. Bloqueado: o Chromium ou a aplicação não sobem, com a saída do erro.",
-   "observado": "Chamada 'node /tmp/evid/casos2.cjs CT17' com a aplicação de pé em http://127.0.0.1:5173/; contexto (chromium.launch, newContext 1440×1160) e a sequência literal de chamadas Playwright da função CT17 (abrir, ler armazenamento, preencher as seis medidas e escolhas, page.reload, ler; preencher, page.close, ctx.newPage, abrir, ler; ctx.cookies e ctx.storageState); saída literal: base, depois de recarregar e depois de fechar e reabrir com localStorage 0, sessionStorage 0, cookie '', indexedDB [], caches [], cookies [], storageState {cookies: [], origins: []}; página no estado de abertura nas duas situações. Zero dado guardado.",
-   "resultado": "aprovado",
-   "evidencias": [
-    {
-     "tipo": "texto",
-     "caminho": "textos/CT17-2.txt",
-     "descricao": "Chamada 'node /tmp/evid/casos2.cjs CT17' com a aplicação de pé em http://127.0.0.1:5173/; contexto (chromium.launch, newContext 1440×1160) e a sequência literal de chamadas Playwright da função CT17 (abrir, ler armazenamento, preencher as seis medidas e escolhas, page.reload, ler; preencher, page.close, ctx.newPage, abrir, ler; ctx.cookies e ctx.storageState); saída literal: base, depois de recarregar e depois de fechar e reabrir com localStorage 0, sessionStorage 0, cookie '', indexedDB [], caches [], cookies [], storageState {cookies: [], origins: []}; página no estado de abertura nas duas situações. Zero dado guardado."
-    }
-   ],
-   "execucao_verificacao_id": "64e53483-3306-4443-8097-44083c6263e3"
-  },
-  {
-   "codigo": "CT18",
-   "tipo": "nao_funcional",
-   "requisito": {
-    "codigo": "RNF4",
-    "texto": "Conferir em 1 navegador, Chromium, com largura de 1440 px; outros navegadores e larguras menores não são exigidos nesta entrega."
-   },
-   "passos": [
-    "Registrar a máquina e o navegador: uname -a; nproc; grep -m1 'model name' /proc/cpuinfo; head -2 /etc/os-release; o caminho do binário do Chromium (browserType.executablePath()) e a versão (browser.version()).",
-    "Abrir http://127.0.0.1:5173/ no Chromium com viewport 1440 × 1160, sem emulação de dispositivo de outro navegador; ler navigator.userAgent, navigator.userAgentData.brands, window.innerWidth e window.devicePixelRatio.",
-    "Fotografar a Tela T1 no estado vazio (print 1) e comparar, de olho, com o Material M2 (.factor/iniciativas/sd-tc04-uc-01/prototipo/tela-calculadora-vazia.png, commit 51c73629191d4892eaa68f496a696feb28500ea3).",
-    "Percorrer os fluxos: digitar 14,00 e 2,70 nas paredes; fotografar o estado preenchido (print 2) e comparar, de olho, com o Material M1 (tela-calculadora-preenchida.png, mesmo commit); trocar a linha para Rende & Cobre Muito e as demãos para 3; digitar 1,00 × 1,00 nas paredes; clicar em LIMPAR; anotar se algum passo não pôde ser feito.",
-    "Rodar npm run test:e2e e guardar o total de testes do projeto chromium que passaram."
-   ],
-   "resultado_esperado": "Conferir em 1 navegador, Chromium, com largura de 1440 px (RNF4, criterio_mensuravel): o binário é um Chromium (caminho e versão registrados), userAgentData.brands traz Chromium, window.innerWidth = 1440; todos os fluxos (medidas, resultado, troca de linha e demãos, orientação de aberturas, LIMPAR) funcionam nesse navegador e os estados vazio e preenchido aparecem com a disposição de M2 e M1 (a conferência linha a linha é a do CT12); o npm run test:e2e passa no projeto chromium. Aprovado: tudo isso observado. Reprovado: algum fluxo não funciona no Chromium a 1440 px ou a largura efetiva não é 1440. Bloqueado: não há Chromium instalável no ambiente ou a aplicação não sobe, com a saída do erro.",
-   "observado": "Binário /usr/lib/chromium/chromium, Chromium 136.0.7103.113 (o headless shell do Playwright 1.66 aponta para ele); userAgentData.brands com Chromium, innerWidth 1440, devicePixelRatio 1. Fluxos medidas, resultado, troca de linha e demãos, orientação de aberturas (1,00 × 1,00) e LIMPAR funcionaram. E2E_WORKERS=1 npm run test:e2e: 33 passed no projeto chromium. Peso computado no print 2: valores 600, rótulos 500 (relação de T1-S11-L11 cumprida). Comportamento conforme.",
-   "resultado": "aprovado",
-   "evidencias": [
-    {
-     "tipo": "texto",
-     "caminho": "textos/CT18-2.txt",
-     "descricao": "Binário /usr/lib/chromium/chromium, Chromium 136.0.7103.113 (o headless shell do Playwright 1.66 aponta para ele); userAgentData.brands com Chromium, innerWidth 1440, devicePixelRatio 1. Fluxos medidas, resultado, troca de linha e demãos, orientação de aberturas (1,00 × 1,00) e LIMPAR funcionaram. E2E_WORKERS=1 npm run test:e2e: 33 passed no projeto chromium. Peso computado no print 2: valores 600, rótulos 500 (relação de T1-S11-L11 cumprida). Comportamento conforme."
-    },
-    {
-     "tipo": "print",
-     "caminho": "prints/CT18-2.png",
-     "descricao": "Print 1: estado vazio, mesma disposição de M2."
-    },
-    {
-     "tipo": "print",
-     "caminho": "prints/CT18-p2-2.png",
-     "descricao": "Print 2: estado preenchido (14,00 × 2,70), mesma disposição de M1."
-    },
-    {
-     "tipo": "gif",
-     "caminho": "gifs/H14-2.gif",
-     "descricao": "Jornada da história H14 nesta volta (CT12, CT18), 8 quadros."
-    }
-   ],
-   "execucao_verificacao_id": "cfec56ff-543e-43b7-8705-c6c2b7335a49",
-   "historia": "H14"
-  }
- ],
- "defeitos": [
-  {
-   "codigo": "DF1",
-   "severidade": "alta",
-   "status": "aberto",
-   "caso_teste_codigo": "CT12",
-   "resumo": "T1-S11-L11 pede os valores do detalhamento 'negrito, mais pesados que os rótulos' (negrito = 700 pela tabela do CSS). O computado dos quatro valores (37,80 m², 2,88 m², 34,92 m², 6,984 L) é font-weight 600 (seminegrito), font-size 17px, letter-spacing -0.8px; rótulos 500 (textos/CT12-estilo.json). A altura dos dígitos cumpre a linha (3 de 37,80 de y 514 a 525). Na captura os valores começam 2 px à esquerda do material (x 1210 contra 1212) e terminam em x 1275 contra 1274 (textos/CT12.txt; recorte lado a lado prints/CT12-T1-S11.png; captura prints/CT12-captura-preenchida.png).",
-   "casos_ligados": [
-    "CT1",
-    "CT4",
-    "CT5",
-    "CT6",
-    "CT7",
-    "CT9",
-    "CT10",
-    "CT11",
-    "CT13",
-    "CT14",
-    "CT18"
-   ]
-  }
- ]
 }
