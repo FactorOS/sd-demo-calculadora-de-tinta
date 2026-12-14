@@ -1,0 +1,54 @@
+
+Passos no navegador (Chromium 136.0.7103.113, /usr/lib/chromium/chromium, viewport 1440×1160, deviceScaleFactor 1; prints da janela 1440×720), executado em 2026-12-14T15:07:29Z. Leituras literais:
+{
+ "passos": [
+  {
+   "estado": "partida",
+   "aberturas": "Porta e janela\ndescontadas da área\n2,88 m²",
+   "pintar": "Área a pintar\n34,92 m²",
+   "resultado_completo": true,
+   "avisos": []
+  },
+  {
+   "estado": "largura da porta 0",
+   "aberturas": "Porta e janela\ndescontadas da área\n1,20 m²",
+   "pintar": "Área a pintar\n36,60 m²",
+   "resultado_completo": true,
+   "avisos": [],
+   "valor_campo": "0"
+  },
+  {
+   "estado": "altura da janela 0",
+   "aberturas": "Porta e janela\ndescontadas da área\n1,68 m²",
+   "pintar": "Área a pintar\n36,12 m²",
+   "resultado_completo": true,
+   "avisos": [],
+   "valor_campo": "0"
+  },
+  {
+   "estado": "largura da porta vazia",
+   "aberturas": "Porta e janela\ndescontadas da área\n1,20 m²",
+   "pintar": "Área a pintar\n36,60 m²",
+   "resultado_completo": true,
+   "avisos": [],
+   "valor_campo": ""
+  },
+  {
+   "estado": "altura da janela vazia",
+   "aberturas": "Porta e janela\ndescontadas da área\n1,68 m²",
+   "pintar": "Área a pintar\n36,12 m²",
+   "resultado_completo": true,
+   "avisos": [],
+   "valor_campo": ""
+  }
+ ]
+}
+
+Apoio:
+$ cd repos/sd-demo-calculadora-de-tinta && npm run test:e2e   # commit ddc2e4cf7bc4d093246b9e878babd453223c4ec1, executado em 2026-12-14T15:02:45Z, saída completa uma vez para todos os casos
+Trecho literal da saída com os testes de resultado.spec.ts (CA5:):
+  ✓  20 [chromium] › tests/e2e/resultado.spec.ts:16:3 › História: ver áreas, litros, galões e custo › CA5: porta com medida zerada tem área zero e não é descontada (1.7s)
+  ✓  21 [chromium] › tests/e2e/resultado.spec.ts:25:3 › História: ver áreas, litros, galões e custo › CA5: janela com medida zerada tem área zero e não é descontada (1.9s)
+Totais da execução:
+  1 failed
+  32 passed (33.4s)

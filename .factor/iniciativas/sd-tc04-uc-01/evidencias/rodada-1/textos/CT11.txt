@@ -1,0 +1,24 @@
+$ cd repos/sd-demo-calculadora-de-tinta && npm run test:e2e   # commit ddc2e4cf7bc4d093246b9e878babd453223c4ec1, executado em 2026-12-14T15:02:45Z, saída completa uma vez para todos os casos
+Trecho literal da saída com os testes de resultado.spec.ts (CA11:):
+  ✓  31 [chromium] › tests/e2e/resultado.spec.ts:95:3 › História: ver áreas, litros, galões e custo › CA11: formato dos números (vírgula decimal, casas e unidades) (1.6s)
+Totais da execução:
+  1 failed
+  32 passed (33.4s)
+
+$ cd repos/sd-demo-calculadora-de-tinta && npm test -- --run   # executado em 2026-12-14T15:01:43Z
+Trecho literal da saída:
+ ✓ tests/unit/formato.test.ts (4 tests) 6ms
+ Test Files  5 passed (5)
+      Tests  52 passed (52)
+
+Passos no navegador (Chromium 136.0.7103.113, /usr/lib/chromium/chromium, viewport 1440×1160, deviceScaleFactor 1; prints da janela 1440×720), executado em 2026-12-14T15:07:44Z. Leituras literais:
+{
+ "textos": {
+  "area_paredes": "Área das paredes\n14,00 m × 2,70 m\n37,80 m²",
+  "area_aberturas": "Porta e janela\ndescontadas da área\n2,88 m²",
+  "area_pintar": "Área a pintar\n34,92 m²",
+  "litros": "Tinta necessária\n10 m² por litro, por demão\n6,984 L",
+  "custo": "Custo estimado\nR$ 379,80",
+  "rodape": "2 galões de R$ 189,90. Sobram 0,216 L."
+ }
+}

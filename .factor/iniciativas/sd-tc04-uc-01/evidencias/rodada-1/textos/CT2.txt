@@ -1,0 +1,107 @@
+$ cd repos/sd-demo-calculadora-de-tinta && npm run test:e2e   # commit ddc2e4cf7bc4d093246b9e878babd453223c4ec1, executado em 2026-12-14T15:02:45Z, saída completa uma vez para todos os casos
+Trecho literal da saída com os testes de medidas.spec.ts (CA2:):
+  ✓   6 [chromium] › tests/e2e/medidas.spec.ts:30:5 › História: informar as medidas do cômodo › CA2: limites e formato do campo Comprimento total das paredes (2.4s)
+  ✓   7 [chromium] › tests/e2e/medidas.spec.ts:30:5 › História: informar as medidas do cômodo › CA2: limites e formato do campo Altura das paredes (2.5s)
+  ✓   8 [chromium] › tests/e2e/medidas.spec.ts:30:5 › História: informar as medidas do cômodo › CA2: limites e formato do campo Largura da porta (2.1s)
+  ✓   9 [chromium] › tests/e2e/medidas.spec.ts:30:5 › História: informar as medidas do cômodo › CA2: limites e formato do campo Altura da porta (2.3s)
+  ✓  10 [chromium] › tests/e2e/medidas.spec.ts:30:5 › História: informar as medidas do cômodo › CA2: limites e formato do campo Largura da janela (2.0s)
+  ✓  11 [chromium] › tests/e2e/medidas.spec.ts:30:5 › História: informar as medidas do cômodo › CA2: limites e formato do campo Altura da janela (2.2s)
+Totais da execução:
+  1 failed
+  32 passed (33.4s)
+
+$ cd repos/sd-demo-calculadora-de-tinta && npm test -- --run   # executado em 2026-12-14T15:01:43Z
+Trecho literal da saída:
+ ✓ tests/unit/validacao.test.ts (15 tests) 11ms
+ Test Files  5 passed (5)
+      Tests  52 passed (52)
+
+Passos no navegador (Chromium 136.0.7103.113, /usr/lib/chromium/chromium, viewport 1440×1160, deviceScaleFactor 1; prints da janela 1440×720), executado em 2026-12-14T15:07:23Z. Leituras literais:
+{
+ "leituras": [
+  {
+   "campo": "Comprimento total das paredes",
+   "entrada": "99,99",
+   "modo": "digitado",
+   "valor_exibido": "99,99"
+  },
+  {
+   "campo": "Comprimento total das paredes",
+   "entrada": "0",
+   "modo": "digitado",
+   "valor_exibido": "0"
+  },
+  {
+   "campo": "Comprimento total das paredes",
+   "entrada": "0,5",
+   "modo": "digitado",
+   "valor_exibido": "0,5"
+  },
+  {
+   "campo": "Comprimento total das paredes",
+   "entrada": "100",
+   "modo": "digitado",
+   "valor_exibido": "10"
+  },
+  {
+   "campo": "Comprimento total das paredes",
+   "entrada": "99,991",
+   "modo": "digitado",
+   "valor_exibido": "99,99"
+  },
+  {
+   "campo": "Comprimento total das paredes",
+   "entrada": "1a",
+   "modo": "digitado",
+   "valor_exibido": "1"
+  },
+  {
+   "campo": "Comprimento total das paredes",
+   "entrada": "1,2,3",
+   "modo": "digitado",
+   "valor_exibido": "1,23"
+  },
+  {
+   "campo": "Comprimento total das paredes",
+   "entrada": "1a",
+   "modo": "colado",
+   "valor_exibido": ""
+  },
+  {
+   "campo": "Comprimento total das paredes",
+   "entrada": "1a",
+   "modo": "digitado",
+   "valor_exibido": "1"
+  },
+  {
+   "campo": "Largura da janela",
+   "entrada": "100",
+   "modo": "digitado",
+   "valor_exibido": "10"
+  },
+  {
+   "campo": "Largura da janela",
+   "entrada": "99,991",
+   "modo": "digitado",
+   "valor_exibido": "99,99"
+  },
+  {
+   "campo": "Largura da janela",
+   "entrada": "1a",
+   "modo": "digitado",
+   "valor_exibido": "1"
+  },
+  {
+   "campo": "Largura da janela",
+   "entrada": "1,2,3",
+   "modo": "digitado",
+   "valor_exibido": "1,23"
+  },
+  {
+   "campo": "Largura da janela",
+   "entrada": "1a",
+   "modo": "colado",
+   "valor_exibido": ""
+  }
+ ]
+}

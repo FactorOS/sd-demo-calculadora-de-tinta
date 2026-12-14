@@ -1,0 +1,33 @@
+$ cd repos/sd-demo-calculadora-de-tinta && npm run test:e2e   # commit ddc2e4cf7bc4d093246b9e878babd453223c4ec1, executado em 2026-12-14T15:02:45Z, saída completa uma vez para todos os casos
+Trecho literal da saída com os testes de resultado.spec.ts (CA6:):
+  ✓  22 [chromium] › tests/e2e/resultado.spec.ts:34:3 › História: ver áreas, litros, galões e custo › CA6: litros, galões, custo e sobra com Fosco Sempre Limpo e 2 demãos (2.1s)
+  ✓  23 [chromium] › tests/e2e/resultado.spec.ts:53:5 › História: ver áreas, litros, galões e custo › CA6: catálogo da linha Rende & Cobre Muito (1.8s)
+  ✓  24 [chromium] › tests/e2e/resultado.spec.ts:53:5 › História: ver áreas, litros, galões e custo › CA6: catálogo da linha Toque Fosco Completo (1.8s)
+Totais da execução:
+  1 failed
+  32 passed (33.4s)
+
+$ cd repos/sd-demo-calculadora-de-tinta && npm test -- --run   # executado em 2026-12-14T15:01:43Z
+Trecho literal da saída:
+ ✓ tests/unit/calculo.test.ts (25 tests) 12ms
+ ✓ tests/unit/catalogo.test.ts (5 tests) 8ms
+ Test Files  5 passed (5)
+      Tests  52 passed (52)
+
+Passos no navegador (Chromium 136.0.7103.113, /usr/lib/chromium/chromium, viewport 1440×1160, deviceScaleFactor 1; prints da janela 1440×720), executado em 2026-12-14T15:07:33Z. Leituras literais:
+{
+ "linhas": [
+  {
+   "linha": "Fosco Sempre Limpo",
+   "cartao": "Resultado | 2 galões de 3,6 L | Fosco Sempre Limpo · 2 demãos | Área das paredes | 14,00 m × 2,70 m | 37,80 m² | Porta e janela | descontadas da área | 2,88 m² | Área a pintar | 34,92 m² | Tinta necessária | 10 m² por litro, por demão | 6,984 L | Custo estimado | R$ 379,80 | 2 galões de R$ 189,90. Sobram 0,216 L."
+  },
+  {
+   "linha": "Rende & Cobre Muito",
+   "cartao": "Resultado | 2 galões de 3,6 L | Rende & Cobre Muito · 2 demãos | Área das paredes | 14,00 m × 2,70 m | 37,80 m² | Porta e janela | descontadas da área | 2,88 m² | Área a pintar | 34,92 m² | Tinta necessária | 12 m² por litro, por demão | 5,820 L | Custo estimado | R$ 319,80 | 2 galões de R$ 159,90. Sobram 1,380 L."
+  },
+  {
+   "linha": "Toque Fosco Completo",
+   "cartao": "Resultado | 3 galões de 3,6 L | Toque Fosco Completo · 2 demãos | Área das paredes | 14,00 m × 2,70 m | 37,80 m² | Porta e janela | descontadas da área | 2,88 m² | Área a pintar | 34,92 m² | Tinta necessária | 9 m² por litro, por demão | 7,760 L | Custo estimado | R$ 659,70 | 3 galões de R$ 219,90. Sobram 3,040 L."
+  }
+ ]
+}

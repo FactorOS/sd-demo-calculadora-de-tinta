@@ -1,0 +1,45 @@
+$ grep -rnE "<input|<textarea|<select|<form|type=\"(email|password|tel)\"|autocomplete" src
+src/components/CampoMedida.tsx:19:        <input
+(saída: 0)
+
+$ grep -rnE "fetch\(|XMLHttpRequest|sendBeacon|WebSocket|axios|navigator\.(geolocation|contacts)" src
+(saída: 1)
+
+Gravação de rede (page.on('request')) e campos da página, executado em 2026-12-14T15:07:55Z:
+Campos: [{"tag": "input", "tipo": "text", "rotulo": "Comprimento total das paredes"}, {"tag": "input", "tipo": "text", "rotulo": "Altura das paredes"}, {"tag": "input", "tipo": "text", "rotulo": "Largura da porta"}, {"tag": "input", "tipo": "text", "rotulo": "Altura da porta"}, {"tag": "input", "tipo": "text", "rotulo": "Largura da janela"}, {"tag": "input", "tipo": "text", "rotulo": "Altura da janela"}]
+Requisições (34): 
+GET http://127.0.0.1:5173/ corpo=None
+GET http://127.0.0.1:5173/@vite/client corpo=None
+GET http://127.0.0.1:5173/src/main.tsx corpo=None
+GET http://127.0.0.1:5173/@react-refresh corpo=None
+GET http://127.0.0.1:5173/node_modules/.vite/deps/react.js?v=f69ee2d8 corpo=None
+GET http://127.0.0.1:5173/node_modules/.vite/deps/react-dom_client.js?v=9501b556 corpo=None
+GET http://127.0.0.1:5173/node_modules/@fontsource/work-sans/300.css corpo=None
+GET http://127.0.0.1:5173/node_modules/@fontsource/work-sans/400.css corpo=None
+GET http://127.0.0.1:5173/node_modules/@fontsource/work-sans/500.css corpo=None
+GET http://127.0.0.1:5173/node_modules/@fontsource/work-sans/600.css corpo=None
+GET http://127.0.0.1:5173/node_modules/@fontsource/work-sans/700.css corpo=None
+GET http://127.0.0.1:5173/node_modules/@fontsource/work-sans/800.css corpo=None
+GET http://127.0.0.1:5173/src/styles/app.css corpo=None
+GET http://127.0.0.1:5173/src/App.tsx corpo=None
+GET http://127.0.0.1:5173/node_modules/.vite/deps/react_jsx-dev-runtime.js?v=f69ee2d8 corpo=None
+GET http://127.0.0.1:5173/node_modules/vite/dist/client/env.mjs corpo=None
+GET http://127.0.0.1:5173/node_modules/.vite/deps/react-Bzcp1ajZ.js?v=ab44c2cd corpo=None
+GET http://127.0.0.1:5173/node_modules/.vite/deps/react-dom-C82kRs59.js?v=ab44c2cd corpo=None
+GET http://127.0.0.1:5173/src/components/ErrorBoundary.tsx corpo=None
+GET http://127.0.0.1:5173/src/components/Pagina.tsx corpo=None
+GET http://127.0.0.1:5173/src/components/Cabecalho.tsx corpo=None
+GET http://127.0.0.1:5173/src/components/Calculadora.tsx corpo=None
+GET http://127.0.0.1:5173/src/domain/catalogo.ts corpo=None
+GET http://127.0.0.1:5173/src/domain/calculo.ts corpo=None
+GET http://127.0.0.1:5173/src/domain/estado.ts corpo=None
+GET http://127.0.0.1:5173/src/components/CampoMedida.tsx corpo=None
+GET http://127.0.0.1:5173/src/components/Resultado.tsx corpo=None
+GET http://127.0.0.1:5173/src/domain/validacao.ts corpo=None
+GET http://127.0.0.1:5173/src/domain/formato.ts corpo=None
+GET http://127.0.0.1:5173/node_modules/@fontsource/work-sans/files/work-sans-latin-500-normal.woff2 corpo=None
+GET http://127.0.0.1:5173/node_modules/@fontsource/work-sans/files/work-sans-latin-300-normal.woff2 corpo=None
+GET http://127.0.0.1:5173/node_modules/@fontsource/work-sans/files/work-sans-latin-600-normal.woff2 corpo=None
+GET http://127.0.0.1:5173/node_modules/@fontsource/work-sans/files/work-sans-latin-700-normal.woff2 corpo=None
+GET http://127.0.0.1:5173/node_modules/@fontsource/work-sans/files/work-sans-latin-800-normal.woff2 corpo=None
+Requisições com corpo ou fora de http://127.0.0.1:5173/: []

@@ -1,0 +1,74 @@
+Máquina e navegador:
+$ uname -a
+Linux 4e6a1142-1b5f-48db-907b-f7963ae614aa 6.8.0-151-generic #151-Ubuntu SMP PREEMPT_DYNAMIC Wed Nov 11 01:28:36 UTC 2026 x86_64 Linux
+$ nproc
+48
+$ grep -m1 'model name' /proc/cpuinfo
+model name	: AMD EPYC 9254 24-Core Processor
+$ head -2 /etc/os-release
+NAME="Alpine Linux"
+ID=alpine
+$ /usr/lib/chromium/chromium --version
+Chromium 136.0.7103.113 
+$ npx playwright --version
+Version 1.66.0
+$ cat ~/.cache/ms-playwright/chromium_headless_shell-1259/chrome-headless-shell-linux64/chrome-headless-shell
+#!/bin/sh
+exec /usr/lib/chromium/chromium --no-sandbox "$@"
+
+Passos no navegador (Chromium 136.0.7103.113, /usr/lib/chromium/chromium, viewport 1440×1160, deviceScaleFactor 1; prints da janela 1440×720), executado em 2026-12-14T15:10:02Z. Leituras literais:
+{
+ "executable": "/usr/lib/chromium/chromium (executablePath da execução)",
+ "browser_version": "136.0.7103.113",
+ "fluxos": [
+  {
+   "passo": "paredes 14,00 × 2,70",
+   "cartao": "Resultado | 2 galões de 3,6 L | Fosco Sempre Limpo · 2 demãos | Área das paredes | 14,00 m × 2,70 m | 37,80 m² | Porta e janela | descontadas da área | 2,88 m² | Área a pintar | 34,92 m² | Tinta necessária | 10 m² por litro, por demão | 6,984 L | Custo estimado | R$ 379,80 | 2 galões de R$ 189,90. Sobram 0,216 L."
+  },
+  {
+   "passo": "Rende & Cobre Muito, 3 demãos",
+   "cartao": "Resultado | 3 galões de 3,6 L | Rende & Cobre Muito · 3 demãos | Área das paredes | 14,00 m × 2,70 m | 37,80 m² | Porta e janela | descontadas da área | 2,88 m² | Área a pintar | 34,92 m² | Tinta necessária | 12 m² por litro, por demão | 8,730 L | Custo estimado | R$ 479,70 | 3 galões de R$ 159,90. Sobram 2,070 L."
+  },
+  {
+   "passo": "paredes 1,00 × 1,00",
+   "cartao": "Resultado | A porta e a janela somam mais que as paredes. Revise as medidas."
+  },
+  {
+   "passo": "LIMPAR",
+   "valores": {
+    "Comprimento total das paredes": "",
+    "Altura das paredes": "",
+    "Largura da porta": "0,80",
+    "Altura da porta": "2,10",
+    "Largura da janela": "1,20",
+    "Altura da janela": "1,00"
+   },
+   "escolhas": [
+    "Fosco Sempre Limpo",
+    "2 demãos"
+   ],
+   "cartao": "Resultado | Informe o comprimento total e a altura das paredes para ver o resultado."
+  }
+ ],
+ "navegador": {
+  "userAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/136.0.0.0 Safari/537.36",
+  "brands": [
+   {
+    "brand": "Not.A/Brand",
+    "version": "99"
+   },
+   {
+    "brand": "Chromium",
+    "version": "136"
+   }
+  ],
+  "innerWidth": 1440,
+  "devicePixelRatio": 1
+ }
+}
+
+Testes de aceite no projeto chromium (execução completa com 1 worker):
+$ E2E_WORKERS=1 npm run test:e2e   # executado em 2026-12-14T15:05:40Z
+Running 33 tests using 1 worker
+  33 passed (20.7s)
+Na primeira execução completa (4 workers, 2026-12-14T15:02:45Z): 1 failed; 32 passed (33.4s); o que falhou não chegou a rodar (Test timeout of 30000ms exceeded while setting up "page").

@@ -1,0 +1,1956 @@
+{
+ "tinta": {
+  "T1-S01-L4": {
+   "alvo": "símbolo laranja",
+   "estado": "vazio",
+   "captura_x0y0x1y1": [
+    136,
+    21,
+    157,
+    42
+   ],
+   "material_x0y0x1y1": [
+    135,
+    20,
+    158,
+    43
+   ],
+   "delta": [
+    1,
+    1,
+    -1,
+    -1
+   ],
+   "max_delta_px": 1
+  },
+  "T1-S01-L6": {
+   "alvo": "S de Suvinil",
+   "estado": "vazio",
+   "captura_x0y0x1y1": [
+    166,
+    22,
+    179,
+    41
+   ],
+   "material_x0y0x1y1": [
+    166,
+    22,
+    179,
+    41
+   ],
+   "delta": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "max_delta_px": 0
+  },
+  "T1-S01-L9": {
+   "alvo": "palavra Suvinil",
+   "estado": "vazio",
+   "captura_x0y0x1y1": [
+    166,
+    20,
+    256,
+    41
+   ],
+   "material_x0y0x1y1": [
+    166,
+    20,
+    256,
+    41
+   ],
+   "delta": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "max_delta_px": 0
+  },
+  "T1-S01-L12": {
+   "alvo": "F de Fale",
+   "estado": "vazio",
+   "captura_x0y0x1y1": [
+    1187,
+    28,
+    1194,
+    36
+   ],
+   "material_x0y0x1y1": [
+    1187,
+    27,
+    1194,
+    35
+   ],
+   "delta": [
+    0,
+    1,
+    0,
+    1
+   ],
+   "max_delta_px": 1
+  },
+  "T1-S01-L13": {
+   "alvo": "Fale com a gente",
+   "estado": "vazio",
+   "captura_x0y0x1y1": [
+    1187,
+    27,
+    1303,
+    39
+   ],
+   "material_x0y0x1y1": [
+    1187,
+    26,
+    1303,
+    38
+   ],
+   "delta": [
+    0,
+    1,
+    0,
+    1
+   ],
+   "max_delta_px": 1
+  },
+  "T1-S02-L5a": {
+   "alvo": "Produtos",
+   "estado": "vazio",
+   "captura_x0y0x1y1": [
+    472,
+    82,
+    531,
+    91
+   ],
+   "material_x0y0x1y1": [
+    471,
+    82,
+    530,
+    91
+   ],
+   "delta": [
+    1,
+    0,
+    1,
+    0
+   ],
+   "max_delta_px": 1
+  },
+  "T1-S02-L5b": {
+   "alvo": "Cores",
+   "estado": "vazio",
+   "captura_x0y0x1y1": [
+    581,
+    83,
+    618,
+    91
+   ],
+   "material_x0y0x1y1": [
+    580,
+    83,
+    617,
+    91
+   ],
+   "delta": [
+    1,
+    0,
+    1,
+    0
+   ],
+   "max_delta_px": 1
+  },
+  "T1-S02-L5c": {
+   "alvo": "Ideias de pintura",
+   "estado": "vazio",
+   "captura_x0y0x1y1": [
+    669,
+    82,
+    783,
+    94
+   ],
+   "material_x0y0x1y1": [
+    668,
+    82,
+    781,
+    94
+   ],
+   "delta": [
+    1,
+    0,
+    2,
+    0
+   ],
+   "max_delta_px": 2
+  },
+  "T1-S02-L5d": {
+   "alvo": "Calculadora de tinta",
+   "estado": "vazio",
+   "captura_x0y0x1y1": [
+    830,
+    82,
+    968,
+    91
+   ],
+   "material_x0y0x1y1": [
+    830,
+    81,
+    969,
+    90
+   ],
+   "delta": [
+    0,
+    1,
+    -1,
+    1
+   ],
+   "max_delta_px": 1
+  },
+  "T1-S02-L8": {
+   "alvo": "P de Produtos",
+   "estado": "vazio",
+   "captura_x0y0x1y1": [
+    472,
+    83,
+    478,
+    91
+   ],
+   "material_x0y0x1y1": [
+    471,
+    83,
+    477,
+    91
+   ],
+   "delta": [
+    1,
+    0,
+    1,
+    0
+   ],
+   "max_delta_px": 1
+  },
+  "T1-S02-L10": {
+   "alvo": "sublinhado laranja",
+   "estado": "vazio",
+   "captura_x0y0x1y1": [
+    829,
+    110,
+    968,
+    111
+   ],
+   "material_x0y0x1y1": [
+    830,
+    110,
+    969,
+    111
+   ],
+   "delta": [
+    -1,
+    0,
+    -1,
+    0
+   ],
+   "max_delta_px": 1
+  },
+  "T1-S03-L3": {
+   "alvo": "I de Início",
+   "estado": "vazio",
+   "captura_x0y0x1y1": [
+    137,
+    157,
+    138,
+    165
+   ],
+   "material_x0y0x1y1": [
+    137,
+    157,
+    138,
+    165
+   ],
+   "delta": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "max_delta_px": 0
+  },
+  "T1-S03-L4": {
+   "alvo": "caminho",
+   "estado": "vazio",
+   "captura_x0y0x1y1": [
+    137,
+    155,
+    313,
+    166
+   ],
+   "material_x0y0x1y1": [
+    137,
+    156,
+    312,
+    166
+   ],
+   "delta": [
+    0,
+    -1,
+    1,
+    0
+   ],
+   "max_delta_px": 1
+  },
+  "T1-S03-L9": {
+   "alvo": "título",
+   "estado": "vazio",
+   "captura_x0y0x1y1": [
+    138,
+    191,
+    706,
+    221
+   ],
+   "material_x0y0x1y1": [
+    137,
+    191,
+    706,
+    221
+   ],
+   "delta": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "max_delta_px": 1
+  },
+  "T1-S03-L12": {
+   "alvo": "I da introdução",
+   "estado": "vazio",
+   "captura_x0y0x1y1": [
+    137,
+    239,
+    139,
+    248
+   ],
+   "material_x0y0x1y1": [
+    137,
+    238,
+    138,
+    248
+   ],
+   "delta": [
+    0,
+    1,
+    1,
+    0
+   ],
+   "max_delta_px": 1
+  },
+  "T1-S03-L13a": {
+   "alvo": "introdução linha 1",
+   "estado": "vazio",
+   "captura_x0y0x1y1": [
+    137,
+    237,
+    758,
+    251
+   ],
+   "material_x0y0x1y1": [
+    137,
+    236,
+    758,
+    252
+   ],
+   "delta": [
+    0,
+    1,
+    0,
+    -1
+   ],
+   "max_delta_px": 1
+  },
+  "T1-S03-L13b": {
+   "alvo": "introdução linha 2",
+   "estado": "vazio",
+   "captura_x0y0x1y1": [
+    136,
+    262,
+    363,
+    275
+   ],
+   "material_x0y0x1y1": [
+    137,
+    261,
+    363,
+    276
+   ],
+   "delta": [
+    -1,
+    1,
+    0,
+    -1
+   ],
+   "max_delta_px": 1
+  },
+  "T1-S05-L3": {
+   "alvo": "M de Medidas",
+   "estado": "vazio",
+   "captura_x0y0x1y1": [
+    166,
+    350,
+    180,
+    362
+   ],
+   "material_x0y0x1y1": [
+    166,
+    349,
+    180,
+    362
+   ],
+   "delta": [
+    0,
+    1,
+    0,
+    0
+   ],
+   "max_delta_px": 1
+  },
+  "T1-S05-L5": {
+   "alvo": "Medidas do cômodo",
+   "estado": "vazio",
+   "captura_x0y0x1y1": [
+    166,
+    349,
+    361,
+    362
+   ],
+   "material_x0y0x1y1": [
+    166,
+    348,
+    361,
+    363
+   ],
+   "delta": [
+    0,
+    1,
+    0,
+    -1
+   ],
+   "max_delta_px": 1
+  },
+  "T1-S05-L6a": {
+   "alvo": "Linha de tinta",
+   "estado": "vazio",
+   "captura_x0y0x1y1": [
+    166,
+    395,
+    252,
+    404
+   ],
+   "material_x0y0x1y1": [
+    166,
+    395,
+    253,
+    404
+   ],
+   "delta": [
+    0,
+    0,
+    -1,
+    0
+   ],
+   "max_delta_px": 1
+  },
+  "T1-S05-L6b": {
+   "alvo": "Demãos",
+   "estado": "vazio",
+   "captura_x0y0x1y1": [
+    166,
+    486,
+    215,
+    495
+   ],
+   "material_x0y0x1y1": [
+    166,
+    486,
+    215,
+    495
+   ],
+   "delta": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "max_delta_px": 0
+  },
+  "T1-S05-L11a": {
+   "alvo": "opção 1 (cápsula)",
+   "estado": "vazio",
+   "captura_x0y0x1y1": [
+    165,
+    418,
+    351,
+    457
+   ],
+   "material_x0y0x1y1": [
+    165,
+    418,
+    351,
+    457
+   ],
+   "delta": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "max_delta_px": 0
+  },
+  "T1-S05-L11b": {
+   "alvo": "opção 2 (cápsula)",
+   "estado": "vazio",
+   "captura_x0y0x1y1": [
+    362,
+    418,
+    547,
+    457
+   ],
+   "material_x0y0x1y1": [
+    362,
+    418,
+    547,
+    457
+   ],
+   "delta": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "max_delta_px": 0
+  },
+  "T1-S05-L11c": {
+   "alvo": "opção 3 (cápsula)",
+   "estado": "vazio",
+   "captura_x0y0x1y1": [
+    558,
+    418,
+    756,
+    457
+   ],
+   "material_x0y0x1y1": [
+    558,
+    418,
+    756,
+    457
+   ],
+   "delta": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "max_delta_px": 0
+  },
+  "T1-S05-L16a": {
+   "alvo": "demão 1",
+   "estado": "vazio",
+   "captura_x0y0x1y1": [
+    165,
+    510,
+    220,
+    549
+   ],
+   "material_x0y0x1y1": [
+    165,
+    510,
+    220,
+    549
+   ],
+   "delta": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "max_delta_px": 0
+  },
+  "T1-S05-L16b": {
+   "alvo": "demão 2",
+   "estado": "vazio",
+   "captura_x0y0x1y1": [
+    231,
+    510,
+    286,
+    549
+   ],
+   "material_x0y0x1y1": [
+    231,
+    510,
+    286,
+    549
+   ],
+   "delta": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "max_delta_px": 0
+  },
+  "T1-S05-L16c": {
+   "alvo": "demão 3",
+   "estado": "vazio",
+   "captura_x0y0x1y1": [
+    297,
+    510,
+    352,
+    549
+   ],
+   "material_x0y0x1y1": [
+    297,
+    510,
+    352,
+    549
+   ],
+   "delta": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "max_delta_px": 0
+  },
+  "T1-S06-L3": {
+   "alvo": "P de Paredes",
+   "estado": "vazio",
+   "captura_x0y0x1y1": [
+    166,
+    601,
+    172,
+    610
+   ],
+   "material_x0y0x1y1": [
+    166,
+    601,
+    172,
+    610
+   ],
+   "delta": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "max_delta_px": 0
+  },
+  "T1-S06-L4": {
+   "alvo": "Paredes",
+   "estado": "vazio",
+   "captura_x0y0x1y1": [
+    166,
+    600,
+    224,
+    610
+   ],
+   "material_x0y0x1y1": [
+    166,
+    600,
+    223,
+    611
+   ],
+   "delta": [
+    0,
+    0,
+    1,
+    -1
+   ],
+   "max_delta_px": 1
+  },
+  "T1-S06-L6a": {
+   "alvo": "rótulo comprimento",
+   "estado": "vazio",
+   "captura_x0y0x1y1": [
+    165,
+    633,
+    367,
+    645
+   ],
+   "material_x0y0x1y1": [
+    165,
+    633,
+    366,
+    645
+   ],
+   "delta": [
+    0,
+    0,
+    1,
+    0
+   ],
+   "max_delta_px": 1
+  },
+  "T1-S06-L6b": {
+   "alvo": "rótulo altura",
+   "estado": "vazio",
+   "captura_x0y0x1y1": [
+    470,
+    633,
+    589,
+    645
+   ],
+   "material_x0y0x1y1": [
+    470,
+    633,
+    589,
+    645
+   ],
+   "delta": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "max_delta_px": 0
+  },
+  "T1-S06-L11a": {
+   "alvo": "placeholder 0,00 comprimento",
+   "estado": "vazio",
+   "captura_x0y0x1y1": [
+    179,
+    671,
+    208,
+    682
+   ],
+   "material_x0y0x1y1": [
+    179,
+    670,
+    208,
+    682
+   ],
+   "delta": [
+    0,
+    1,
+    0,
+    0
+   ],
+   "max_delta_px": 1
+  },
+  "T1-S06-L11b": {
+   "alvo": "placeholder 0,00 altura",
+   "estado": "vazio",
+   "captura_x0y0x1y1": [
+    484,
+    671,
+    513,
+    682
+   ],
+   "material_x0y0x1y1": [
+    484,
+    670,
+    513,
+    682
+   ],
+   "delta": [
+    0,
+    1,
+    0,
+    0
+   ],
+   "max_delta_px": 1
+  },
+  "T1-S06-L12a": {
+   "alvo": "m comprimento",
+   "estado": "vazio",
+   "captura_x0y0x1y1": [
+    429,
+    675,
+    439,
+    681
+   ],
+   "material_x0y0x1y1": [
+    429,
+    674,
+    440,
+    680
+   ],
+   "delta": [
+    0,
+    1,
+    -1,
+    1
+   ],
+   "max_delta_px": 1
+  },
+  "T1-S06-L12b": {
+   "alvo": "m altura",
+   "estado": "vazio",
+   "captura_x0y0x1y1": [
+    735,
+    675,
+    745,
+    681
+   ],
+   "material_x0y0x1y1": [
+    734,
+    674,
+    745,
+    680
+   ],
+   "delta": [
+    1,
+    1,
+    0,
+    1
+   ],
+   "max_delta_px": 1
+  },
+  "T1-S07-L2": {
+   "alvo": "Porta",
+   "estado": "vazio",
+   "captura_x0y0x1y1": [
+    166,
+    745,
+    205,
+    755
+   ],
+   "material_x0y0x1y1": [
+    166,
+    746,
+    204,
+    756
+   ],
+   "delta": [
+    0,
+    -1,
+    1,
+    -1
+   ],
+   "max_delta_px": 1
+  },
+  "T1-S07-L3a": {
+   "alvo": "Largura da porta",
+   "estado": "vazio",
+   "captura_x0y0x1y1": [
+    166,
+    778,
+    269,
+    790
+   ],
+   "material_x0y0x1y1": [
+    166,
+    778,
+    269,
+    790
+   ],
+   "delta": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "max_delta_px": 0
+  },
+  "T1-S07-L3b": {
+   "alvo": "Altura da porta",
+   "estado": "vazio",
+   "captura_x0y0x1y1": [
+    470,
+    778,
+    565,
+    790
+   ],
+   "material_x0y0x1y1": [
+    470,
+    778,
+    565,
+    790
+   ],
+   "delta": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "max_delta_px": 0
+  },
+  "T1-S07-L7a": {
+   "alvo": "0,80",
+   "estado": "vazio",
+   "captura_x0y0x1y1": [
+    179,
+    816,
+    208,
+    828
+   ],
+   "material_x0y0x1y1": [
+    179,
+    815,
+    208,
+    827
+   ],
+   "delta": [
+    0,
+    1,
+    0,
+    1
+   ],
+   "max_delta_px": 1
+  },
+  "T1-S07-L7b": {
+   "alvo": "2,10",
+   "estado": "vazio",
+   "captura_x0y0x1y1": [
+    483,
+    816,
+    508,
+    828
+   ],
+   "material_x0y0x1y1": [
+    484,
+    815,
+    508,
+    827
+   ],
+   "delta": [
+    -1,
+    1,
+    0,
+    1
+   ],
+   "max_delta_px": 1
+  },
+  "T1-S08-L2": {
+   "alvo": "Janela",
+   "estado": "vazio",
+   "captura_x0y0x1y1": [
+    165,
+    890,
+    214,
+    900
+   ],
+   "material_x0y0x1y1": [
+    165,
+    890,
+    213,
+    901
+   ],
+   "delta": [
+    0,
+    0,
+    1,
+    -1
+   ],
+   "max_delta_px": 1
+  },
+  "T1-S08-L3a": {
+   "alvo": "Largura da janela",
+   "estado": "vazio",
+   "captura_x0y0x1y1": [
+    166,
+    923,
+    274,
+    935
+   ],
+   "material_x0y0x1y1": [
+    166,
+    923,
+    273,
+    935
+   ],
+   "delta": [
+    0,
+    0,
+    1,
+    0
+   ],
+   "max_delta_px": 1
+  },
+  "T1-S08-L3b": {
+   "alvo": "Altura da janela",
+   "estado": "vazio",
+   "captura_x0y0x1y1": [
+    470,
+    923,
+    569,
+    935
+   ],
+   "material_x0y0x1y1": [
+    470,
+    923,
+    569,
+    935
+   ],
+   "delta": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "max_delta_px": 0
+  },
+  "T1-S08-L5a": {
+   "alvo": "1,20",
+   "estado": "vazio",
+   "captura_x0y0x1y1": [
+    178,
+    961,
+    205,
+    973
+   ],
+   "material_x0y0x1y1": [
+    178,
+    960,
+    204,
+    972
+   ],
+   "delta": [
+    0,
+    1,
+    1,
+    1
+   ],
+   "max_delta_px": 1
+  },
+  "T1-S08-L5b": {
+   "alvo": "1,00",
+   "estado": "vazio",
+   "captura_x0y0x1y1": [
+    483,
+    961,
+    510,
+    973
+   ],
+   "material_x0y0x1y1": [
+    483,
+    960,
+    510,
+    972
+   ],
+   "delta": [
+    0,
+    1,
+    0,
+    1
+   ],
+   "max_delta_px": 1
+  },
+  "T1-S08-L8": {
+   "alvo": "borda laranja de LIMPAR",
+   "estado": "vazio",
+   "captura_x0y0x1y1": [
+    646,
+    1017,
+    759,
+    1060
+   ],
+   "material_x0y0x1y1": [
+    646,
+    1017,
+    759,
+    1060
+   ],
+   "delta": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "max_delta_px": 0
+  },
+  "T1-S08-L11": {
+   "alvo": "texto LIMPAR",
+   "estado": "vazio",
+   "captura_x0y0x1y1": [
+    675,
+    1035,
+    730,
+    1043
+   ],
+   "material_x0y0x1y1": [
+    676,
+    1035,
+    729,
+    1043
+   ],
+   "delta": [
+    -1,
+    0,
+    1,
+    0
+   ],
+   "max_delta_px": 1
+  },
+  "T1-S09-L3": {
+   "alvo": "R de Resultado",
+   "estado": "vazio",
+   "captura_x0y0x1y1": [
+    851,
+    350,
+    861,
+    362
+   ],
+   "material_x0y0x1y1": [
+    851,
+    349,
+    861,
+    362
+   ],
+   "delta": [
+    0,
+    1,
+    0,
+    0
+   ],
+   "max_delta_px": 1
+  },
+  "T1-S09-L4": {
+   "alvo": "Resultado",
+   "estado": "vazio",
+   "captura_x0y0x1y1": [
+    851,
+    349,
+    947,
+    362
+   ],
+   "material_x0y0x1y1": [
+    851,
+    348,
+    946,
+    363
+   ],
+   "delta": [
+    0,
+    1,
+    1,
+    -1
+   ],
+   "max_delta_px": 1
+  },
+  "T1-S09-L7": {
+   "alvo": "I da orientação",
+   "estado": "vazio",
+   "captura_x0y0x1y1": [
+    851,
+    405,
+    856,
+    414
+   ],
+   "material_x0y0x1y1": [
+    851,
+    405,
+    856,
+    414
+   ],
+   "delta": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "max_delta_px": 0
+  },
+  "T1-S09-L8a": {
+   "alvo": "orientação linha 1",
+   "estado": "vazio",
+   "captura_x0y0x1y1": [
+    851,
+    404,
+    1270,
+    417
+   ],
+   "material_x0y0x1y1": [
+    851,
+    403,
+    1269,
+    418
+   ],
+   "delta": [
+    0,
+    1,
+    1,
+    -1
+   ],
+   "max_delta_px": 1
+  },
+  "T1-S09-L8b": {
+   "alvo": "orientação linha 2",
+   "estado": "vazio",
+   "captura_x0y0x1y1": [
+    850,
+    426,
+    963,
+    436
+   ],
+   "material_x0y0x1y1": [
+    849,
+    426,
+    962,
+    436
+   ],
+   "delta": [
+    1,
+    0,
+    1,
+    0
+   ],
+   "max_delta_px": 1
+  },
+  "T1-S10-L2": {
+   "alvo": "Resultado (preenchido)",
+   "estado": "preenchido",
+   "captura_x0y0x1y1": [
+    851,
+    349,
+    947,
+    362
+   ],
+   "material_x0y0x1y1": [
+    851,
+    348,
+    946,
+    363
+   ],
+   "delta": [
+    0,
+    1,
+    1,
+    -1
+   ],
+   "max_delta_px": 1
+  },
+  "T1-S10-L6": {
+   "alvo": "2 do destaque",
+   "estado": "preenchido",
+   "captura_x0y0x1y1": [
+    852,
+    400,
+    873,
+    429
+   ],
+   "material_x0y0x1y1": [
+    851,
+    400,
+    873,
+    429
+   ],
+   "delta": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "max_delta_px": 1
+  },
+  "T1-S10-L8": {
+   "alvo": "destaque",
+   "estado": "preenchido",
+   "captura_x0y0x1y1": [
+    852,
+    397,
+    1195,
+    439
+   ],
+   "material_x0y0x1y1": [
+    851,
+    397,
+    1195,
+    439
+   ],
+   "delta": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "max_delta_px": 1
+  },
+  "T1-S10-L11": {
+   "alvo": "linha e demãos",
+   "estado": "preenchido",
+   "captura_x0y0x1y1": [
+    851,
+    450,
+    1072,
+    462
+   ],
+   "material_x0y0x1y1": [
+    851,
+    450,
+    1072,
+    462
+   ],
+   "delta": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "max_delta_px": 0
+  },
+  "T1-S10-L11F": {
+   "alvo": "F de Fosco",
+   "estado": "preenchido",
+   "captura_x0y0x1y1": [
+    851,
+    451,
+    857,
+    459
+   ],
+   "material_x0y0x1y1": [
+    851,
+    451,
+    857,
+    459
+   ],
+   "delta": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "max_delta_px": 0
+  },
+  "T1-S11-L14a": {
+   "alvo": "linha 1",
+   "estado": "preenchido",
+   "captura_x0y0x1y1": [
+    850,
+    511,
+    1275,
+    546
+   ],
+   "material_x0y0x1y1": [
+    849,
+    511,
+    1274,
+    546
+   ],
+   "delta": [
+    1,
+    0,
+    1,
+    0
+   ],
+   "max_delta_px": 1
+  },
+  "T1-S11-L14b": {
+   "alvo": "linha 2",
+   "estado": "preenchido",
+   "captura_x0y0x1y1": [
+    850,
+    584,
+    1275,
+    615
+   ],
+   "material_x0y0x1y1": [
+    850,
+    584,
+    1274,
+    615
+   ],
+   "delta": [
+    0,
+    0,
+    1,
+    0
+   ],
+   "max_delta_px": 1
+  },
+  "T1-S11-L14c": {
+   "alvo": "linha 3",
+   "estado": "preenchido",
+   "captura_x0y0x1y1": [
+    850,
+    653,
+    1275,
+    670
+   ],
+   "material_x0y0x1y1": [
+    850,
+    653,
+    1274,
+    670
+   ],
+   "delta": [
+    0,
+    0,
+    1,
+    0
+   ],
+   "max_delta_px": 1
+  },
+  "T1-S11-L14d": {
+   "alvo": "linha 4",
+   "estado": "preenchido",
+   "captura_x0y0x1y1": [
+    850,
+    706,
+    1275,
+    741
+   ],
+   "material_x0y0x1y1": [
+    849,
+    706,
+    1274,
+    741
+   ],
+   "delta": [
+    1,
+    0,
+    1,
+    0
+   ],
+   "max_delta_px": 1
+  },
+  "T1-S11-L12a": {
+   "alvo": "valor 37,80 m²",
+   "estado": "preenchido",
+   "captura_x0y0x1y1": [
+    1210,
+    513,
+    1275,
+    528
+   ],
+   "material_x0y0x1y1": [
+    1212,
+    513,
+    1274,
+    527
+   ],
+   "delta": [
+    -2,
+    0,
+    1,
+    1
+   ],
+   "max_delta_px": 2
+  },
+  "T1-S11-L12b": {
+   "alvo": "valor 2,88 m²",
+   "estado": "preenchido",
+   "captura_x0y0x1y1": [
+    1217,
+    584,
+    1275,
+    599
+   ],
+   "material_x0y0x1y1": [
+    1219,
+    584,
+    1274,
+    598
+   ],
+   "delta": [
+    -2,
+    0,
+    1,
+    1
+   ],
+   "max_delta_px": 2
+  },
+  "T1-S11-L12c": {
+   "alvo": "valor 34,92 m²",
+   "estado": "preenchido",
+   "captura_x0y0x1y1": [
+    1208,
+    655,
+    1275,
+    670
+   ],
+   "material_x0y0x1y1": [
+    1210,
+    655,
+    1274,
+    669
+   ],
+   "delta": [
+    -2,
+    0,
+    1,
+    1
+   ],
+   "max_delta_px": 2
+  },
+  "T1-S11-L12d": {
+   "alvo": "valor 6,984 L",
+   "estado": "preenchido",
+   "captura_x0y0x1y1": [
+    1219,
+    707,
+    1275,
+    721
+   ],
+   "material_x0y0x1y1": [
+    1220,
+    707,
+    1274,
+    720
+   ],
+   "delta": [
+    -1,
+    0,
+    1,
+    1
+   ],
+   "max_delta_px": 1
+  },
+  "T1-S11-L10": {
+   "alvo": "P de Porta e janela",
+   "estado": "preenchido",
+   "captura_x0y0x1y1": [
+    851,
+    586,
+    857,
+    595
+   ],
+   "material_x0y0x1y1": [
+    851,
+    586,
+    857,
+    595
+   ],
+   "delta": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "max_delta_px": 0
+  },
+  "T1-S12-L3a": {
+   "alvo": "14,00",
+   "estado": "preenchido",
+   "captura_x0y0x1y1": [
+    178,
+    671,
+    214,
+    682
+   ],
+   "material_x0y0x1y1": [
+    178,
+    670,
+    214,
+    682
+   ],
+   "delta": [
+    0,
+    1,
+    0,
+    0
+   ],
+   "max_delta_px": 1
+  },
+  "T1-S12-L3b": {
+   "alvo": "2,70",
+   "estado": "preenchido",
+   "captura_x0y0x1y1": [
+    483,
+    671,
+    511,
+    683
+   ],
+   "material_x0y0x1y1": [
+    484,
+    670,
+    511,
+    682
+   ],
+   "delta": [
+    -1,
+    1,
+    0,
+    1
+   ],
+   "max_delta_px": 1
+  },
+  "T1-S13-L4": {
+   "alvo": "C de Custo",
+   "estado": "preenchido",
+   "captura_x0y0x1y1": [
+    850,
+    810,
+    859,
+    819
+   ],
+   "material_x0y0x1y1": [
+    850,
+    810,
+    860,
+    820
+   ],
+   "delta": [
+    0,
+    0,
+    -1,
+    -1
+   ],
+   "max_delta_px": 1
+  },
+  "T1-S13-L7a": {
+   "alvo": "Custo estimado",
+   "estado": "preenchido",
+   "captura_x0y0x1y1": [
+    850,
+    809,
+    965,
+    819
+   ],
+   "material_x0y0x1y1": [
+    850,
+    810,
+    964,
+    821
+   ],
+   "delta": [
+    0,
+    -1,
+    1,
+    -2
+   ],
+   "max_delta_px": 2
+  },
+  "T1-S13-L7b": {
+   "alvo": "R$ 379,80",
+   "estado": "preenchido",
+   "captura_x0y0x1y1": [
+    1138,
+    799,
+    1273,
+    823
+   ],
+   "material_x0y0x1y1": [
+    1139,
+    799,
+    1273,
+    825
+   ],
+   "delta": [
+    -1,
+    0,
+    0,
+    -2
+   ],
+   "max_delta_px": 2
+  },
+  "T1-S13-L10": {
+   "alvo": "2 do rodapé",
+   "estado": "preenchido",
+   "captura_x0y0x1y1": [
+    850,
+    852,
+    856,
+    860
+   ],
+   "material_x0y0x1y1": [
+    850,
+    852,
+    856,
+    860
+   ],
+   "delta": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "max_delta_px": 0
+  },
+  "T1-S13-L11": {
+   "alvo": "rodapé",
+   "estado": "preenchido",
+   "captura_x0y0x1y1": [
+    850,
+    850,
+    1096,
+    863
+   ],
+   "material_x0y0x1y1": [
+    850,
+    850,
+    1095,
+    863
+   ],
+   "delta": [
+    0,
+    0,
+    1,
+    0
+   ],
+   "max_delta_px": 1
+  }
+ },
+ "extras": {
+  "T1-S10-L8_palavras": {
+   "captura": [
+    [
+     852,
+     873
+    ],
+    [
+     891,
+     935
+    ],
+    [
+     940,
+     971
+    ],
+    [
+     976,
+     1018
+    ],
+    [
+     1036,
+     1057
+    ],
+    [
+     1063,
+     1083
+    ],
+    [
+     1101,
+     1121
+    ],
+    [
+     1126,
+     1130
+    ],
+    [
+     1135,
+     1155
+    ],
+    [
+     1176,
+     1195
+    ]
+   ],
+   "material": [
+    [
+     851,
+     873
+    ],
+    [
+     890,
+     1018
+    ],
+    [
+     1036,
+     1056
+    ],
+    [
+     1063,
+     1083
+    ],
+    [
+     1100,
+     1155
+    ],
+    [
+     1175,
+     1195
+    ]
+   ]
+  },
+  "T1-S11-L11_valor1": {
+   "captura": [
+    [
+     1210,
+     1249
+    ],
+    [
+     1255,
+     1275
+    ]
+   ],
+   "material": [
+    [
+     1212,
+     1249
+    ],
+    [
+     1256,
+     1274
+    ]
+   ]
+  },
+  "T1-S13-L6_valor": {
+   "captura": [
+    [
+     1138,
+     1172
+    ],
+    [
+     1182,
+     1273
+    ]
+   ],
+   "material": [
+    [
+     1139,
+     1172
+    ],
+    [
+     1183,
+     1273
+    ]
+   ]
+  },
+  "T1-S08-L11_letras": {
+   "captura": [
+    [
+     675,
+     730
+    ]
+   ],
+   "material": [
+    [
+     676,
+     729
+    ]
+   ]
+  },
+  "T1-S11-L11_digito3": {
+   "captura": [
+    1210,
+    514,
+    1217,
+    525
+   ],
+   "material": [
+    1212,
+    514,
+    1219,
+    525
+   ]
+  },
+  "T1-S13-L6_R": {
+   "captura": [
+    1138,
+    802,
+    1150,
+    819
+   ],
+   "material": [
+    1139,
+    802,
+    1151,
+    820
+   ]
+  }
+ },
+ "pixels": {
+  "S01-L2 borda cabeçalho": {
+   "captura": "#e8e8e8",
+   "material": "#e8e8e8",
+   "x": 5,
+   "y": 63
+  },
+  "S01-L1 fundo cabeçalho": {
+   "captura": "#ffffff",
+   "material": "#ffffff",
+   "x": 5,
+   "y": 30
+  },
+  "S02-L2 borda navegação": {
+   "captura": "#e8e8e8",
+   "material": "#e8e8e8",
+   "x": 5,
+   "y": 111
+  },
+  "S02-L1 fundo navegação": {
+   "captura": "#ffffff",
+   "material": "#ffffff",
+   "x": 5,
+   "y": 90
+  },
+  "S05-L18 separador": {
+   "captura": "#e8e8e8",
+   "material": "#e8e8e8",
+   "x": 400,
+   "y": 574
+  },
+  "S06-L13 separador": {
+   "captura": "#e8e8e8",
+   "material": "#e8e8e8",
+   "x": 400,
+   "y": 719
+  },
+  "S07-L9 separador": {
+   "captura": "#e8e8e8",
+   "material": "#e8e8e8",
+   "x": 400,
+   "y": 864
+  },
+  "S04-L7 fundo medidas": {
+   "captura": "#ffffff",
+   "material": "#ffffff",
+   "x": 700,
+   "y": 330
+  },
+  "S04-L8 fundo resultado": {
+   "captura": "#f7f7f7",
+   "material": "#f7f7f7",
+   "x": 1250,
+   "y": 330
+  },
+  "S04-L12 fundo página": {
+   "captura": "#ffffff",
+   "material": "#ffffff",
+   "x": 700,
+   "y": 1140
+  },
+  "S10-L12 separador": {
+   "captura": "#e8e8e8",
+   "material": "#e8e8e8",
+   "x": 1000,
+   "y": 486
+  },
+  "S11-L13 sep 565": {
+   "captura": "#e8e8e8",
+   "material": "#e8e8e8",
+   "x": 1000,
+   "y": 565
+  },
+  "S11-L13 sep 636": {
+   "captura": "#e8e8e8",
+   "material": "#e8e8e8",
+   "x": 1000,
+   "y": 636
+  },
+  "S11-L13 sep 687": {
+   "captura": "#e8e8e8",
+   "material": "#e8e8e8",
+   "x": 1000,
+   "y": 687
+  },
+  "S11-L13 sep 758": {
+   "captura": "#e8e8e8",
+   "material": "#e8e8e8",
+   "x": 1000,
+   "y": 758
+  },
+  "S13-L1 divisor 771": {
+   "captura": "#000000",
+   "material": "#000000",
+   "x": 1000,
+   "y": 771
+  },
+  "S13-L1 divisor 772": {
+   "captura": "#000000",
+   "material": "#000000",
+   "x": 1000,
+   "y": 772
+  },
+  "S10-L1 fundo cartão": {
+   "captura": "#f7f7f7",
+   "material": "#f7f7f7",
+   "x": 1250,
+   "y": 880
+  }
+ },
+ "T1-S12-L4": {
+  "pixels_diferentes_fora_das_caixas": 0,
+  "caixa_das_diferencas": null,
+  "material_M2xM1_pixels_diferentes": 0
+ }
+}

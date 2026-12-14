@@ -1,0 +1,108 @@
+$ cd repos/sd-demo-calculadora-de-tinta && npm run test:e2e   # commit ddc2e4cf7bc4d093246b9e878babd453223c4ec1, executado em 2026-12-14T15:02:45Z, saída completa uma vez para todos os casos
+Trecho literal da saída com os testes de privacidade.spec.ts (CA13:):
+  ✓  13 [chromium] › tests/e2e/privacidade.spec.ts:29:3 › CA13: nada da sessão permanece após recarregar ou fechar a página › recarregar volta ao estado de abertura sem dado guardado (3.0s)
+  ✓  14 [chromium] › tests/e2e/privacidade.spec.ts:38:3 › CA13: nada da sessão permanece após recarregar ou fechar a página › fechar e reabrir a página volta ao estado de abertura sem dado guardado (4.7s)
+Totais da execução:
+  1 failed
+  32 passed (33.4s)
+
+Passos no navegador (Chromium 136.0.7103.113, /usr/lib/chromium/chromium, viewport 1440×1160, deviceScaleFactor 1; prints da janela 1440×720), executado em 2026-12-14T15:07:46Z. Leituras literais:
+{
+ "preenchido": {
+  "valores": {
+   "Comprimento total das paredes": "14,00",
+   "Altura das paredes": "2,70",
+   "Largura da porta": "0,80",
+   "Altura da porta": "2,10",
+   "Largura da janela": "1,20",
+   "Altura da janela": "1,00"
+  },
+  "cartao": "Resultado | 4 galões de 3,6 L | Toque Fosco Completo · 3 demãos | Área das paredes | 14,00 m × 2,70 m | 37,80 m² | Porta e janela | descontadas da área | 2,88 m² | Área a pintar | 34,92 m² | Tinta necessária | 9 m² por litro, por demão | 11,640 L | Custo estimado | R$ 879,60 | 4 galões de R$ 219,90. Sobram 2,760 L."
+ },
+ "apos_recarregar": {
+  "valores": {
+   "Comprimento total das paredes": "",
+   "Altura das paredes": "",
+   "Largura da porta": "0,80",
+   "Altura da porta": "2,10",
+   "Largura da janela": "1,20",
+   "Altura da janela": "1,00"
+  },
+  "escolhas": [
+   {
+    "nome": "Rende & Cobre Muito",
+    "checked": "false"
+   },
+   {
+    "nome": "Fosco Sempre Limpo",
+    "checked": "true"
+   },
+   {
+    "nome": "Toque Fosco Completo",
+    "checked": "false"
+   },
+   {
+    "nome": "1 demão",
+    "checked": "false"
+   },
+   {
+    "nome": "2 demãos",
+    "checked": "true"
+   },
+   {
+    "nome": "3 demãos",
+    "checked": "false"
+   }
+  ],
+  "cartao": "Resultado | Informe o comprimento total e a altura das paredes para ver o resultado.",
+  "armazenamento": {
+   "localStorage": 0,
+   "sessionStorage": 0,
+   "cookie": "",
+   "indexedDB": []
+  }
+ },
+ "apos_fechar_reabrir": {
+  "valores": {
+   "Comprimento total das paredes": "",
+   "Altura das paredes": "",
+   "Largura da porta": "0,80",
+   "Altura da porta": "2,10",
+   "Largura da janela": "1,20",
+   "Altura da janela": "1,00"
+  },
+  "escolhas": [
+   {
+    "nome": "Rende & Cobre Muito",
+    "checked": "false"
+   },
+   {
+    "nome": "Fosco Sempre Limpo",
+    "checked": "true"
+   },
+   {
+    "nome": "Toque Fosco Completo",
+    "checked": "false"
+   },
+   {
+    "nome": "1 demão",
+    "checked": "false"
+   },
+   {
+    "nome": "2 demãos",
+    "checked": "true"
+   },
+   {
+    "nome": "3 demãos",
+    "checked": "false"
+   }
+  ],
+  "cartao": "Resultado | Informe o comprimento total e a altura das paredes para ver o resultado.",
+  "armazenamento": {
+   "localStorage": 0,
+   "sessionStorage": 0,
+   "cookie": "",
+   "indexedDB": []
+  }
+ }
+}
