@@ -33,7 +33,7 @@ import re
 import sys
 from urllib.parse import quote
 
-VERSAO = "1.3.0"
+VERSAO = "1.2.0"
 FORMATO = "resultados-verificacao@1"
 
 TETO_PRINT = 300 * 1024  # 307.200 bytes
@@ -53,7 +53,6 @@ TIPOS_EVIDENCIA = ("print", "gif", "texto")
 SEVERIDADES = ("baixa", "media", "alta", "critica")
 STATUS_DEFEITO = ("aberto", "em_correcao", "corrigido", "verificado", "encerrado")
 RESULTADOS_ACEITE = ("aceito", "aceito_com_ressalvas", "rejeitado")
-TIPOS_USO = ("referencia_estilo", "layout_tela")
 
 ROTULO = {
     "aprovado": "Aprovado",
@@ -376,30 +375,6 @@ def validar(d, pasta):
         if c.get("resultado") == "reprovado" and cod not in casos_com_defeito:
             v.erro(f"caso {cod}", "caso reprovado sem Defeito em 'defeitos'.")
 
-    # 1.3.0: Material e captura lado a lado, para o PM dizer se a tela ficou no padrão da referência
-    telas_vistas = set()
-    for j, cv in enumerate(v.lista(d, "comparacoes_visuais", "comparacoes_visuais", obrigatorio=False)):
-        onde = f"comparacoes_visuais[{j + 1}]"
-        if not isinstance(cv, dict):
-            v.erro(onde, "deve ser um objeto.")
-            continue
-        tela = v.texto(cv, "tela", onde)
-        if tela:
-            if tela in telas_vistas:
-                v.erro(onde, f"a tela '{tela}' já tem comparação.")
-            telas_vistas.add(tela)
-        v.texto(cv, "tipo_uso", onde, valores=TIPOS_USO)
-        ct = v.texto(cv, "caso", onde, padrao=RE_CT)
-        if ct and ct not in casos:
-            v.erro(onde, f"o caso '{ct}' não está em 'casos'.")
-        for lado in ("material", "captura"):
-            img = v.objeto(cv, lado, onde)
-            if img is not None:
-                cam = v.texto(img, "caminho", f"{onde} · {lado}")
-                v.texto(img, "descricao", f"{onde} · {lado}")
-                if cam:
-                    anota(cam, "print", f"{onde} · {lado}")
-
     ac = v.objeto(d, "aceite_pm", "aceite_pm", obrigatorio=False)
     if ac is not None:
         res = v.texto(ac, "resultado", "aceite_pm", valores=RESULTADOS_ACEITE)
@@ -493,8 +468,6 @@ def secoes(d):
         s.append(("nao_funcional", ROTULO["nao_funcional"]))
     if any(c["tipo"] == "regressao" for c in d["casos"]):
         s.append(("regressao", ROTULO["regressao"]))
-    if d.get("comparacoes_visuais"):
-        s.append(("comparacoes", "Padrão visual: Material e captura lado a lado"))
     s.append(("defeitos", "Defeitos"))
     s.append(("aceite_pm", "Aceite do PM"))
     return s
@@ -637,17 +610,6 @@ def render_md(d, pasta, t, rodape):
                 a("")
                 a(f"![Jornada {md(h['codigo'])}]({url(h['gif'])})")
                 a("")
-        elif sid == "comparacoes":
-            a("Pergunta ao PM no aceite: a tela ficou no padrão da referência? O valor computado de cada token está no caso citado.")
-            a("")
-            for cv in d["comparacoes_visuais"]:
-                a(f"### {md(cv['tela'])} · caso {md(cv['caso'])} · {md(cv['tipo_uso'])}")
-                a("")
-                a("| Material | Captura |")
-                a("|---|---|")
-                a(f"| ![{md(cv['material']['descricao'])}]({url(cv['material']['caminho'])}) | ![{md(cv['captura']['descricao'])}]({url(cv['captura']['caminho'])}) |")
-                a(f"| {md(cv['material']['descricao'])} | {md(cv['captura']['descricao'])} |")
-                a("")
         elif sid == "defeitos":
             dfs = d.get("defeitos") or []
             if not dfs:
@@ -711,7 +673,6 @@ dl{display:grid;grid-template-columns:170px 1fr;gap:4px 12px;margin:8px 0 10px}
 dt{color:#555}dd{margin:0}
 ol{margin:4px 0 10px;padding-left:22px}
 figure{margin:8px 0 14px}
-.lado{display:grid;grid-template-columns:1fr 1fr;gap:12px}
 figure img{max-width:100%;height:auto;border:1px solid #ddd;border-radius:4px;display:block}
 figcaption{color:#555;font-size:13px;margin-top:4px}
 .vazio{color:#555;font-style:italic}
@@ -845,17 +806,6 @@ def render_html(d, pasta, t, rodape, embutir=False):
                 a(f"<h3>{h(hi['codigo'])} · {h(hi['titulo'])}</h3>")
                 a(f"<p>Casos da jornada: {h(', '.join(casos_h) if casos_h else 'nenhum')}</p>")
                 a(f'<figure><img src="{src_imagem(pasta, hi["gif"], embutir)}" alt="Jornada {h(hi["codigo"])}" loading="lazy"><figcaption><a href="{h(url(hi["gif"]))}">{h(hi["gif"])}</a></figcaption></figure>')
-                a("</article>")
-        elif sid == "comparacoes":
-            a("<p>Pergunta ao PM no aceite: a tela ficou no padrão da referência? O valor computado de cada token está no caso citado.</p>")
-            for cv in d["comparacoes_visuais"]:
-                a('<article class="caso">')
-                a(f'<h3>{h(cv["tela"])} · caso <a href="#{h(cv["caso"])}">{h(cv["caso"])}</a> · {h(cv["tipo_uso"])}</h3>')
-                a('<div class="lado">')
-                for lado, rot in (("material", "Material"), ("captura", "Captura")):
-                    e = cv[lado]
-                    a(f'<figure><img src="{src_imagem(pasta, e["caminho"], embutir)}" alt="{h(e["descricao"])}" loading="lazy"><figcaption><b>{rot}:</b> {h(e["descricao"])}</figcaption></figure>')
-                a("</div>")
                 a("</article>")
         elif sid == "defeitos":
             dfs = d.get("defeitos") or []
